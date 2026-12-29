@@ -1,0 +1,302 @@
+4165|Sasaya es una nación de eruditos.
+4166|Todo astrónomo pasa al menos una parte de su vida estudiando aquí.
+4167|¿Dicen que has estado en las [ruinas del desierto]?
+4168|Resulta que yo estudio justamente esa mazmorra.
+4169|¿Te topaste con algo fuera de lo común?
+4170|Hay otros astrónomos que investigan las [ruinas del desierto].
+4171|Quizá te convenga buscarlos.
+4172|¡Primero dragones y ahora demonios!
+4173|¡Todo buen astrónomo les debe a los que vendrán la crónica de esta lucha!
+4174|¿No estás de acuerdo?
+4175|Los carros de darbabas son utilísimos.
+4176|Por ejemplo, los miembros que esperan en el carro
+4177|recuperan fuerzas poco a poco.
+4178|Piensa bien tu formación y a quién quieres darle un descanso.
+4179|Si sales de [Gasara] hacia el este, llegarás a la [frontera de Arikita].
+4180|Las ciudades de [Paulta] y [Villalágrima] están en Arikita.
+4181|Algo anda mal en Lyris.
+4182|Los highlanders andaban todos alborotados.
+4183|¡¿Demonios?! ¡Es el peor desastre que hemos enfrentado!
+4184|Cuanto más pelees junto a tus amigos, más fuerte será su lazo.
+4185|¡Así que cuídalos bien!
+4186|El Dr. Baksan sabe absolutamente todo sobre Visión.
+4187|Vive en el último piso del Observatorio de [Lourdes].
+4188|Si alguna vez tienes una duda, ve a visitarlo.
+4189|Cuanto más peleen juntos dos de ustedes, más fuerte será su lazo.
+4190|Las alas de los karulas no alcanzan para volar más allá de este continente.
+4191|Solo los dragones ígneos logran esa hazaña...
+4192|aunque casi nunca nos cruzamos con ellos.
+4193|Al sureste de Gasara hay una [capilla en ruinas] sobre un [lago subterráneo].
+4194|Dicen que el lago es precioso,
+4195|pero me dijeron que no fuera porque es muy peligroso.
+4196|¡La abuela Yuna, la del comedor, da MUCHO miedo si dejas comida en el plato!
+4197|Los dragones ígneos son fortísimos, ¿no?
+4198|Ojalá yo fuera así de fuerte...
+4199|¿Qué es ese alboroto que viene del comedor?
+4200|¡Ja, creí que era la abuela Yuna, por cómo se pone!
+4201|Hubo un derrumbe al otro lado de la frontera. Ojalá siga abierto el camino...
+4202|¿Dices que conociste a un dragón ígneo? ¡Es increíble!
+4203|¡Por fin vi a un dragón ígneo! ¡Peleaba contra los demonios, fue asombroso!
+4204|El otro día pidieron a los highlanders de [Gasara] que ayudaran a exterminar lobos
+4205|en el [Desierto sin Retorno].
+4206|Varios highlanders de aquí se unieron a la cacería.
+4207|Diría que en el grupo había un acuano con una cacerola...
+4208|No sé de qué le serviría una cacerola, ¡je!
+4209|Oigan, todavía no termino de mostrarles el pueblo.
+4210|Trone
+4211|Tenemos que volver a la delegación e informar a Kutz.
+4212|Por fin en Gasara.
+4213|¡Guau! ¡Miren cuánto verde!
+4214|Hacía tiempo que no pisaba este lugar.
+4215|¡Alto ahí!
+4216|Voz de Mujer
+4217|¡¡¡Ayayayay!!!
+4218|Ratero
+4219|¿Crees que puedes correr más que Kutz la Espina?
+4220|Más espinosa que nunca, por lo que veo.
+4221|...¿Meladee? Vaya, vaya... estás viva.
+4222|Tienes que aprender a elegir mejor cuándo aparecer.
+4223|¿Sabes? Cuando desapareciste, brindamos en honor a tu memoria.
+4224|Espero que pienses pagar todo ese licor desperdiciado.
+4225|¡Ja! Como si me fuera a morir en una zanja antes de superarte.
+4226|Sigo esperando que metas la pata para contárselo a tus nietos.
+4227|¡Ja, ja!
+4228|Este... Supongo que se conocen.
+4229|Ella es Kutz, mi archienemiga y la jefa de Gasara.
+4230|¿Son los nuevos lacayos de Meladee? Los compadezco. Mandaré medir los ataúdes.
+4231|Bueno, no se queden ahí parados. Sigamos en la delegación.
+4232|Tenemos un gran surtido de armas. Vean ustedes mismos.
+4233|Oh, ¿eres highlander?
+4234|¿Es cierto que ustedes son todos ricos,
+4235|con esas recompensas que les dan en las delegaciones?
+4237|Hola, ¿qué se les ofrece? ¡Somos la mejor tienda del país!
+4238|Oh, ¿haces accesorios? Si trabajas bien, salen cosas muy útiles.
+4239|Un niño llamado Wataru atrapó aquí a unos ladrones el otro día.
+4240|Ese Wataru se parecía mucho a ti.
+4241|¿Conoces la caza de pájaros?
+4242|Deberías visitar el hábitat de golgueros al suroeste de [Gasara].
+4243|¡Dicen que hay unos bichos raros que crían golgueros en las mazmorras!
+4245|Gasara está rodeada por una empalizada y tiene unas puertas muy pesadas.
+4246|Vigilan muy de cerca quién entra y quién sale.
+4247|No le vayas a decir que te lo conté,
+4248|pero Kutz, la jefa, tuvo un amante en los Caballeros de Stengel.
+4249|No me imagino qué clase de hombre podría domar a una mujer tan fiera.
+4250|Ni las puertas ni la empalizada asustan a los demonios.
+4251|Tenemos que pensar en otra cosa.
+4252|Nacht, la región donde estás, es tierra de granjeros y ganaderos.
+4253|Las llanuras del lado sur del continente, todo eso es Nacht.
+4254|Demos gracias a la Diosa por los dragones ígneos.
+4255|Los demonios nos habrían matado a todos si no hubieran llegado a tiempo.
+4256|Cada monstruo se enfurece por un motivo distinto.
+4257|Unos reaccionan al fuego, y otros se enloquecen cuando están por morir.
+4258|Aunque [Gasara] está en medio del bosque, los mercaderes vienen a montones.
+4259|Nosotros tenemos que hablar, así que dejen que Trone les muestre [Gasara].
+4260|Quizá esté pasando algo raro en Visión.
+4261|Trone, ¿puedo hablar contigo un momento?
+4262|Claro. Lo que pueda hacer por ti.
+4263|Gracias.
+4264|@n0... Perdón, ¿podrías esperar afuera un ratito?
+4265|¡Voy a buscarte en un minuto, lo prometo!
+4266|¿Es algo privado?
+4267|¡Lukki! ¡Eh, Lukki! ¿Puedes salir un poco antes a tu patrulla?
+4268|Listo. Ahora dime qué te preocupa.
+4269|...¿Cómo llegó Kutz a ser tan fuerte?
+4270|Es una pregunta un poco vaga...
+4271|y seguramente no es la que de verdad quieres hacer, ¿me equivoco?
+4272|Meladee y Kutz son tan duras,
+4273|que empiezo a pensar que no doy la talla.
+4274|O sea que conociste a mujeres más duras que tú
+4275|y ahora te preocupa ser una carga para los demás.
+4276|...Sí.
+4277|No soy tan fuerte como Sogreth ni tengo la experiencia de Meladee...
+4278|¡Lo único que tengo es mi deslumbrante belleza!
+4279|...¡Y tu sentido del humor!
+4280|Bueno, tú misma dices que no puedes ganarles en fuerza ni en experiencia...
+4281|¿y por qué no buscas tus propios puntos fuertes y los aprovechas?
+4282|¿O sea, como mi belleza?
+4283|Tengo... tengo que volver al trabajo.
+4284|¡Ya, ya! Dejo de bromear.
+4285|Uf...
+4286|Bueno, quizá sea tarde para enseñarte a usar dos espadas como Meladee...
+4287|Dicen que le costó años de esfuerzo perfeccionar su técnica.
+4288|¿De verdad? ¿A Meladee?
+4289|Y Kutz tampoco aprendió a usar así el látigo de la noche a la mañana.
+4290|Cuando aprendía, ¡me daba a mí tanto como al blanco!
+4291|Ay, cómo ardía eso... Rrrr.
+4292|¡Ejem! Perdón, perdón.
+4293|Solo lo digo porque tú también debes de tener algo así, Yuno...
+4294|alguna habilidad que te costó años perfeccionar.
+4295|¿Tú crees?
+4296|Claro. Tiene que haber algo que hagas mejor que nadie.
+4297|¡Uh! ¡Ya sé!
+4298|¡Soy muy buena con el arco!
+4299|¡Muchísimo mejor que Kutz o Meladee, estoy segura!
+4300|Y si me preguntas, todavía puedes mejorar mucho.
+4301|Eres rápida, eres ágil... Seguro que podrías poner la flecha aún más rápido.
+4302|¿Por qué no lo intentas?
+4303|¡¿...?!
+4304|¡Ves! ¡Mira todo el potencial que no sabías que tenías!
+4305|Tanta preocupación para nada.
+4306|¡Yuno aprende el alma valiente [Doble Golpe]!
+4307|¡Guau, me siento una gata nueva!
+4308|Muchísimas gracias, Trone.
+4309|Para empezar, no debiste compararte con Kutz ni con Meladee.
+4310|Son dos de las mejores guerreras que tenemos.
+4311|...Y las más locas.
+4312|¡Ja, ja! Pobre Trone.
+4313|Bueno, gracias otra vez.
+4314|Cuando quieras.
+4315|Si quieres ser fuerte, si tienes a alguien a quien proteger,
+4316|no hay límite para lo que puedes hacer.
+4317|¡Y ahora, a por ellos, highlander!
+4318|¡Sí, señor!
+4319|Voy a buscar a @n0.
+4320|¡Perdón! ¿Me extrañaste?
+4321|...Je, je. Qué bien.
+4322|Porque voy a seguir contigo hasta el final, hasta que acabe tu viaje.
+4323|¡Y si intentas huir, te daré caza! Ji, ji.
+4324|Ven, @n0. Todos nos esperan.
+4325|Enviamos un llamado de emergencia a los demás highlanders,
+4326|pero tardarán un poco en llegar.
+4327|Vayan ustedes delante.
+4328|¿Quieren cobrar su recompensa antes de irse?
+4329|No sé qué está pasando en Visión... pero cuídense. ¿Vienen a cobrar?
+4330|¿Kutz? Está con Wataru. Ellos tienen sus propios problemas.
+4331|¿Vienen por su recompensa?
+4332|¡Por favor, hagan algo con ese cangrejo enemigo gigante del lago subterráneo!
+4333|...Vaya, quién lo diría. Qué historia.
+4334|Creí que Wataru sería el primer y último Viajero que conocería.
+4335|Dos es algo inaudito.
+4336|Hombre Tigre
+4337|Tengo que hablar con Kutz un rato. ¿Por qué no dan una vuelta por el pueblo?
+4338|Buena idea. Trone puede darles el gran recorrido.
+4339|Muy bien. Vengan conmigo.
+4340|Meladee deja el grupo por el momento.
+4341|¡Trone, llegas justo a tiempo!
+4342|¡Llama a los demás highlanders ya! ¡Meladee y yo iremos adelante a explorar!
+4343|¡¿Adelante adónde?! ¿Pasó algo?
+4344|El lago subterráneo.
+4345|Hay un monstruo suelto... y no uno cualquiera, por lo que cuentan.
+4346|¿El lago subterráneo? Creía que Wataru ya había matado al monstruo de ahí.
+4347|No a este. Y las bestias menores de ahí abajo se han vuelto feroces.
+4348|No diré que lo vi venir, ¡pero sí que mi investigación lo predijo!
+4349|¿Y tú quién rayos eres?
+4350|Yo no necesito niñera.
+4351|...¿Eh?
+4352|Mira... déjame hablar a mí, ¿sí?
+4353|Interesante...
+4354|Podría haber un vínculo entre esto y la violencia de los monstruos que estudio.
+4355|¡Debemos hacer una investigación inmediata y/o exhaustiva!
+4356|Espero que no les parezca atrevido que vaya, pero dado que soy pionero...
+4357|Bien, como quieras. Pero recuerda: no somos tu niñera.
+4358|Yyy... con eso ya estamos al día.
+4359|......¡Oh! ¡Tienes razón!
+4360|Qué niño más desconcertante...
+4361|Al lago subterráneo se llega por la capilla en ruinas al sureste de Gasara.
+4362|¡Meladee, Ropple y Kutz se unen a tu grupo!
+4363|Gracias por la ayuda, Kutz.
+4364|Me alegra haber peleado juntas. Como en los viejos tiempos.
+4365|Pero una se pregunta... ¿Quién haría algo así? ¿No?
+4366|Seguiremos investigando. Pero avísennos si averiguan algo.
+4367|Kutz deja el grupo.
+4368|Lo haremos.
+4369|Por cierto, ¿ya decidieron adónde ir ahora?
+4370|Mmm, buena pregunta.
+4371|Creímos que aquí alguien sabría algo de las gemas... pero nada.
+4372|¿Puedo sugerir Paulta, la ciudad minera de Arikita?
+4373|¡Naturalmente, las preguntas sobre gemas se les hacen a los expertos en minerales!
+4374|Es más eficiente y/o eficaz que vagar sin rumbo por Visión.
+4375|Paulta, ¿eh? No perdemos nada con probar.
+4376|Hola, Trone. ¿Vas aguantando?
+4377|Oh. ¡Meladee! Tan ocupado como siempre, ya te imaginarás.
+4378|¡Trone! ¡Es terrible!
+4379|¡Apareció un cangrejo enemigo gigante en el lago subterráneo!
+4380|¡Que la Diosa nos ampare!
+4381|Atacó a un mercader que pasaba.
+4382|Siempre ese lago infernal...
+4383|¿Y por qué ahora que no está Kutz? No puedo dejar sola la delegación...
+4384|¿Qué hago...?
+4385|Podríamos ir nosotros.
+4386|¿No les molestaría?
+4387|Somos highlanders, igual que tú. No te preocupes.
+4388|Perdón, @n0, pero tenemos que desviarnos un poco.
+4389|Gracias. Se los agradezco.
+4390|Ya te dije, no te preocupes.
+4391|Ya volvimos.
+4392|¿Qué tal con el cangrejo enemigo gigante?
+4393|Le dimos en el punto dé... Está, está muerto, Trone.
+4394|¡Estupendo!
+4395|De verdad me salvaron el pellejo. Tomen, déjenme darles esto.
+4397|Gracias. Bueno, tenemos que irnos. Saludos a Kutz.
+4398|Se los daré. Buen viaje.
+4399|Oigan, ¿son highlanders?
+4400|¡Sí, señora!
+4401|¡Pero qué highlander tan chiquita y adorable!
+4402|Je, je, bueno... ¡Además soy bastante buena en mi trabajo!
+4403|Oh, jo, ¿de veras? Entonces quizá puedan hacerme un favorcito.
+4404|Necesito que me consigan un [Hígado de Naga],
+4405|de unos monstruos llamados [mistinagas].
+4406|¡Son una delicia! Todos quieren probarlos.
+4407|¿Eso no debería pedírselo a los pescadores y no a los highlanders?
+4408|¿QUÉ DIJISTE? ¿Te NIEGAS a conseguírmelo?
+4409|¡No, no! Nos encantaría, je, je.
+4410|Ah, QUÉ BIEN.
+4411|(Uy... qué miedo.)
+4412|Sobre ese [Hígado de Naga]...
+4413|Solo se saca de las mistinagas cuando están furiosas.
+4414|¡¿Qué?! ¿Monstruos furiosos?
+4415|¡Esa parte no la dijo antes!
+4416|Los hígados de naga normales son muy pequeños.
+4417|Ya dijeron que lo harían. ¡No vale echarse atrás!
+4418|(Grrr... ¡qué tramposa!)
+4419|Las mistinagas a veces se enfurecen si las golpeas con artes de bravura o unión.
+4420|Si la cosa se pone fea, siempre pueden huir.
+4421|¿Dónde hay mistinagas?
+4422|¿Y yo qué sé? Solo oí que son propias de Nacht.
+4423|No hay prisa. Tráiganme el hígado cuando lo encuentren.
+4424|Pan comido para unos highlanders, ¿no?
+4425|¡No se me vayan a morir, je, je, je!
+4426|Ohh... Perdón, @n0. Yo y mi bocota.
+4427|¿Consiguieron el [Hígado de Naga]?
+4428|Recuerden: las [mistinagas] tienen que estar furiosas.
+4429|Prueben a golpearlas con artes de bravura o de unión.
+4430|¡Trajimos su [Hígado de Naga]!
+4431|¡Uh! A ver.
+4432|Entregas [Hígado de Naga].
+4433|¡Sí, es justo este! ¡Muy bien!
+4434|No sabe cuánto trabajo costó, uf.
+4435|Bueno, les agradezco la ayuda. Tomen, ¿por qué no se quedan con esto?
+4437|Guau... ¡Gracias!
+4438|Les avisaré si necesito algo más... y entonces ustedes me ayudarán...
+4439|¿VERDAD, highlander?
+4440|¡Iiih! S-sí...
+4441|¡Hola!
+4442|Vaya, hola, tesoro. Llegas justo a tiempo.
+4443|¿A tiempo... para qué? ¿Un regalo... espero?
+4444|Quizá.
+4445|¡Oh! Quiere que le consigamos algo, ¿no?
+4446|¡Correcto!
+4447|Está bien... ¿Qué nos dará a cambio?
+4448|Algo bueno, lo prometo.
+4449|¡Entonces nos encargamos!
+4450|(Qué fácil cambia de idea...)
+4451|No te molesta, ¿verdad, @n0?
+4452|Entonces está decidido. Necesito una [Garra de Zespora],
+4453|de un monstruo llamado [gran zespora].
+4454|¡Crujen de una forma exquisita, para morirse!
+4455|Y, otra vez, la gran zespora tiene que estar furiosa para sacarle la garra.
+4456|¿Furiosa? ¡¿Otra vez?! Aaah...
+4457|Me temo que las garras de una zespora normal no tienen el mismo punto.
+4458|Las grandes zesporas a veces se enfurecen si vences a sus compañeras.
+4459|¿Dónde hay una gran zespora?
+4460|¿Y yo qué sé? Solo oí que viven en no sé qué cueva.
+4461|No hay prisa. Tráiganme la garra cuando la encuentren.
+4462|¿Consiguieron la [Garra de Zespora]?
+4463|Recuerden: la [gran zespora] tiene que estar furiosa.
+4464|Prueben a vencer a sus compañeras. Eso debería bastar.
+4465|¡Trajimos su [Garra de Zespora]!
+4466|Entregas [Garra de Zespora].
+4467|¡Sí, es esta! ¡Muy bien!
+4468|Ojalá supiera lo que cuesta conseguir estas cosas...
+4469|Bueno, les agradezco la ayuda. Tomen esto.
+4471|¡Iiih! S-sí, señora...

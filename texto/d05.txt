@@ -1,0 +1,355 @@
+302|¡Oh, no! ¿Cómo se supone que crucemos esto?
+303|Debe de estar alta la marea...
+304|Tendremos que ir por el camino largo.
+305|¿Qué es este dibujo?
+306|¡Epa! ¡¿Eh?! El amuleto de la suerte que me dio mi padre...
+307|¡Habrá oído que tengo hambre!
+308|¡Epa! ¡@n0, tú también!
+309|Oyes la voz del Guía Lau.
+310|Cuando un Viajero halla una gema, puede usar su poder una vez para volver a casa.
+311|Aprovecha esa ocasión para visitar a la persona que más extrañes.
+312|Pero no olvides esto:
+313|cuando oigas el sonido de las campanas, debes volver a Visión. Si no lo haces...
+314|caerás al Valle de la Eternidad, y nunca más verás Visión ni tu mundo.
+315|Recuerda: atento a las campanas...
+316|Otro callejón sin salida.
+317|Por aquí también.
+318|¡No puede ser! ¡¿Estamos atrapados?!
+319|@n0. Usa mi poder. Apunta tu espada a ese muro.
+320|Gema del Guerrero
+321|Epa.
+322|¡Guau! ¡Hazlo otra vez!
+323|¡Bien hecho, @n0!
+324|¡@n0! ¿Viste a @n1?
+325|Qué bueno...
+326|Parece que no la tienes nada fácil.
+327|¿Dónde crees que hallaremos esa [Escama Peculiar]?
+328|Las escamas son de peces, así que deberíamos empezar por ahí...
+329|¡Ah, mira! ¡Algo brilló! ¿Crees que sea eso?
+330|¡QUÉ PASAAAAAA!
+331|¡Ay! ¡¿Un monstruo?!
+332|Soltó algo... ¿Qué será?
+333|¡Que no sea otro monstruo!
+334|¡Oh!
+335|¿Será esta la famosa [Escama Peculiar]?
+337|¡Esto es lo que buscaba Kukuwa!
+338|¡Volvamos a Lanka a dársela!
+1862|¡Vaya! Pero si es Yuno. Oí que te fuiste de viaje. ¿Quién es tu amigo?
+1863|¡Oh! Hola, Kukuwa. ¿Cómo estás?
+1864|Él es @n0.
+1865|¡Es fortísimo! ¡No te lo creerías!
+1866|¿De verdad? ¿Un muchachito como él?
+1867|¡Pues bien! Quizá puedan hacerme un favor.
+1868|¿Qué cosa?
+1869|Bueno... he oído que en la [Cueva Costera] hay unas [Escamas Peculiares].
+1870|¿Podrían buscarme una?
+1871|¡A cambio les daré este [Plano Extraño 1]!
+1872|¿Y bien, @n0?
+1873|Por mí, no hay problema...
+1874|No hay prisa. Solo si se topan con alguna...
+1875|Tengo un cliente que estaría contentísimo.
+1876|¡Ves, no hay prisa!
+1877|¡Cuenta con nosotros!
+1878|Muchísimas gracias.
+1879|Seguro que no me fallarán.
+1880|Me dicen que la [Escama Peculiar] está en alguna parte de la [Cueva Costera].
+1881|Si la encuentran, tráiganmela. No hay prisa.
+1882|¿Es esta la [Escama Peculiar] que buscas?
+1883|¡Ahh! ¡Eso es! ¡Justo lo que estaba buscando!
+1884|Entregas [Escama Peculiar].
+1885|Gracias. Aquí tienen el plano que les prometí.
+1887|¿No se siente genial echar una mano?
+1888|Apuesto a que hay un montón de gente esperando nuestra ayuda.
+1889|Muchos acuanos como yo vienen de [Sakawa].
+1890|Queda a un paso de la otra orilla del Río Grandera.
+1891|Casi todos los acuanos se ganan la vida llevando carga con darbabas.
+1892|Ya no se ven tantos demonios, ¿eh? La Diosa nos estará sonriendo.
+1893|Este continente lo gobiernan las cuatro Naciones Unidas del Sur (NUS):
+1894|Nacht, Bog, Sasaya y Arikita.
+1895|Se dice que Visión está unida a [la Oscuridad], el reino de los demonios.
+1896|¡¿Qué?! ¿De verdad has estado allí? Vaya, me dejas pasmado.
+1897|Soy un humilde astrónomo que estudia a los dragones ígneos y a los highlanders.
+1898|Si tienes un momento para quedarte,
+1899|quizá podría contarte la leyenda de sus orígenes...
+1900|¡Suena interesante!
+1901|Ahora no
+1902|¡Ejem!
+1903|En un pasado lejano, cuando la Diosa creó el mundo de Visión,
+1904|tenía con ella a un gran Dragón Ígneo
+1905|que la defendía de las criaturas oscuras que querían arruinar su obra.
+1906|Cuando Visión estuvo lista, la Diosa le dio las gracias al Dragón Ígneo
+1907|concediéndole la forma de un hombre.
+1908|Con la piel de dragón que él mudó, ella hizo una armadura y un yelmo.
+1909|Se los legó, lo nombró caballero y lo envió a recorrer la tierra.
+1910|El caballero se instaló en las Tierras Altas de Ghoza, entre otra gente.
+1911|Sus descendientes fueron todos valientes y de gran virtud,
+1912|y con el paso de los años se extendieron por toda la tierra,
+1913|hasta que "highlander" pasó a significar [alguien valiente y justo].
+1914|Ese es el origen del nombre [highlander].
+1915|Debo añadir que la pequeña milicia que tomó primero ese título...
+1916|la formaron los mismísimos descendientes del Caballero Dragón Ígneo.
+1917|...Una historia notable, ¿no? Aunque sea un poco larga de contar.
+1918|¡Imagínate! Día y noche los highlanders hacen del mundo un lugar más seguro,
+1919|movidos por esa voluntad y ese orgullo inquebrantables.
+1920|¡Me atrevo a decir que todos deberíamos aprender de su entrega!
+1921|Ojalá mis estudios de astrónomo sirvan a Visión siquiera la mitad que ellos.
+1922|Ya veo... Lástima. Otra vez será.
+1923|En Visión, cada oficio tiene su propio emblema.
+1924|Las posadas tienen una cama en el letrero;
+1925|las armerías, una espada y un escudo;
+1926|las tiendas se marcan con una bolsita;
+1927|y todas las delegaciones llevan un dragón ígneo.
+1928|Las tabernas tienen un barril
+1929|y el puesto de darbabas, un carro.
+1930|Así, vayas al pueblo que vayas, los emblemas te servirán de guía.
+1931|En Visión viven gentes de muchas razas.
+1932|Los ankha son los más comunes, pero también hay felinos y acuanos,
+1933|además de bestianos y karulas.
+1934|Y los menos numerosos son los pankin. Hay de todo, ¿no te parece?
+1935|¡Hola, hijo!
+1936|¿Quieres ser highlander? Puedes serlo si te lo propones y entrenas duro.
+1937|Palam, ese de ahí, responderá tus preguntas sobre el combate.
+1938|Podrás cobrar recompensas de highlander cuando te unas a nosotros.
+1939|Lamento no poder llenarte los bolsillos mientras seas novato.
+1940|Las recompensas por matar monstruos se cobran en cualquier delegación.
+1941|¿Quieres cobrar ahora?
+1942|Ve y acaba con esos demonios. Esa recompensa la pagaría encantado.
+1943|Oí que les hiciste frente a los demonios. ¡Tremenda recompensa te espera!
+1944|Un demonio con pinta de dragón se ha instalado en el [Bosque de Lanka].
+1945|¿Crees que podrían encargarse de él?
+1946|¿Quieres cobrar tu recompensa?
+1947|Ahora estoy ocupado. ¿Dejamos la charla para después?
+1948|Hasta ahora el pueblo se ha librado de un final espantoso,
+1949|sobre todo gracias a que los dragones ígneos frenan a los demonios.
+1950|No lo llamaría una victoria decisiva... Nos hace falta un milagro.
+1951|¿Necesitas algún consejo de combate antes de irte?
+1952|¿Quieres saber algo más?
+1953|Las artes de bravura
+1954|El "poder de valor"
+1955|Quedar K.O.
+1956|Otra cosa...
+1957|La EXP
+1958|Las artes de unión
+1959|Los ataques extra
+1960|Los atributos
+1961|Los estados alterados
+1962|Los enemigos furiosos
+1963|Los elementos
+1964|Los tipos de enemigos
+1965|Las invocaciones
+1966|Usa [artes de bravura] para causar mucho daño o ganar ventaja en combate.
+1967|Pero asegúrate de tener el ["poder de valor" (BP)] necesario.
+1968|Toda arte de bravura o de unión exige cierta cantidad de ["poder de valor" (BP)].
+1969|Puedes guardar los BP para una emergencia o usarlos de a poco. Tú decides.
+1970|Los BP suben más rápido cuanto más daño seguido les causes a los enemigos.
+1971|También ganas más si causas mucho daño.
+1972|Si peleas bien, tendrás BP de sobra para usar artes de bravura y de unión.
+1973|Pero no olvides curarte. Desangrarse no es de valientes, es de tontos.
+1974|Quien da el golpe final a un enemigo gana más EXP que el resto del grupo.
+1975|Cuanto más pelean juntos dos miembros del grupo, más se une su lazo.
+1976|Dos con un lazo fuerte pueden recibir golpes el uno por el otro.
+1977|A eso se le llama guardia de unión.
+1978|También pueden juntarse para lanzar artes de unión.
+1979|Cada participante gasta cierta cantidad de BP, pero son muy potentes.
+1980|Aprenderás nuevas artes de unión cuanto más peleen juntos.
+1981|Repasemos tus atributos.
+1982|Con más [fuerza], tus ataques físicos y artes no mágicas hacen más daño.
+1983|Con más [constitución], recibes menos daño de los ataques no mágicos.
+1984|Con más [agilidad], atacas antes.
+1985|Con más [sabiduría], tus ataques mágicos son más fuertes.
+1986|También recibes menos daño de los ataques mágicos de los monstruos.
+1987|Fácil de recordar, ¿no?
+1988|Ciertos ataques de monstruos causan estados alterados.
+1989|El [veneno] reduce a la mitad tu ataque y te daña cada turno;
+1990|la [parálisis] te impide actuar;
+1991|la [confusión] te hace atacar sin control a amigos y enemigos;
+1992|el [olvido] te hace olvidar tus artes de bravura;
+1993|y el [aislamiento] te impide usar artes y guardias de unión.
+1994|Los estados se curan solos tras unos turnos, pero no hay que despreciarlos.
+1995|Ah, también puedes curarlos con el objeto adecuado. Ten siempre de sobra.
+1996|Algunos enemigos se enfurecen en ciertas condiciones.
+1997|Los enemigos "[furiosos]", como los llamamos, son más fuertes que los normales...
+1998|pero también dan más EXP.
+1999|Siempre puedes huir de ellos, así que tómalos como un reto extra.
+2000|Hay objetos que sirven para enfurecer a los enemigos. Ten algunos a mano.
+2001|Si tus HP bajan a cero, quedarás [K.O.] y no podrás seguir peleando.
+2002|Si eso les pasara a todos tus combatientes... sería el fin de tu viaje.
+2003|No dejes que ocurra.
+2004|Es más fácil lograr un [ataque extra] cuando tu rival está debilitado.
+2005|Observa a tus enemigos y elige bien el blanco.
+2006|Parece que esa espada tuya gana poderes únicos cuando tus BP están al máximo.
+2007|Por ejemplo, absorbe los ataques de cierto elemento
+2008|o suma el poder de ese elemento a tus golpes.
+2009|Hay monstruos de varios tamaños. Los más grandes pegan más fuerte. Cuidado.
+2010|Dicen que los dragones ígneos tienen una habilidad única:
+2011|pueden darte un poder ilimitado para usar artes de bravura y de unión.
+2012|Muy bien. Vuelve si tienes alguna duda.
+2013|Los niños felinos son curiosos por naturaleza, así que hay que vigilarlos.
+2014|¡Vaya, si mi sobrina se fue sin decir ni una palabra!
+2015|Y su padre, mi hermano mayor, lleva siglos desaparecido.
+2016|Lo llevaremos en la sangre.
+2017|Dicen que mi sobrina anda de viaje con un niño ankha y un acuano...
+2018|igualito que tu grupo, ahora que lo pienso.
+2019|Con todo este lío, mi sobrina todavía no vuelve a casa.
+2020|¿Sabes? Nunca te dije cómo se llama, ¿verdad? Es Meena.
+2021|¿En qué andará metida...?
+2022|¡Esta es nuestra delegación! Todas tienen un letrero con un dragón ígneo.
+2023|Claro que Lanka tiene sus propios highlanders y...
+2024|No tienes ni idea de qué estoy hablando, ¿verdad?
+2025|Bueno. Los highlanders son los que cuidan el pueblo... este, más o menos.
+2026|No sé si es lo único que hacen, pero te haces una idea.
+2027|Y a la oficina de los highlanders le decimos "la delegación".
+2028|Hay una en cada pueblo. Si tienes problemas, ve primero ahí.
+2029|¿De qué hablan, Yuno?
+2030|Ah... Intento explicarle qué hacen los highlanders... y me sale fatal.
+2031|Bueno, ¿y por qué no se lo pregunta a uno de verdad?
+2032|¡Uh, eso sería perfecto!
+2033|Muy bien. Ejem... En esencia, los highlanders guardamos la paz.
+2034|Matamos monstruos, atrapamos ladrones...
+2035|lo que haga falta para que el pueblo esté a salvo.
+2036|Sí, a veces me toca pelear con monstruos cuando cazo en el Bosque de Lanka...
+2037|pero ya viste lo peligroso que puede ser.
+2038|Tuve suerte de que aparecieras justo entonces, @n0.
+2039|Así es. Con los monstruos equivocados, hasta un adulto saldría malherido.
+2040|El deber que nos legó el gran Dragón Ígneo
+2041|es hacer de Visión una tierra segura y pacífica para todos.
+2042|La tarea exige un cuerpo y una mente fuertes;
+2043|hace falta más que un monstruo o unos rasguños para asustarnos.
+2044|Y eso es todo. Si quieren saber más de los highlanders,
+2045|en la taberna hay un astrónomo que con gusto les llenará los oídos.
+2046|¡Ah! Casi lo olvido.
+2047|Hubo quejas por los lobos barrena y los árboles caídos del Bosque de Lanka,
+2048|así que ya nos encargamos de los dos problemas.
+2049|Ya puedes volver a cazar sin peligro, Yuno.
+2050|¡Gracias! ¿Ves? ¡Para esto hacen falta los highlanders!
+2051|Para servirles.
+2052|Y para ser sincero, nos pagan bien por el esfuerzo.
+2053|¿Ah, sí?
+2054|Sí. Nos dan una [recompensa] por los monstruos que matamos.
+2055|Las recompensas se pagan en las delegaciones.
+2056|Cuantos más monstruos eliminamos, más dinero ganamos.
+2057|Algunos highlanders veteranos están podridos en dinero.
+2058|Guau. ¡Qué trabajo!
+2059|Y que lo digas. Yo pago las recompensas aquí en Lanka,
+2060|así que si algún día se hacen highlanders, ya saben con quién hablar.
+2061|Aunque creo que faltan unos años para que lleven el brazal del dragón.
+2062|¿Es un reto? Je, je.
+2063|...En serio. ¿Cómo nos unimos?
+2064|Bueno... Ahora mismo no hay ninguna vacante en [Lanka].
+2065|Pero quizá busquen gente en otros pueblos.
+2066|Si se enteran de alguna vacante, no pierden nada con preguntar.
+2067|Eso sí, el examen de ingreso cambia de un día para otro.
+2068|Aaah... Lástima que no busquen gente.
+2069|Bueno, ahora tienen algo que esperar con ganas, ¿no?
+2070|Ah, y si algún día necesitan consejos para luchar contra monstruos,
+2071|los highlanders somos una fuente excelente.
+2072|Palam, ese de ahí, responderá con gusto sus preguntas.
+2073|¿Y por qué no se las responde usted mismo, señor?
+2074|... Palam estará ENCANTADO de responder sus preguntas.
+2075|(Grr... siempre me carga con su trabajo.)
+2076|¿Qué dijiste, Palam?
+2077|¡Nada, señor!
+2078|Eso pensé. Bien. Pregúntenle a Palam lo que quieran.
+2079|Lo haremos. ¡Gracias!
+2080|¡Hola!
+2081|Hola, Yuno. Cuánto tiempo.
+2082|La fama de sus hazañas ya llegó hasta Lanka.
+2083|¿De verdad de verdad? Ay, si no fue nada...
+2084|¡No seas modesta! De hecho, esperaba que pudieran echarme una mano.
+2085|¿Con qué?
+2086|¿El [Bosque de Lanka]? ¿Las tierras de caza?
+2087|Así es.
+2088|Tu padre, Fazi, todavía sale a cazar, pese al peligro.
+2089|Dice que "no está tan viejo como para no darles una lección a los demonios".
+2090|Intenté detenerlo, pero...
+2091|Así es papá, sí.
+2092|¿Creen que podrían encargarse de ese monstruo?
+2093|Claro, lo intentaremos.
+2094|¿Verdad, @n0?
+2095|Gracias, se lo agradezco.
+2096|Tengan cuidado. Es un demonio, después de todo.
+2097|¡Lo tendremos! ¡No te preocupes!
+2098|¡Ya volvimos!
+2099|¡Oh! Yuno. ¿Acabaron con ese demonio dragón?
+2100|Sí. ¡Duro de pelar! Pero no tanto como para detenernos.
+2101|Ja, ja, la Yuno de siempre. ¡Qué rápido has crecido!
+2102|¿Te parece?
+2103|Mmm, en más de un sentido...
+2104|¡Pervertido!
+2105|¡Guaaagh!
+2106|¡Ejem! Disculpen el comportamiento de mi joven compañero...
+2107|Gracias por librarnos de ese monstruo.
+2108|Tomen esto en agradecimiento.
+2110|Vigila a papá por mí. ¡No lo dejes hacer ninguna locura!
+2111|¡Entendido! Tú también cuídate.
+2112|¡Bien! ¿Listo, @n0?
+2113|Las bayas mako te devuelven las fuerzas, aunque sepan un poco ácidas.
+2114|Los carros de darbabas son perfectos para llevar carga a larga distancia.
+2115|Hasta puedes dormir dentro del carro y recuperar fuerzas.
+2116|Con tanto demonio suelto, es muy peligroso enviar los carros de darbabas.
+2117|Ahora que hay menos demonios, los carros de darbabas vuelven a andar.
+2118|Espero que pronto vuelva la paz.
+2119|Los conductores dejan descansar a sus animales allá, en el puesto de darbabas.
+2120|No hay mejor bestia de carga que el darbaba para cruzar Visión.
+2121|Es cierto que los karulas vuelan más rápido, pero no pueden con mucho peso.
+2122|¡Mejor así! Hay trabajo de sobra para los karulas y para los darbabas.
+2123|Hola, Isshin.
+2124|Oh, hola, Yuno.
+2125|Me preguntaba dónde te habías metido.
+2126|¿Qué es esta estatua?
+2127|La de un Viajero legendario que salvó Visión hace siglos.
+2128|Por desgracia, es casi tan vieja como la leyenda. Me llamaron a repararla.
+2129|Eran cinco, y ya he logrado arreglar cuatro.
+2130|Pero me quedé sin materiales antes de acabar la última...
+2131|y ya estoy viejo para andar corriendo a buscar lo que necesito.
+2132|Bueno, iremos nosotros.
+2133|¿Oh, de veras? Qué amables. Gracias.
+2134|No te molesta, ¿verdad, @n0?
+2135|¿Qué materiales necesitas?
+2136|Cinco piezas de [Metal de Cristal].
+2137|¿Podrían cazar unos [Conejitos de Metal] para conseguirlas?
+2138|Los [Conejitos de Metal] viven en la [Isla Prohibida].
+2139|¡Claro! ¡Déjanoslo a nosotros!
+2140|Gracias.
+2141|Necesito cinco piezas de [Metal de Cristal] para acabar de restaurarla.
+2142|Los [Conejitos de Metal] viven en la [Isla Prohibida]. ¡Gracias!
+2143|¡Tenemos lo que necesitas!
+2144|¿De veras? A ver.
+2145|Entregas [Metal de Cristal].
+2146|¡Esto es! Justo lo que necesito para acabar la última estatua.
+2147|¡Ahora miren mi técnica de restauración a pura buena vibra!
+2148|¡Mmm-bop! ¡Chuga-chuga-BUUUM!
+2149|¡Bang! ¡Bong!
+2150|¡Clin! ¡Clan!
+2151|¡Crac! ¡Bum!
+2152|¡Ya está! ¡Lista!
+2153|¡Guau! ¡Estuvo genial! Aunque un poco raro...
+2154|¿Qué les parece? Me esmeré mucho en cómo blande la espada, ¿ven?
+2155|¡E-espera un momento! Te pareces un poco a él...
+2156|Pff, el parecido es pura coincidencia, seguro. Ja, ja, ja... ja, ja... jaaah.
+2157|¡Por fin terminé la restauración!
+2158|¡Bien! ¡Dime qué te parece! Me esmeré mucho en cómo blande la espada, ¿ves?
+2159|[Lyris] está al otro lado del [Río Grandera]. ¡Aquí es donde se cruza!
+2160|¡Ah! Un cliente.
+2161|Los puedo cruzar por 10 tems. ¿Qué me dicen?
+2162|¡Todos a bordo!
+2163|Llévanos al otro lado
+2164|¡Oh! ¿Otra vez por aquí, niños? ¿Van a la otra orilla?
+2165|Anda, crucemos. Tenemos cosas que hacer al otro lado del río.
+2166|Los puedo cruzar por 10 tems. ¿Qué me dicen?
+2167|¡Muy bien! ¡A la barca!
+2168|...¿Y adónde irán dos jovencitos como ustedes?
+2169|¡En cuanto crucemos este río, vamos a viajar por toda Visión!
+2170|¡Vaya! Será todo un viaje.
+2171|Mmm... ¿Y si les doy algo especial para empezar el viaje?
+2172|¡¿De verdad?! ¿Qué cosa?
+2173|Tendrán que esperar a que lleguemos a la otra orilla.
+2174|Miren, ya casi llegamos.
+2175|Parece que no les alcanza el dinero. Ahorren y vuelvan pronto.
+2176|¡¿Eh?! ¡¿Sin dinero?! ¡Te dije que mataras unos monstruos!
+2177|¡Después puedes vender la carne y las pieles a los tenderos!
+2178|Volvamos a [Lanka] a ganar algo de dinero.
+2179|Ya veo... Bueno, vuelvan si necesitan cruzar.
+2180|¿Por qué no cruzamos?
+2181|[Lyris] está al otro lado del [Río Grandera].
+2182|Bueno... da igual. Tú decides, @n0. Siempre podemos cruzar después.

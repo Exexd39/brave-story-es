@@ -1,0 +1,301 @@
+2495|Minos tiene que entrenar. ¿Pueden volver más tarde?
+2496|Estoy cansado, papá...
+2497|¡Gracias otra vez, @n0!
+2498|¡Guau, @n0! ¡Tienes que ser muy fuerte para que te aceptaran de highlander!
+2499|Los demonios no pueden contigo, @n0. ¡A por ellos!
+2500|¡Estuviste increíble, @n0!
+2501|...Fui a pedirles perdón al Anciano y a todos.
+2502|Mucha gente salió herida por nuestra culpa. Y a ustedes también los molestamos.
+2503|Espero que nos perdonen.
+2504|¡Por favor, Sogreth! Minos y tú no tienen que disculparse.
+2505|...¿Y se puede saber pa' dónde van ustedes?
+2506|Ah, así que esa es la historia.
+2507|@n0, Yuno, esta noche pueden quedarse aquí con nosotros.
+2508|Mañana temprano el Anciano quiere decirles unas palabras.
+2509|Suena bien. ¡Gracias por recibirnos!
+2510|Minos, ¿estás bien?
+2511|¿Qué está pasando afuera, papá?
+2512|Es largo de contar...
+2513|Perdóname, hijo. Debería estar en casa, contigo.
+2514|No, papá. Estoy bien.
+2515|Tengo al Anciano cerca. ¡A mí esos demonios no me asustan!
+2516|Ese es mi muchacho. ¡Mira qué fuerte estás!
+2517|Entonces vuelvo pronto. Cuida la aldea por tu viejo, ¿me oyes?
+2518|¡Lo haré, papá! ¡A por ellos!
+2519|El Anciano no se ha sentido bien.
+2520|¿Podrías dejar tus preguntas para otro día?
+2521|El Anciano ya tomó la medicina, pero tardará en recuperarse del todo.
+2522|Me preocupa Minos, pero no puedo dejar solo al Anciano. ¿Qué hago...?
+2523|No te preocupes por Minos. Lo cuidaremos muy bien.
+2524|Los demonios ya atacaron Visión una vez, hace tres siglos.
+2525|Con la ayuda de los dragones ígneos, pudimos rechazarlos.
+2526|Pero eso fue entonces, y esto es ahora...
+2527|El Anciano comparte mis temores.
+2528|El Anciano no sabía nada de un Rey Demonio, pero te felicita por vencerlo.
+2529|La casa del Anciano nos sirve por ahora de oficina de los highlanders.
+2530|Si no tienen nada que hacer aquí, circulen.
+2531|Oye, dicen que eres bueno con la espada. Quizá tengas madera de highlander.
+2532|Demostraste tu temple al salvar a Minos. Sabía que serían buenos highlanders.
+2533|Pero todavía son novatos, así que aún no puedo pagarles recompensas.
+2534|O sea que ya son highlanders de verdad, ¿eh? ¿Vienen por su recompensa?
+2535|¡Sigan cortando demonios, por Visión! Aquí tengo su recompensa.
+2536|¿Alguna duda sobre el combate?
+2537|¿Algo más que quieras saber?
+2538|Toda arte de bravura o de unión exige cierta cantidad de "poder de valor" (BP).
+2539|También ganas más si causas mucho daño.
+2540|Pero no olvides curarte. Desangrarse no es de valientes, es de tontos.
+2541|Quien da el golpe final a un enemigo gana más EXP que el resto del grupo.
+2542|y el [aislamiento] te impide usar artes y guardias de unión.
+2543|Si tus HP bajan a cero, quedarás [K.O.] y no podrás seguir peleando.
+2544|Es más fácil lograr un ataque extra cuando tu rival está debilitado.
+2545|¿De dónde salió un monstruo así? Minos está en peligro...
+2546|Uf, uf... Tengo que volver por el niño... en cuanto pueda moverme...
+2547|¡Por qué tuvo que hacer Sogreth una locura como esa!
+2548|Disculpe, oí que le pasó algo a un niño llamado Minos...
+2549|¡¿Dónde están Minos y Sogreth?!
+2550|Hallamos huellas de Minos a la entrada de la Cueva Costera,
+2551|y entonces nos atacó ese monstruo enorme.
+2552|Nos agarró desprevenidos. Ya ven cómo quedamos...
+2553|Sogreth fue el único que salió ileso. ¡Y qué hace!
+2554|¡Se mete él solo en la cueva a rescatar a su hijo!
+2555|Sogreth ha sido mi amigo de toda la vida. Minos es como un hijo pa' mí.
+2556|¡Entonces por qué ese tonto me dejó atrás!
+2557|Le dije que esperara la ayuda de Lyris...
+2558|¡Y aquí estamos!
+2559|¡Vamos, @n0! ¡Hay que rescatarlos!
+2560|¡Eh, frenen esos darbabas! ¡Si son unos niños! ¡Es una locura!
+2561|¡Creí que estabas preocupado! ¡Anda, que @n0 sabe usar la espada!
+2562|P-pero espera un momento...
+2563|¡Arrrgh! ¿Quieres que te dé una paliza para demostrártelo?
+2564|...No. No hace falta. ¡Bueno, voy con ustedes! Conozco bien la cueva.
+2565|¡Para llegar hay que ir derecho al oeste desde Sakawa!
+2566|¡Bien! ¡De prisa!
+2567|¡Kee Keema se une a tu grupo como invitado!
+2568|Burbur glurglur...
+2569|El Anciano
+2570|"Joven Viajero, niña felina, antes que nada, gracias por salvar a Minos."
+2571|Consejero del Anciano
+2572|"Estuvimos a punto de perder a un querido miembro de nuestra aldea."
+2573|No fue nada, señor. @n0 y yo solo hicimos lo que había que hacer.
+2574|"La [Hierba Marina] que trajeron ha hecho maravillas con mi salud."
+2575|"Minos, causaste muchos problemas a la aldea, pero tu bondad me conmueve."
+2576|Perdón por escaparme, Anciano. Pero qué bueno que se sienta mejor.
+2577|"Y tú, Sogreth. Sé lo que es amar a un hijo. Pero ama con moderación."
+2578|...No sé qué decir, Anciano.
+2579|Minos perdió a su madre... Yo solo quiero que crezca fuerte.
+2580|Pero supongo que he sido un poco duro con él en los entrenamientos.
+2581|"No te atormentes. Pero recuerda que los hijos aprenden de sus padres."
+2582|"Tú sé como eres, y tu hijo saldrá bien."
+2583|Gracias, Anciano.
+2584|"Tú. Joven Viajero. Siento que tu destino está atado al de alguien peculiar."
+2585|¡Yo no soy peculiar!
+2586|"Calma, niña. No hablo de ti..."
+2587|"salvo, quizá, para decir que tu alegría alumbrará el camino del Viajero."
+2588|"Pero... procura ser alegre con moderación."
+2589|S-sí, señor.
+2590|"Debo decirte, muchacho, que he conocido a muchos Viajeros..."
+2591|"Pero tú eres distinto de los que vinieron antes, aunque no sé en qué."
+2592|¿Y eso... eso es malo?
+2593|"No lo sé. Bueno, quizá. Malo... quizá."
+2594|"Sea como sea, sé prudente. Rodéate de buenos amigos."
+2595|Lo que me recuerda, Anciano...
+2596|¿Le molestaría cuidarme a Minos mientras no estoy?
+2597|¿No estás? ¿O sea que...?
+2598|Sip. Me voy con ustedes. Es lo menos que les debo.
+2599|"Bien dicho, Sogreth."
+2600|"No te preocupes por Minos. Yo y toda la aldea cuidaremos de él."
+2601|"Además, Minos no es el niño indefenso que tal vez crees."
+2602|Voy a estar bien, papá. Me alegra que no me odies.
+2603|Yo creía que sí, pero el Anciano dijo que eras estricto por mi bien.
+2604|Mamá ya no está, y ahora tú también te vas. Pero siempre serás mi papá.
+2605|Minos...
+2606|¿Alguna objeción?
+2607|¿Bromeas? No vamos a rechazar a alguien tan fuerte como tú, je, je.
+2608|¡Cuantos más, mejor!
+2609|"Celebremos esta noche su partida y pidamos muchas alegrías para el camino."
+2610|No todos los que quieren avipelear tienen un pájaro. Los niños, por ejemplo.
+2611|Lyris se divide en ciudad alta y ciudad baja.
+2612|Esta es la ciudad alta, jovencito.
+2613|A veces, en combate, los objetos curativos hacen más efecto de lo normal.
+2614|¡No me explico por qué el Padre Diamon iba a empezar una rebelión!
+2615|Y más cuando le han dado una catedral tan hermosa.
+2616|Los astrónomos predicen los cambios del tiempo con solo leer las estrellas.
+2617|Y no solo eso: todos saben mucho sobre cómo está hecho este mundo.
+2618|Algunos objetos son muy útiles si quieres enfurecer a un monstruo.
+2619|Puedes guardar los BP para una emergencia o usarlos de a poco. ¡Tú decides!
+2620|Me llamo Gigah.
+2621|Estas alas me llevan lejos, así que siempre estoy al tanto de los chismes.
+2622|Dicen que uno de los viejos de Sakawa anda en apuros.
+2623|Por lo visto, alguien del pueblo de Lanka tiene un problemita.
+2624|Alguien en Sakawa anda en líos, o eso me han dicho.
+2625|¡Oye, jovencito, quizá no sea momento de preocuparse por los demás!
+2626|Oí que una persona de Vahadina está buscando a alguien.
+2627|Creo que alguien en la frontera necesita ayuda.
+2628|Oí que un highlander de Gasara está buscando a alguien.
+2629|Una señora de Vahadina trata de encontrar a alguien, o eso me han dicho.
+2630|Me cuentan que a alguien de la Cabaña del Artesano le vendría bien una mano.
+2631|Creo que uno de los dragones de la aldea ígnea intenta encontrar a alguien.
+2632|Me crucé en Sakawa con un niño que parecía angustiado.
+2633|Un doctor bastante famoso del Observatorio de Lourdes busca a alguien.
+2634|Alguien en Villalágrima tiene problemas. Claro que esa ciudad atrae las penas.
+2635|Mmm, hoy no hay noticias.
+2636|Claro que quizá alguien necesite ayuda y yo no me haya enterado, ¡jar!
+2637|¡Reúne un ejército de golgueros tan rudo que los demonios huyan de terror!
+2638|Pero, eh, no hagas que tus pájaros peleen de verdad con esas cosas.
+2639|Los pajaritos chiquititos son delicados, no lo olvides.
+2640|¡Cáspita! ¡¿Mi hermano te dio la [Red Mejorada]?!
+2641|¡Debes de tener talento para arrancarle ese premio a Mamanmu, je!
+2642|Tendré que hacerte yo también un regalo.
+2643|Es una red... ¡pero una red con advertencia!
+2644|Verás, todos sus dueños acabaron mal antes de tiempo, si me entiendes, je.
+2645|¡Pero tú eres el elegido de Mamanmu! Si alguien puede con esa red, eres tú.
+2646|La escondí en las ruinas del [Hospital Triankha], en el segundo piso.
+2647|Ve y reclámala... ¡si tienes agallas, je!
+2648|Enviaré a un SNOB a quitar la hiedra que tapa la subida al segundo piso.
+2649|¡Ahora ve, jovencito, y vuélvete una leyenda de la caza! ¡Ja, ja, ja!
+2650|¿Y bien? ¿Fuiste por la red? ¿La red de la PERDICIÓN?
+2651|¡Seguro que un cazador de tu calibre puede manejarla!
+2652|Está en el segundo piso de las ruinas del [Hospital Triankha]. ¡Anótalo!
+2653|Mi hermano mayor trabaja en Vahadina como presidente de SNOB...
+2654|la Sociedad Nacional de Ornitófilos Bondadosos, claro.
+2655|¿Por qué no lo visitas cuando puedas, hijo?
+2656|Encontré un hábitat de golgueros al oeste de [Lyris].
+2657|Ojalá hubiera tenido una [Red]. ¡Habría podido atrapar uno!
+2658|Más allá de este continente hay una pequeña isla
+2659|donde la Diosa encerró a los monstruos que la desafiaron en el pasado.
+2660|Al menos, eso cuenta la historia.
+2661|¿Alguna vez viste un cofre en una mazmorra y no supiste cómo llegar a él?
+2662|¡Estoy convencido de que existe algún medio para llegar a esos cofres!
+2663|Pero, ay, los libros no dicen nada del tema.
+2664|¡En las mazmorras de Visión se están descubriendo nuevos pasajes sin parar!
+2665|Al aparecer los demonios, también surgieron unas extrañas grietas espaciales...
+2666|aunque nadie sabe qué hay más allá.
+2667|Nosotros, tan ingeniosos, las llamamos "[portales demoníacos]".
+2668|Las armerías de la ciudad alta y la ciudad baja tienen cierta rivalidad.
+2669|Si una recibe mercancía nueva, la otra hace lo mismo en un pestañeo.
+2670|Pero en general los dueños se llevan bien. Qué mundo tan raro.
+2671|¡Por ahí no se va a la [Catedral de Cistina]!
+2672|[Lyris] es una ciudad de artesanos.
+2673|Con metales y piedras hacemos accesorios de moda y todo tipo de cosas.
+2674|Ah, ¿así que van a hacer el examen de highlander? Buena suerte.
+2679|Nuestro surtido deja en ridículo al de la ciudad baja. ¡Echen un vistazo!
+2680|Nos llegó mercancía nueva. ¡No nos va a ganar la armería de abajo, je!
+2681|¿Haces accesorios? Si son buenos, te servirán bien.
+2682|Los ankha fueron la primera raza que creó la Diosa.
+2683|¿Ya se calmaron las cosas en [Sakawa]?
+2684|¡¿Dicen que mataron al Jefe Kyte y a sus hombres?!
+2685|Qué noticia tan espantosa. Ojalá no anuncie algo peor...
+2686|Me lo temía... La muerte del Jefe Kyte fue solo el comienzo de los males.
+2687|Esperemos que lo peor ya haya pasado.
+2688|Demonios por aquí, demonios por allá...
+2689|Ohh, ¿pasaré mis últimas horas rogándole ayuda a la Diosa?
+2690|¿Oyó mis plegarias? Gracias a la Diosa.
+2691|Las hordas de demonios han dejado de atacar.
+2695|Bienvenidos a mi tienda, la mejor de Lyris. ¿Qué se les ofrece?
+2696|Ciertos ataques de monstruos causan [estados alterados].
+2697|¿Toni, el artesano? Vive en la ciudad baja.
+2698|Espero que la rebelión de la ciudad baja no haya alcanzado a Toni...
+2699|Toni hace los mejores accesorios del mundo.
+2700|Seguro que harían maravillas contra los demonios.
+2701|Lástima que los materiales raros que usa sean tan difíciles de encontrar...
+2702|Aunque se caiga el cielo, la posada nunca cierra sus puertas.
+2703|Bueno, o sea... no tenemos puertas. Pero... agh, ¡ya me entienden!
+2704|Con permiso. Traigo un paquete pa' un tal señor Nelson.
+2705|¡Ah! Aquí mismo, gracias.
+2706|Entregas [Paquete].
+2707|Pero un momento...
+2708|Me habían dicho que lo traería Phu Phten...
+2709|Sí, es largo de contar.
+2710|Apuesto a que otra vez se comprometió con dos a la vez, ¿no?
+2711|Ese acuano se mata trabajando. ¡Cuidado, no te vaya a arrastrar a ti!
+2712|¡Ah! Antes de que se me olvide...
+2713|Déjame darte la recompensa que le prometí a Phu Phten.
+2714|Oh, no, no hace falta...
+2715|Tonterías, es lo normal. El trabajo hay que pagarlo.
+2716|Bueno, está bien. Muy agradecido.
+2718|¿No es el Jefe Kyte el highlander más guapo que han visto?
+2719|Yo amaba al Jefe Kyte... No puedo creer que... ya no esté.
+2720|¡Mátenme de una vez!
+2721|¡Qué vacía es la vida sin el Jefe Kyte que alumbre mis días y mis noches!
+2722|Anoche soñé con el Jefe Kyte... "Vive, Kith", me dijo. "¡VIVE!"
+2723|Me habría desmayado si no hubiera estado durmiendo.
+2724|¡Oh, Jefe! ¡Voy a vivir! ¡Voy a VIVIR!
+2725|A veces, en combate, los objetos curativos sientan mejor que de costumbre.
+2726|¡Pero no cuentes con ello, jovencito!
+2727|¡ESTOY ARRUINADO! ¡AAAAH!
+2728|¿Y a ti qué te pasa?
+2729|Vine a Lyris con el sueño de ser un gran pintor.
+2730|Pero por más que lo intento, ¡no logro crear el tono justo de rojo!
+2731|Esta obra jamás quedará perfetta. ¿¡PARA QUÉ SEGUIR VIVIENDO!?
+2732|¡MÁTENMEEEEEE!
+2733|¡Oye, amigo, cálmate!
+2734|¡Déjenme en paz!
+2735|Somos highlanders, así que...
+2736|no podemos dejar que, ya sabes, te claves ese pincel.
+2737|¿No podemos hacer na' pa' ayudarte?
+2738|¡Oh, claro que sí! ¿Creen que podrían conseguirme [Polvo Rojo]?
+2739|Oí que se saca de las [zesporas].
+2740|No es el tipo de bestia que pueda enfrentar un hombre delicado como yo...
+2741|¡Pero con polvo rojo, sé que podría pintar el rojo sublime que necesito!
+2742|Bueno, bueno. Iremos a buscarte un poco.
+2743|Oh, ¿de verdad? ¡Si hasta te daría un beso!
+2744|Recuerden, el [Polvo Rojo] se saca de las [zesporas].
+2745|Aquí tienes tu polvo.
+2746|¿De veras? Uh, a ver...
+2747|Entregas [Polvo Rojo].
+2748|¡Ahh! ¡Magnífico!
+2749|¡Ahora puedo hacer el rojo perfecto! ¡Si hasta te daría un beso!
+2750|Pero no lo haré. En cambio... ¡te daré esto!
+2751|¡Y ahora, ji, ji, ja! ¡A terminar mi obra maestra!
+2752|¿Y ahora qué pasa?
+2753|¡Sigo con mi gran obra, pero este azul! ¡Me tiene azul de la rabia!
+2754|¿¡PARA QUÉ SEGUIR VIVIENDO!?
+2755|¡Epa, amigo, cálmate!
+2756|Déjanos ayudarte, ¿sí?
+2757|¡Oh, ¿LO HARÍAN?! Muy bien... ¿Podrían traerme un [Pétalo Azul]?
+2758|Oí que se saca de los [nepentes alba].
+2759|¡Con un pétalo azul, sé que podría pintar el azul sublime que necesito!
+2760|Bueno, está bien. Iremos a buscarte uno.
+2761|Recuerden, el [Pétalo Azul] se saca de los [nepentes alba].
+2762|Aquí tienes tu pétalo.
+2763|Entregas [Pétalo Azul].
+2764|¡Ahora puedo hacer el azul perfecto! ¡Si hasta te daría un beso!
+2765|¡¿Otra vez?! ¿Y ahora qué te arruinó?
+2766|¡El negro! ¡No logro un negro lo bastante negro!
+2767|Yo digo que este lo resuelva él.
+2768|Solito.
+2769|¡Ya, ya! ¡Entendido!
+2770|¿Qué necesitas AHORA?
+2771|¡Qué bueno que preguntas! Necesito una [Pluma Azabache].
+2772|Oí que se saca del [Balbylone].
+2773|No es algo que pueda enfrentar un "hombre delicado" como tú, ¿verdad?
+2774|¡Exacto!
+2775|¡Pero con una [Pluma Azabache], sé que podría pintar el negro que necesito!
+2776|Me imagino. Está bien, buscaremos la pluma.
+2777|¿Te parece bien, @n0?
+2778|Qué dura es la vida del highlander...
+2779|Recuerden, la [Pluma Azabache] se saca del [Balbylone].
+2780|¡Listo! ¡Aquí está tu pluma!
+2781|Entregas [Pluma Azabache].
+2782|¡Ahora puedo hacer el negro perfecto! ¡Si hasta te daría un beso!
+2784|¿Ya puedes pintar tu maldito cuadro?
+2785|¡Sí, sí, por supuesto! ¡Si hasta te daría un beso!
+2786|Cuando sea famoso, les venderé mi obra con un fabuloso 30 % de descuento.
+2787|Gracias, pero no, gracias...
+2788|Mi cuadro va muy bien. ¡Pronto todos conocerán mi nombre!
+2792|El paso de la [frontera Bog-Sasaya] está al sur de [Lyris], pero exige un pase.
+2793|¡Y a ver cómo consigues uno! En la delegación no hay gente para emitirlos.
+2794|¡Qué les importa a ellos! Los highlanders cruzan la frontera sin pagar nada.
+2795|Las NUS valoran la independencia política de sus cuatro naciones.
+2796|Pero por suerte todos se llevan bien, así que no hay papeleo en las fronteras.
+2797|Tienen un sistema: en los pasos cuentan a la gente y revisan la carga.
+2798|Si todo coincide con tu pase, te dejan cruzar enseguida.
+2799|¡Lo difícil es conseguir un pase!
+2800|Oí que te uniste a los highlanders. Ya puedes cruzar la [frontera] al sur de [Lyris].
+2801|¿Oíste? ¡El Padre Diamon ha empezado una rebelión!
+2802|Ahora es muy peligroso salir a caminar.
+2803|Me pregunto por qué el Padre Diamon empezó una rebelión.
+2804|¿Cómo se llaman esas cosas horribles que vuelan por ahí? ¿Demonios?
+2805|¿No habrá algún alma valiente que nos libre de ellos?
+2806|Ya quedan menos demonios, pero todavía se ve alguno de vez en cuando.
+2807|¿Qué hacer, qué hacer...?

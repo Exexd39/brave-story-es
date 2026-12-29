@@ -1,0 +1,272 @@
+0|Este... ¿Te gustaría...? ¿Te gustaría tener una avipelea conmigo?
+1|¿Tener una avipelea?
+2|¡Que vengan los pájaros!
+3|No, gracias
+4|Vaya, este... Bueno, grandote... ¿Te doy esto? Este... prueba que ganaste...
+5|¡Obtienes [Pluma de Golguero]!
+6|Este... ¿Te gustaría... ya sabes... conmigo? ¿Otra vez?
+7|Grandote... ¿Te gustaría, este... ya sabes... conmigo? ¿Otra vez?
+8|...Gané. Este... perdón por eso...
+9|Ah. Qué, este... qué lástima.
+10|Este... tienes que atrapar golgueros antes de poder jugar... Lo siento...
+11|Si una prueba quieres superar, tu vida has de cuidar.
+12|Aletea hacia la puerta.
+13|El Guía está bostezando.
+14|Voltea el ave si la luz del sol buscas.
+15|Jamás lo resolverás... ni en mil años.
+16|Soy el Guardián de la Nieve, custodio del Norte y siervo de la Diosa del Destino.
+17|Guardián de la Nieve
+18|¿Llevas mi señal, la señal de la estirpe de la Nieve?
+19|¡Llevo la señal!
+20|¿"Señal"? ¿Qué señal?
+21|Esa arma servirá como la señal que busco.
+22|Portador de mi señal, reconozco tu poder y te concedo uno mayor.
+23|¡Obtienes [Collar de la Nieve]!
+24|¡Fuera! ¡Si no llevas mi señal, abandona este lugar!
+25|Entonces abandona este lugar de inmediato.
+26|Soy el Guardián del Alba, custodio del Este y siervo de la Diosa del Destino.
+27|Guardián del Alba
+28|¿Llevas mi señal, la señal de la estirpe del Alba?
+29|¡Obtienes [Guirnalda del Alba]!
+30|Soy la Guardiana del Sol, custodia del Sur y sierva de la Diosa del Destino.
+31|Guardiana del Sol
+32|¿Llevas mi señal, la señal de la estirpe del Sol?
+33|¡Obtienes [Anillo del Sol]!
+34|Soy el Guardián del Ocaso, custodio del Oeste y siervo de la Diosa del Destino.
+35|Guardián del Ocaso
+36|¿Llevas mi señal, la señal de la estirpe del Ocaso?
+37|¡Obtienes [Brazalete del Ocaso]!
+38|Parece que puedes cambiar hacia dónde mira esta estatua.
+39|¿Mover la estatua?
+40|Moverla
+41|No moverla
+42|¡La estatua del pájaro empieza a batir las alas!
+43|Así termina tu prueba. ¡Ahora, de vuelta con el Guía!
+44|Estatua de Pájaro
+45|¡Algo cae sobre ti desde arriba!
+46|¡Algo te ataca desde detrás de la estatua!
+50|El cofre está vacío.
+51|En las mazmorras repartidas por el mundo de Visión
+52|hay puntos de guardado, las [esferas de memoria], que solo los Viajeros pueden usar.
+53|Si encuentras una en una mazmorra, no olvides detenerte un momento a guardar.
+54|¿Guardar la partida?
+55|Guardar
+56|hay puntos de curación, los [destellos curativos], que solo los Viajeros pueden usar.
+57|Toca el destello para curar HP y estados de todo el grupo y llenar los BP.
+58|Si encuentras uno en una mazmorra, ¡no pierdas la ocasión de curarte!
+59|¡HP y estados curados! ¡BP al máximo!
+60|Ves un portal demoníaco. ¿Quieres saltar adentro?
+61|Sí
+62|No
+63|¡Viajero!
+64|Los Cuatro Guardianes
+65|Nosotros, los guardianes de la Diosa, te interrogaremos antes de que inicies tu viaje.
+66|Luego te concederemos un oficio y el poder para afrontar tu misión.
+67|¿Qué me pides a mí y a la estirpe del Alba?
+68|¡Un valor inquebrantable!
+69|¡Una defensa de hierro!
+70|Entonces valor tendrás.
+71|Entonces tal defensa tendrás.
+72|¿Qué me pides a mí y a la estirpe del Ocaso?
+73|¡Sabiduría para sobrevivir!
+74|¡Poder para aplastar!
+75|Entonces sabiduría tendrás.
+76|Entonces poder tendrás.
+77|¿Qué me pides a mí y a la estirpe de la Nieve?
+78|¡Un cuerpo fuerte!
+79|¡Un cuerpo ágil!
+80|Entonces un cuerpo fuerte tendrás.
+81|Entonces un cuerpo ágil tendrás.
+82|¿Qué me pides a mí y a la estirpe del Sol?
+83|¡Un cuerpo resistente!
+84|¡Una mente resistente!
+85|Entonces un cuerpo resistente tendrás.
+86|Entonces una mente resistente tendrás.
+87|¿Qué dones buscas de los cuatro guardianes de la Diosa?
+88|¡Y bien, Viajero! ¿Te satisfacen tus elecciones?
+89|Este... no estoy seguro...
+90|¡Me satisfacen!
+91|Entonces nos responderás de nuevo, hasta que no quede duda alguna.
+92|Enfrentarás innumerables desafíos, Viajero.
+93|¡Supéralos todos, para que se cumpla tu más ardiente deseo!
+94|¡Vaya, vaya! Qué giro tan curioso han dado las cosas.
+95|Oh, ¿te asusté? Tranquilo, tranquilo, no quiero hacerte daño.
+96|Me llamo Lau. Puedes decirme [Guía Lau].
+97|Sirvo de guía a todos los Viajeros que llegan al mundo de Visión.
+98|Piensa en mí como una especie de... portero, si te es más fácil.
+99|¡Pero lo primero es lo primero! ¿Llevas la [Marca del Viajero]?
+100|Mmm... Sin duda PARECES un Viajero de verdad...
+101|¡En fin! Si no lo eres, igual estás perdido. ¡Sigamos! Ejem.
+102|¡Con ustedes: tus resultados!
+103|Es decir, los de las preguntas que te hicieron los cuatro guardianes.
+104|¡Ejem!/Tu fuerza:@v0./Tu sabiduría:@v1.
+105|Tu constitución es@v0/y tu agilidad es@v1.
+106|Tendrás@v0 HP/y@v1 BP.
+107|¡Oh, mira! Parece que recibiste el don de la resistencia: @v0.
+108|Se te asigna el rango de Valiente Novato, Prototipo @v0.
+109|Y ahora, tu equipo...
+110|Mmm... Bueno, te da un aire elegante...
+111|Más de lo que puedo decir del bribón insolente que llegó poco antes que tú.
+112|Jo, jo... Esa de ahí es el arma del Valiente Novato.
+113|Pero debes superar una prueba antes de que te cuente los jugosos detalles.
+114|Lo que nos lleva a dicha prueba.
+115|¿Te das cuenta de que cumplir tu deseo tiene un precio?
+116|Cuando cruces esta puerta detrás de mí, se pondrán a prueba tu ingenio y tu valor.
+117|Usa esa espada y demuéstrame que tienes agallas para salir victorioso.
+118|Ya no hay vuelta atrás. Tendrás que encontrar la verdadera salida.
+119|Trata de recordar las palabras que oíste a la entrada de la cueva.
+120|Además, puedes usar esos dos objetos brillantes de ahí.
+121|El de la izquierda es una [esfera de memoria]. El otro, un [destello curativo].
+122|Solo los Viajeros pueden usarlos.
+123|Te vendrán bien en esta prueba y en las muchas otras que te esperan.
+124|En otras palabras, ¡pruébalos! Ejem.
+125|Bien, debo volver a la luz del día. ¡Te deseo la mejor de las suertes!
+126|¡Viajero! Bien has hecho en reunir todas nuestras señales.
+127|Sin duda el camino estuvo lleno de peligros.
+128|Sin duda el camino fue duro y cruel.
+129|Sin duda el camino estuvo sembrado de penas.
+130|Pero sin duda el camino tuvo sus destellos de alegría.
+131|El camino sigue, mas nosotros, los cuatro guardianes, te concederemos...
+132|una pequeña parte del poder de nuestra señora, la Diosa del Destino.
+133|¡Obtienes [Diadema de la Diosa]!
+134|¡Quiubo! ¿Qué hay de nuevo?
+135|¿Qué tal si tú y yo nos echamos una avipelea rapidita?
+136|¡Te has puesto bien bravo, amigo! A ver cuándo hay revancha, ¿eh?
+137|¡Gané! Echémonos otra pelea prontito.
+138|Aaah... Pues qué lástima, de veras.
+139|¿Eh? ¡Si no tienes golgueros pa' pelear!
+156|Mmm... Este sendero suele estar abierto. ¿Quién tiró el árbol?
+157|¡Seguro que fueron los lobos barrena de antes! Qué fastidio.
+158|Da igual. De todos modos, el pueblo está hacia el otro lado.
+159|¡¿Por qué me persiguen todos estos lobos barrena?!
+160|Niña
+161|¡O-oye! ¡Tú, el de ahí!
+162|¡GRAAAUR!
+163|Lobos Barrena
+164|¿No sabes reconocer a una damisela en apuros?
+165|¡Sé hombre! ¡Ven acá y ayúdame!
+166|¡La niña se une a tu grupo!
+167|¡Ahora enseñémosles a estos perritos quién manda!
+168|¡Uf, ya basta! ¿De dónde salen todos estos?
+169|@n0.
+170|Voz del Guía Lau
+171|¿Acaso tengo que explicártelo todo? Tu espada... Levántala.
+172|Cuando el combate se ponga feo, puedes hacer destellar la hoja...
+173|y [escapar] del peligro.
+174|¡Algo para salir del paso hasta que aprendas artes de bravura!
+175|Cuando el combate se ponga feo, úsala para cegar un momento a tus enemigos.
+176|En fin, manos a la obra.
+177|¡Guau! ¿Qué fue eso? ¡¿Magia?!
+178|Ah... Mmm, supongo que te debo al menos un "gracias" antes de llenarte de preguntas.
+179|Me llamo Yuno. Vivo en el pueblo de Lanka, a la salida del bosque.
+180|Creo que no te había visto por aquí... ¿Vienes de Gasara? ¿De Villalágrima?
+181|...¿"Juponés"? Mmm, nunca había oído hablar de eso...
+182|¿Qué? ¿Por qué me miras así? ¿Tengo algo en la cara?
+183|Ah, ¿mis orejas? Soy mestiza. Mitad felina, mitad ankha. ¿Por?
+184|...¡No me digas que nunca oíste hablar de los felinos!
+185|¡Buaaa, ja, ja! Ay, no me tomes el pelo.
+186|Me... me estás tomando el pelo, ¿verdad?
+187|Mmm, espera un momento... Ahora que lo pienso, ¿cómo es que sabes magia?
+188|¡Ahh! ¡Santos darbabas! ¿Eres...? No serás, por casualidad, ¡¿un VIAJERO?!
+189|Sí... ¿Por qué?
+190|¿Son raros los Viajeros?
+191|¡¿D-de verdad?! ¡Solo sabía de Viajeros por cuentos! ¡Nunca pensé conocer a uno!
+192|¡Pues claro que son raros! ¡Los Viajeros solo vienen del mundo real!
+193|¡Guau! O sea... guau. ¡Eres... eres un VIAJERO!
+194|Mmm... Pero, ¿sabes?, siempre creí que eran grandotes, fornidos y de pecho peludo.
+195|No sabía que un niño como tú pudiera ser uno.
+196|¡Nadie te preguntó!
+197|¿Y tú no eres una niña?
+198|¡Ja, ja, ja! Perdón, perdón. No te enojes.
+199|¡Ja, ja, ja! En eso tienes razón.
+200|Bueno, Viajero. ¿Tienes nombre?
+201|¿@n0? Guau... qué nombre tan interesante.
+202|Oye, @n0, ¿quieres venir a mi casa? Mi familia tiene una posada en [Lanka].
+203|Me salvaste el pellejo, ¡así que lo mínimo es darte comida y cama esta noche!
+204|Anda, sabes que quieres. ¿Verdad? ¿Verdad?
+205|¡Claro que sí! Seguro que estás pensando: "¡Yuno sabe lo que hace!".
+206|El pueblo de [Lanka] queda cerca, al sur, en cuanto salgamos del bosque.
+207|Así que basta de charla. ¡Pongámonos en marcha!
+208|   --Artes de bravura/   y BP (Poder de Valor)--
+209|Tú y tu grupo pueden usar [artes de bravura] especiales si acumulan [BP].
+210|Los BP que necesitas se acumulan al causar daño a los enemigos.
+211|Los daños grandes o en combo dan aún más BP.
+212|¡Acumula muchos BP y sácales todo el jugo a tus artes de bravura!
+213|Por desgracia, un valiente novato no puede usarlas hasta encontrar una gema.
+214|Por ahora, la [Melodía Sanadora] de Yuno será la que cure tus HP en combate.
+215|Bueno, ya tenemos la [Miel Selecta] que necesitábamos.
+216|...Qué lindo volver al Bosque de Lanka, ¿no?
+217|Aquí nos conocimos tú y yo, @n0... ¿Te acuerdas?
+218|Gracias por salvarme el pellejo aquella vez, je, je.
+219|...Ha pasado tiempo, ¿eh? Parece que fue ayer.
+220|¡Pero a ti y a mí todavía nos quedan un montón de aventuras!
+221|Bueno, ¿qué tal si volvemos a [Sakawa] a entregar esta miel?
+222|¡Oigan! ¡Atrás!
+223|Voz de Niña
+224|GRRRRR...
+225|Gruñido de Bestia
+226|¿Eh? ¿Viste eso?
+227|¡Mira! ¡Justo ahí, @n0!
+228|¡Es un anillo!
+229|Debe de ser el accesorio que se le cayó a la señorita Maree.
+230|¡Obtienes [Anillo de Maree]!
+231|¡Genial! ¡Misión cumplida! Volvamos rápido a Lanka.
+232|¿Mmm? ¿Qué es ese ruido?
+233|¡GRAAAAH!
+234|Grito Extraño
+235|¡Está encima de nosotros!
+236|¡Ahí viene, @n0!
+237|¡Te vas a arrepentir de haber venido al Bosque de Lanka!
+238|Misión cumplida.
+239|Volvamos a informar.
+240|¿Eh? ¿Y ustedes quién diantres son?
+241|Ahh, ya caigo. O sea que el viejo Vortus los mandó a ustedes,
+242|y quiere que les enseñe a estos dos qué es una [avipelea]. ¿Va por ahí la cosa?
+243|Sí, señor. ¿Qué dices?
+244|¡Pues claro! ¡Ya sabes cuánto me gustan las [avipeleas]!
+245|¡Ja! Muy bien.
+246|Entonces dame un momento para explicarles el deporte antes de que empiecen.
+247|¡Ejem! En las [avipeleas], dos rivales enfrentan a sus pájaros...
+248|en una batalla campal de infarto, estremecedora y... ¡insoportablemente TIERNA!
+249|Cuando los dos sueltan a todos sus golgueros, ¡EMPIEZA el todos contra todos!
+250|Si un pájaro se queda sin HP, DEBE abandonar el campo de batalla.
+251|La BARRA sobre la cabeza de cada pájaro muestra los HP que le quedan.
+252|El que acabe PRIMERO con los pájaros de su rival... ¡GANA!
+253|Si el tiempo se ACABA sin un ganador CLARO, el retador PIERDE.
+254|Y lo más CRUCIAL: ¡DEBES animar a tus PAJARITOS a TODO PULMÓN! Uf, uf...
+255|¡Yujuuu! ¡Yo animo! ¡A lo grande!
+256|¡¡¡ESPLÉNDIDO!!! Uf, uf...
+257|Uf, creo que me ganó la pasión... Perdón por eso.
+258|¡Ja, ja! Eres todo un [SNOB]... Bien por ti.
+259|Bueno, ¿qué tal si empezamos esta pelea?
+260|¡Sí! ¡Aplástalo, @n0! Digo, este... ¡aplástenlo, pajaritos de @n0!
+261|Toda buena pelea empieza con estas cuatro palabras:
+262|"[¡Que vengan los pájaros!]"
+263|¡Uf! Buena pelea.
+264|Y así es una avipelea. ¿Qué te pareció? ¿No son ADORABLES los pájaros?
+265|¡Claro que sí! ¡Creo que ya soy fan de las [avipeleas]!
+266|¡Qué maravilla!
+267|Toma. Como recuerdo de tu primera pelea, te doy esta [Pluma de Golguero].
+268|¡Vaya, qué suerte!
+269|Por todo Visión hay gente que ama las [avipeleas] tanto como nosotros.
+270|Habla con los avipeleadores de las mazmorras y di las palabras mágicas:
+271|"¡Que vengan los pájaros!"
+272|¡Si les ganas, conseguirás más [Plumas de Golguero]!
+273|Claro, te toparás con más de un rival duro...
+274|¡pero si juntas suficientes plumas, algo bueno va a pasar!
+275|¡Gracias! Las juntaremos todas. ¿Verdad, @n0?
+276|¡Gracias por tu ayuda, Kee Tarma! Bueno, mejor seguimos nuestro camino.
+277|¡No hay de qué! Siempre estoy listo pa' la revancha... ¡así que vuelvan!
+278|Me paso los días aquí esperando rivales, así que no me fallen.
+279|¡Claro que no! Vendremos pronto. ¡Y gracias otra vez!
+283|Oh, no... Este árbol caído bloquea el sendero...
+284|En fin. Podemos ir por otro lado. Igual el pueblo no queda por aquí.
+285|Me encantaría saber cómo rayos esos lobos barrena tiraron un árbol tan grueso...
+286|Ojalá no hayan bloqueado también el sendero para salir del bosque.
+287|¡Bienvenido, muchacho! Vienes a una avipelea, ¿eh?
+288|¡Mmm! Te crees fuerte, ¿eh? Está bien, toma esto como prueba de que ganaste.
+289|Peleamos otra vez, ¿eh? Déjame recuperar mi honor, ¿eh? ¿Eh? ¿Eh? ¿Eh?
+290|¡Mmm! Te crees fuerte, ¿eh? MÁS TE VALE volver a pelear conmigo, ¿eh? ¿Eh? ¿Eh?
+291|¡Ja! Gané, ¿eh? Vuelve cuando quieras, ¿eh? Te barreré el piso, ¿eh?
+292|¡Jo, jo! Un cobarde, ¿eh? Anda, corre a casa con tu mami.
+293|Consigue unos golgueros para que tengamos una avipelea, ¿eh?

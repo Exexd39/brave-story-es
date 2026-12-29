@@ -1,0 +1,762 @@
+0|Rablin
+1|Un cruce entre una rata y un duende.
+2|Cueva de las Pruebas y otros
+3|Rablin Guerrero
+4|Rablin con espada. Algo más fuerte que el rablin común.
+5|Oeste de Bog y otros
+6|Rablin Pícaro
+7|Un rablin arquero. Cobarde: solo ataca de lejos.
+8|Bosque de Lanka y otros
+9|Rablin Mago
+10|Un rablin que usa magia. Este sí tiene algo de cerebro.
+11|Hobrablin
+12|La versión de lujo del rablin.
+13|Foresta Morgana y otros
+14|Hobrablin Espadachín
+15|Un hobrablin armado con una espada.
+16|Sur de Arikita y otros
+17|Hobrablin Pícaro
+18|Un hobrablin que ataca con arco y flechas.
+19|Hobrablin Mago
+20|Un hobrablin que usa magia.
+21|Rinorco
+22|Cruza un orco con un rinoceronte y esto es lo que sale.
+23|Caverna Fronteriza y otros
+24|Rinorco Arquero
+25|Un rinorco, en versión arquero.
+26|Gran Rinorco
+27|Una versión mejorada del rinorco.
+28|Hospital Triankha y otros
+29|Gran Rinorco Arquero
+30|Un gran rinorco que ataca con arco y flechas.
+31|Lobo Barrena
+32|Lobo mutante. Abre las fauces como en espiral.
+33|Desierto sin Retorno y otros
+34|Lobo Barrena Blanco
+35|Un lobo barrena que prefiere el frío.
+36|Zona de Dela Rubesi y otros
+37|Lobo Barrena Vil
+38|Lobo barrena feísimo con un aliento fétido. ¡Apesta!
+39|Centro de Arikita y otros
+40|N'bara
+41|Se parece a un armadillo. Suele ser muy manso.
+42|Cerca de la frontera Bog-Sasaya y otros
+43|Conejito
+44|Parece un conejo. ¡Mejor no toques esa zanahoria!
+45|Conejito de Nieve
+46|Un conejito que vive en zonas frías. Qué lindos son...
+47|Conejito del Desierto
+48|Un conejito del desierto. Da unas patadas tremendas.
+49|Darbaba
+50|Parece una vaca. Los salvajes se ven bastante feroces.
+51|Nacht y otros
+52|Naumanni
+53|Como un elefante, pero su trompa es en realidad la boca.
+54|Plesioasta
+55|Parece una jirafa. Odia la magia y ama comer hojas.
+56|Guarida de Bandidos y otros
+57|Plesiopica
+58|Más fuerte que el plesioasta. Estornuda horrible.
+59|Plesiolanza
+60|El más fuerte de los plesioastas. Va muy en serio.
+61|Norte de Arikita y otros
+62|Pájaro Pedernal
+63|Ave con la cabeza en llamas. Amiga de los conejitos.
+64|Este de Bog y otros
+65|Pájaro Llama
+66|Algo más fuerte que el pedernal. Se veía... ardiente.
+67|Pájaro Infernal
+68|El más fuerte de los pájaros de fuego. ¡Un infierno!
+69|Albastroz
+70|Un ave gigantesca con un pico brutal.
+71|Vulcano
+72|Un ave enorme que se cura sola, como un fénix.
+73|Isla Prohibida y otros
+74|Rablin de Guerra
+75|Un luchador de la tribu rablin. Es su guardia de élite.
+76|La Gran Grieta
+77|Rablin Jack
+78|Un comando rablin.
+79|Guarida de Bandidos
+80|Reina Rablin
+81|La autoproclamada reina de los rablins.
+82|Rey Rablin
+83|El autoproclamado rey de los rablins.
+84|Rinorco Titán
+85|Un rinorco colosal. Podría haber sido luchador de sumo.
+86|Lobo Barrena Perdido
+87|Un lobo barrena que salió del desierto por error.
+88|Bosque de Lanka
+89|Conejito de Metal
+90|¡Qué liso y brillante! Vive rápido y muere duro.
+91|Isla Prohibida
+92|Grogg
+93|Se parece mucho a una rana. ¡Me encantan sus burbujas!
+94|Grogg Cornudo
+95|Una rana a la que le salió un cuerno. Debe doler...
+96|Catedral de Cistina y otros
+97|Grogg Venenoso
+98|Un grogg venenoso. Nota: ¡lejos de su lengua!
+99|Ciénaga del Pesar y otros
+100|Grogg Carmesí
+101|Un grogg rojo. Si te lame, te vas a llevar un susto.
+102|Lago Subterráneo y otros
+103|Lagarraptor
+104|Parece un lagarto. ¡Qué mandíbula tan increíble!
+105|Cueva Costera y otros
+106|Lagarraptor Venenoso
+107|Un lagarraptor que escupe veneno. ¡Ten cuidado!
+108|Anguis
+109|Parece una serpiente llena de patitas horripilantes.
+110|Anguis del Fango
+111|Un anguis venenoso. Tiene ojos que asustan.
+112|Anguis Blanco
+113|Un anguis blanco como la nieve. Su mordida paraliza.
+114|Karacol
+115|No es un caracol cualquiera. Esas púas deben doler.
+116|Karacol Rodante
+117|Un poco más fuerte que el karacol, pero no mucho.
+118|Testudo
+119|Una tortuga enorme. Suele ser mansa.
+120|Rey Testudo
+121|Un testudo robusto. Se ve bien pesado.
+122|Guarida Demoníaca y otros
+123|Giraña
+124|Un pez que busca comida en tierra. ¡Pega fuerte!
+125|Giraña Sangrienta
+126|Una giraña feroz, aunque también algo tímida.
+127|Aronaga
+128|El típico pez... humano. Me recuerda a una arowana.
+129|Mistinaga
+130|Un hombre pez que sabe usar magia.
+131|Tiburcroac
+132|Salió del mar por comida, y no está nada contento.
+133|Tiburcroac Furioso
+134|Un tiburcroac de mal carácter.
+135|Nero
+136|Una especie de calamar. También lanza tinta.
+137|Lago Subterráneo
+138|Cangrejo Bugabú
+139|Un ermitaño bestial. La piedra que carga pesa mucho.
+140|Cueva Costera
+141|Voldaña
+142|Una giraña con un poder inmenso.
+143|Karacol de Metal
+144|Un karacol que no se queda quieto ni un momento.
+145|Norte de Arikita
+146|Lagarraptor Rex
+147|Un lagarraptor rojo y enorme.
+148|Ciénaga del Pesar
+149|Cangrejo Gigante
+150|Un cangrejo enorme. No creo que sea muy rico.
+151|Abejárbol
+152|Avispa que vive en los árboles. No la molestes.
+153|Véspido
+154|Una abeja grande. Cuatro juntas serían un problema.
+155|Giga Véspido
+156|Un véspido más fuerte. Ama el néctar de las flores.
+157|Véspido Negro
+158|Un véspido negro. Su aguijón te hace sentir aislado.
+159|Polilla Hada
+160|¿La galana de los insectos? Cuidado con su patada.
+161|Hada Venenosa
+162|Será linda para algunos, ¡pero es venenosa!
+163|Príncipe Insecto
+164|El príncipe de los bichos. Todo un rompecorazones.
+165|Emmet
+166|¿Una hormiga soldado? Me da escalofríos. Usa lanza.
+167|Emmet Tirador
+168|Hormiga soldado con arco. Tiene la cabeza alargada.
+169|Ruinas del Desierto y otros
+170|Emmet Martillo
+171|Una hormiga soldado armada con un martillo.
+172|Archiemmet
+173|Hormiga soldado diabólica. Horrible. Y además muerde.
+174|Archiemmet Tirador
+175|Un archiemmet con arco. Su mordida es puro dolor.
+176|Archiemmet Martillo
+177|Un archiemmet que blande un martillo.
+178|Lord Emmet
+179|¿Un oficial de las hormigas? Este sí que se ve genial.
+180|Colonia Emmet y otros
+181|Emmet Tirano
+182|La hormiga más ruda del barrio. Nadie la supera en defensa.
+183|La Gran Grieta y otros
+184|Patas Chuecas
+185|Araña de patas flacas. Sus garras envenenan.
+186|Mami Patas Chuecas
+187|Una araña robusta. ¡Cuidado con su telaraña!
+188|Papi Patas Chuecas
+189|El rey de los arácnidos.
+190|Helldegard
+191|Hormiga león con pinzas feas. Le encanta comer emmets.
+192|Colonia Emmet
+193|Emmestina
+194|La reina de los emmets. Vaya que dio pelea.
+195|Véspido Gaia
+196|Un véspido muy tenaz.
+197|Guerrero
+198|Un guerrero malvado. Siempre presume ante las damas.
+199|Maestro Espadachín
+200|Un espadachín maligno con aires de samurái.
+201|Minas de Paulta y otros
+202|Caballero Negro
+203|Un caballero maligno. Hace de todo, hasta magia.
+204|Stengel Negro
+205|Exguerrero stengel que siguió el camino del mal.
+206|Santuario de Cristal y otros
+207|Stengel Oscuro
+208|Exesgrimista stengel que siguió el camino del mal.
+209|Stengel Maligno
+210|Excaballero stengel que siguió el camino del mal.
+211|Seductora
+212|Una hechicera cruel. Si se carga, su magia es mortal.
+213|Seductora Oscura
+214|Una hechicera oscura. Es linda, pero peligrosa.
+215|Bandido Peligroso
+216|Un bandido que asola Visión. Tiene muchos amigos.
+217|Arquero Peligroso
+218|Un bandido con arco. Cura a los suyos con hierbas.
+219|Pirata Peligroso
+220|El azote de los mares de Visión. Canta muy bien.
+221|Dusty
+222|El mayor de los tres bandidos acuanos.
+223|Lucky
+224|El segundo de los tres bandidos acuanos.
+225|Ned
+226|El menor de los tres bandidos acuanos.
+227|Mari
+228|La mayor de las tres bandidas felinas.
+229|Cait
+230|La segunda de las tres bandidas felinas.
+231|Ashlee
+232|La menor de las tres bandidas felinas.
+233|Kashin Kogi
+234|Un mago de primera, pero malvado hasta la médula.
+235|Minas de Paulta
+236|Viajero Rei
+237|Otro Viajero. Parece mago. Tendrá edad de prepa.
+238|Habitación de hospital
+239|Hechicero Rei
+240|Invocó al dragón Volgh. Fue una pelea muy dura.
+241|Hospital Triankha
+242|Gran Mago Rei
+243|Rei con la Gema de la Oscuridad. Era poderosísimo.
+244|Murasame
+245|¡Un ninja de verdad! ¡Increíble!
+246|Tres-Trenzas
+247|Una bruja que solo vive para su cabello...
+248|La Ilustrísima
+249|Una hechicera que lleva a los hombres a la perdición.
+250|Catedral de Cistina
+251|Sheng
+252|Un tipo solitario y muy, MUY poderoso.
+253|Gorbioth
+254|Un demonio varonil. Cuidado con la boca de su pecho.
+255|Gorbioth Vil
+256|Un gorbioth más poderoso.
+257|Ajheed
+258|Un demonio regordete de voz atronadora.
+259|La Oscuridad y otros
+260|Ajheed Estigio
+261|Más fuerte que el ajheed. Muy ágil para su tamaño.
+262|Vampiresa
+263|Una diablesa coqueta. ¡No caigas en la tentación!
+264|Súcubo
+265|Diablesa aún más coqueta. Esas garras deben doler.
+266|Illuyanka
+267|Demonio de muchas cabezas que escupe fuego. Da miedo.
+268|Balbylone
+269|Demonio que absorbe la vida. Lo invocó Mitsuru.
+270|Rey Demonio Avira
+271|Mitad ballena, mitad hombre: señor de los demonios. Enorme.
+272|Guarida Demoníaca
+273|Volgh
+274|Volgh, el dragón ígneo. Lamento haber luchado contra él.
+275|Onba
+276|Esta villana usó a los Viajeros para acabar con la Diosa.
+277|Torre del Destino
+278|Metatrón
+279|Un mal antiguo, sellado en lo más hondo de la tierra.
+280|Sombra
+281|La maldad de mi propio corazón, hecha realidad.
+282|Illuyanbulg
+283|Bestia de muchas cabezas. Este monstruo mató a Kyte.
+284|Gorbioth Rojo
+285|Un gorbioth rojo. Esperaba algo más temible.
+286|Dragón Azul
+287|Un demonio con forma de dragón.
+288|Zespora
+289|Hongo andante de esporas mortales. No comer.
+290|Gran Zespora
+291|Un hongo asqueroso. Eso sí, sabe bailar.
+292|Treant de Papel
+293|Un árbol monstruoso. Vive una abeja en su "cabeza".
+294|Treant Marchito
+295|Árbol monstruoso de fruta madura y venenosa.
+296|Plantasmágora
+297|Parece una mandrágora. Es peligrosa si se enoja.
+298|Nepente
+299|Planta demonio llena de un dulce néctar.
+300|Nepente Alba
+301|Un nepente de malas. Dispara semillas muy potentes.
+302|Gólem
+303|Un monstruo de piedra. Su palmada te deja tonto.
+304|Gólem de Hielo
+305|Un gólem de hielo. Cuidado con su aliento ártico.
+306|Gólem de Sombra
+307|Un gólem negro. Su aliento oscuro da mucha tristeza.
+308|Cofre Farsante
+309|Monstruo disfrazado de cofre. ¡Yo sí me la creí!
+310|Dentro de un cofre
+311|Cofre Tramposo
+312|Una versión más peligrosa del cofre farsante.
+313|Cofre Asesino
+314|El más letal de los cofres falsos.
+315|Fashtalha
+317|¡Estatua viva de cristal! Hay una galaxia en su rostro.
+318|Santuario de Cristal
+319|Dogra Shagara
+320|¡Un esqueleto vivo! Sin uno, no sería un RPG.
+321|Shagara Errante
+322|Un esqueleto espadachín. Con espada y todo.
+323|Shagara Lancero
+324|Un esqueleto jinete. Hasta tiene su lanza.
+325|Shagara del Caos
+326|Shagara errante más fuerte. Se niega a quedarse muerto.
+327|Shagara Necro
+328|Un lancero más fuerte. Odia a los vivos.
+329|Payaso Espectral
+330|El típico espíritu. ¡A mí no me asustan los fantasmas!
+331|Payaso Aullador
+332|Un espíritu vengativo. ¿Qué habrá tras la máscara...? *brr*
+333|Papiro Zafiro
+334|Un libro poseído. Nadie sabe qué criatura lo habita.
+335|Papiro Rubí
+336|¡Qué linda letra! ¿Será el fantasma de un escritor?
+337|Alquemón
+338|Un tipo de espíritu, envuelto en una niebla misteriosa.
+339|Alquemón Dragón
+340|El alquemón volvió a vengarse, y trajo un dragón.
+341|Tatsuya
+346|Yuno
+353|Sogreth
+354|Meladee
+355|Leynart
+356|Ropple
+357|Wataru
+358|Mitsuru
+359|Meena
+360|Kee Keema
+361|Kutz
+362|Anillo de Vida
+363|Sube muy poco los HP máximos.
+364|Plano de Vida 1
+365|Anillo de Fuerza
+366|Sube muy poco la fuerza.
+367|Plano de Fuerza 1
+368|Anillo de Barrera
+369|Sube muy poco la constitución.
+370|Plano de Defensa 1
+371|Anillo de Rapidez
+372|Sube muy poco la agilidad.
+373|Plano de Velocidad 1
+374|Anillo de Hechicería
+375|Sube muy poco la sabiduría.
+376|Plano de Hechicería 1
+377|Anillo de Valor
+378|Sube muy poco los BP máximos.
+379|Plano de Valor 1
+380|Anillo Potenciador
+381|Mejora los objetos curativos (poco).
+382|Plano de Curación 1
+383|Anillo Disuasivo
+384|Aparecen menos enemigos al llevarlo puesto.
+385|Plano de Marcha 1
+386|Llamado de Bale
+387|Aparecen más enemigos al llevarlo puesto.
+388|Plano de Marcha 2
+389|Anillo de Memoria
+390|Sube la EXP que se gana en combate.
+391|Plano de Experiencia 1
+392|Anillo Sanguijuela
+393|Absorbe HP según el daño causado (poco).
+394|Plano de Absorción 1
+395|Anillo de Bandido
+396|Más botín en combate (un poco).
+397|Plano de Fortuna 1
+398|Anillo de Garra
+399|Baja la agilidad, pero sube la constitución.
+400|Plano Extraño 1
+401|Anillo del Sol
+402|Anillo que recupera HP cada turno (Yuno).
+403|Anillo del Cielo
+404|Mucho más botín en combate.
+405|Plegaria Ankha
+406|Sube mucho la fuerza y la sabiduría.
+407|Plano de Plegaria 1
+408|Plegaria Felina
+409|Sube mucho los BP máximos y la agilidad.
+410|Plano de Plegaria 2
+411|Plegaria Acuana
+412|Sube mucho los HP máximos y la constitución.
+413|Plano de Plegaria 3
+414|Plegaria Pankin
+415|Sube mucho los BP máximos y la sabiduría.
+416|Plano de Plegaria 4
+417|Plegaria Bestiana
+418|Sube mucho la fuerza y la constitución.
+419|Plano de Plegaria 5
+420|Anillo Resistente
+421|Resistencia baja: veneno y parálisis.
+422|Plano Corporal 1
+423|Anillo Mental
+424|Resistencia baja: confusión, olvido, aislamiento.
+425|Plano Mental 1
+426|Anillo de Invasor
+427|Sube la fuerza y la resistencia al veneno.
+428|Plano de Estratega 1
+429|Anillo de Sabio
+430|Sube algo los BP máximos y la sabiduría.
+431|Plano Compuesto 4
+432|Brazalete de Vida
+433|Sube algo los HP máximos.
+434|Plano de Vida 3
+435|Brazalete de Fuerza
+436|Sube algo la fuerza.
+437|Plano de Fuerza 3
+438|Brazalete de Barrera
+439|Sube algo la constitución.
+440|Plano de Defensa 3
+441|Brazalete de Rapidez
+442|Sube algo la agilidad.
+443|Plano de Velocidad 3
+444|Brazal. de Hechicería
+445|Sube algo la sabiduría.
+446|Plano de Hechicería 3
+447|Brazalete de Valor
+448|Sube algo los BP máximos.
+449|Plano de Valor 3
+450|Brazal. Antiveneno
+451|Da gran resistencia al veneno.
+452|Plano de Inmunidad 2
+453|Brazal. Antiparálisis
+454|Da gran resistencia a la parálisis.
+455|Plano de Inmunidad 4
+456|Brazal. Anticonfusión
+457|Da gran resistencia a la confusión.
+458|Plano de Inmunidad 6
+459|Brazalete Antiolvido
+460|Da gran resistencia al olvido.
+461|Plano de Inmunidad 8
+462|Brazal. Antisoledad
+463|Da gran resistencia al aislamiento.
+464|Plano de Inmunidad 10
+465|Brazalete Potenciador
+466|Mejora los objetos curativos (mucho).
+467|Plano de Curación 3
+468|Brazal. de Iniciativa
+469|Más opciones de atacar primero.
+470|Plano de Estrategia 1
+471|Brazalete de Alerta
+472|Menos riesgo de que te tomen por sorpresa.
+473|Plano de Estrategia 2
+474|Brazalete de Vampiro
+475|Absorbe HP según el daño causado (mucho).
+476|Plano de Absorción 3
+477|Brazalete de Pirata
+478|Más botín en combate (mucho).
+479|Plano de Fortuna 3
+480|Amuleto Emmet
+481|Baja los HP máximos, pero sube la fuerza.
+482|Plano Extraño 2
+483|Brazalete del Ocaso
+484|Brazalete que recupera HP cada turno (Ropple).
+485|Brazalete de la Diosa
+486|Brazalete que recupera HP cada turno (héroe).
+487|Pulsera del Cielo
+488|Sube mucho la EXP que se gana en combate.
+489|Brazalete Resistente
+490|Resistencia alta: veneno y parálisis.
+491|Plano Corporal 3
+492|Brazalete Mental
+493|Resistencia alta: confusión, olvido, aislamiento.
+494|Plano Mental 3
+495|Brazalete de Vendaval
+496|Sube la agilidad y la resistencia a la confusión.
+497|Plano de Estratega 3
+498|Brazalete de Gigante
+499|Sube algo los HP y los BP máximos.
+500|Plano Compuesto 3
+501|Brazalete de Bruto
+502|Sube algo la fuerza y la constitución.
+503|Plano Compuesto 5
+504|Collar de Vida
+505|Sube un poco los HP máximos.
+506|Plano de Vida 2
+507|Collar de Fuerza
+508|Sube un poco la fuerza.
+509|Plano de Fuerza 2
+510|Collar de Barrera
+511|Sube un poco la constitución.
+512|Plano de Defensa 2
+513|Collar de Rapidez
+514|Sube un poco la agilidad.
+515|Plano de Velocidad 2
+516|Collar de Hechicería
+517|Sube un poco la sabiduría.
+518|Plano de Hechicería 2
+519|Collar de Valor
+520|Sube un poco los BP máximos.
+521|Plano de Valor 2
+522|Collar Antiveneno
+523|Da algo de resistencia al veneno.
+524|Plano de Inmunidad 1
+525|Collar Antiparálisis
+526|Da algo de resistencia a la parálisis.
+527|Plano de Inmunidad 3
+528|Collar Anticonfusión
+529|Da algo de resistencia a la confusión.
+530|Plano de Inmunidad 5
+531|Collar Antiolvido
+532|Da algo de resistencia al olvido.
+533|Plano de Inmunidad 7
+534|Collar Antisoledad
+535|Da algo de resistencia al aislamiento.
+536|Plano de Inmunidad 9
+537|Collar Potenciador
+538|Mejora los objetos curativos (medio).
+539|Plano de Curación 2
+540|Collar de Memoria
+541|Sube bastante la EXP que se gana en combate.
+542|Plano de Experiencia 2
+543|Collar de Murciélago
+544|Absorbe HP según el daño causado (medio).
+545|Plano de Absorción 2
+546|Collar de Ladrón
+547|Más botín en combate (medio).
+548|Plano de Fortuna 2
+549|Alma Alegre
+550|Pensamientos perdidos del mundo real, condensados.
+551|Plano Espiritual 1
+552|Alma Extraña
+553|Plano Espiritual 2
+554|Alma Atormentada
+555|Plano Espiritual 3
+556|Alma Serena
+557|Plano Espiritual 4
+558|Sed de Helldegard
+559|Baja la fuerza, pero recupera HP al recibir ataques.
+560|Plano Extraño 3
+561|Gargantilla Tentáculo
+562|Baja los BP máximos, pero sube los HP máximos.
+563|Plano Extraño 4
+564|Collar de la Nieve
+565|Collar que recupera HP cada turno (Sogreth).
+566|Gargantilla Infernal
+567|Accesorio hecho por el legendario maestro artesano.
+568|Collar Resistente
+569|Resistencia media: veneno y parálisis.
+570|Plano Corporal 2
+571|Collar Mental
+572|Resistencia media: confusión, olvido, aislamiento.
+573|Plano Mental 2
+574|Collar de Defensor
+575|Sube la constitución y la resistencia a la parálisis.
+576|Plano de Estratega 2
+577|Collar de Cazador
+578|Sube algo los BP máximos y la agilidad.
+579|Plano Compuesto 2
+580|Emblema de Vida
+581|Sube bastante los HP máximos.
+582|Plano de Vida 4
+583|Emblema de Fuerza
+584|Sube bastante la fuerza.
+585|Plano de Fuerza 4
+586|Emblema de Barrera
+587|Sube bastante la constitución.
+588|Plano de Defensa 4
+589|Emblema de Rapidez
+590|Sube bastante la agilidad.
+591|Plano de Velocidad 4
+592|Emblema de Hechicería
+593|Sube bastante la sabiduría.
+594|Plano de Hechicería 4
+595|Emblema de Valor
+596|Sube bastante los BP máximos.
+597|Plano de Valor 4
+598|Listón
+599|Leve resistencia a todos los estados alterados.
+600|Plano de Inmunidad 11
+601|Listón Mágico
+602|Algo de resistencia a todos los estados alterados.
+603|Plano de Inmunidad 12
+604|Listón Mariposa
+605|Gran resistencia a todos los estados alterados.
+606|Plano de Inmunidad 13
+607|Medalla SNOB Novato
+608|Marca del novato. Más BP por turno (muy poco).
+609|Plano de Ave 1
+610|Medalla SNOB Luchador
+611|Marca del buen luchador. Más BP por turno (poco).
+612|Plano de Ave 2
+613|Medalla SNOB Maestro
+614|Marca del veterano. Más BP por turno (medio).
+615|Plano de Ave 3
+616|Medalla SNOB Campeón
+617|Marca de la leyenda. Más BP por turno (mucho).
+618|Plano de Ave 4
+619|Guirnalda del Alba
+620|Guirnalda que recupera HP cada turno (Leynart).
+621|Diadema de la Diosa
+622|Diadema que recupera HP cada turno (Meladee).
+623|Emblema Infernal
+624|Amuleto Infernal
+625|Emblema de Ingenio
+626|Sube la sabiduría y la resistencia al olvido.
+627|Plano de Estratega 4
+628|Emblema de Caballero
+629|Sube algo la fuerza y la sabiduría.
+630|Plano Compuesto 1
+631|Emblema Dragón Ígneo
+632|Sube mucho la fuerza.
+633|Plano de Dragón 1
+634|Emblema Dragón Marino
+635|Sube mucho la constitución.
+636|Plano de Dragón 2
+637|Emblema Dragón Alado
+638|Sube mucho la agilidad.
+639|Plano de Dragón 3
+640|Emblema Dragón Blanco
+641|Sube mucho la sabiduría.
+642|Plano de Dragón 4
+643|Emblema Dragón Azul
+644|Sube mucho los HP máximos.
+645|Plano de Dragón 5
+646|Hombreras de Cuero
+647|Hombreras de cuero muy resistentes.
+648|Hombreras Cuero Duro
+649|Hombreras hechas con pieles de calidad.
+650|Hombreras de Bronce
+651|Hombreras forjadas en bronce.
+652|Hombreras de Hierro
+653|Hombreras de hierro, algo pesadas.
+654|Hombreras de Acero
+655|Hombreras ligeras forjadas en acero.
+656|Hombreras de Plata
+657|Hombreras de plata, bonitas y resistentes.
+658|Hombreras Reforzadas
+659|Hombreras a medida con una defensa superior.
+660|Hombreras Repelentes
+661|Hombreras diseñadas para rebotar ataques.
+662|Hombreras Oscuras
+663|Imbuidas de oscuridad. Curan solo la mitad.
+664|Hombreras del Valor
+665|Hombreras dignas de los más valientes.
+666|Hombreras Dragón
+667|Duras hombreras con la llama de un dragón ígneo.
+668|Brazal de Cuero
+669|Un brazal firme para disparar con arco.
+670|Brazal de Piel
+671|Brazal duradero hecho de las mejores pieles.
+672|Brazal de Bronce
+673|Un brazal firme hecho de bronce.
+674|Brazal de Hierro
+675|Un brazal firme hecho de hierro.
+676|Brazal de Acero
+677|Un brazal ligero forjado en acero.
+678|Guante Tensor
+679|Un guante que permite tensar cualquier arco.
+680|Brazal de Plata
+681|Elegante brazal de plata con gran defensa.
+682|Brazal de Vendaval
+683|Un brazal de combate que también protege.
+684|Brazal Demoníaco
+685|Un brazal siniestro que vuelve más lento.
+686|Brazal Celestial
+687|Un brazal adornado con las estrellas de la noche.
+688|Brazal del Sol
+689|Un brazal con el poder de la Guardiana del Sol.
+690|Conchas de Cuero
+691|Armadura de conchas, hecha de cuero de lagarraptor.
+692|Espaldares de Hierro
+693|Pesados espaldares de hierro forjado.
+694|Espaldares Macizos
+695|Espaldares de acero, forjados una y otra vez.
+696|Espaldares Duros
+697|Tan resistentes que hasta los herreros los admiran.
+698|Espaldares de Plata
+699|Hermosos espaldares de plata.
+700|Espaldares de Gigas
+701|Los usó una raza perdida de gigantes.
+702|Espaldares de Tierra
+703|Dicen que otorgan la protección de la tierra.
+704|Espaldares Demoníacos
+705|Espaldares siniestros. Bajan las resistencias.
+706|Espaldares Estelares
+707|Llevan la luz de una estrella radiante.
+708|Espaldares de Nieve
+709|Llevan el poder del Guardián de la Nieve.
+710|Escarcelas de Acero
+711|Armadura tipo falda, hecha de placas de acero.
+712|Escarcelas en Flor
+713|Bella armadura con un estampado de flores.
+714|Falda de Plumas
+715|Falda blindada, ligera como una pluma.
+716|Escarcelas de Plata
+717|Una exquisita falda blindada hecha de plata.
+718|Faldar Protector
+719|Falda blindada reforzada para proteger más.
+720|Falda Mágica
+721|Una falda reforzada con poder mágico.
+722|Faldar de Sombra
+723|Poseído por sombras. Cura solo la mitad.
+724|Falda Estrella Fugaz
+725|Lleva la luz de las estrellas fugaces.
+726|Falda Dragón
+727|Falda cargada con el poder de un dragón ígneo.
+728|Gorro de Astrónomo
+729|Lo usan los astrónomos del Observatorio de Lourdes.
+730|Sombrero de Mago
+731|El favorito de quienes usan magia.
+732|Sombrero de Sabio
+733|Solo puede llevarlo un verdadero sabio.
+734|Sombrero Arcoíris
+735|Curioso sombrero con una piedra multicolor.
+736|Sombrero de la Muerte
+737|Un sombrero que lava el cerebro y vuelve más lento.
+738|Gorro Polvo Estelar
+739|Un gorro sagrado con el poder de las estrellas.
+740|Sombrero del Ocaso
+741|Sombrero con el poder del Guardián del Ocaso.
+742|Escudo de Stengel
+743|Escudo ceremonial de los Caballeros de Stengel.
+744|Escudo de Plata
+745|Un escudo lujoso bañado en plata.
+746|Escudo de Vynas
+747|Escudo sagrado de un santo que desterró el mal.
+748|Escudo de Pesadilla
+749|Lo usan los demonios de alto rango.
+750|Escudo Nebulosa
+751|Un escudo con el brillo de una estrella.
+752|Escudo del Alba
+753|Escudo con el poder del Guardián del Alba.
+754|Cacerola de Hierro
+755|Una cacerola redonda que también sirve de escudo.
+756|Cacerola de Gourmet
+757|Famosa cacerola que pasó de mano en mano.
+758|Yelmo de Valiente
+759|El casco de un Valiente Novato. Prototipo I.
+760|Se ve igual, pero tiene mejor defensa.
+761|Botas Altas
+762|Botas elegantes, a la moda y muy atrevidas.
+763|Botas Protectoras
+764|Botas con placas reforzadas para proteger más.
+765|Capa Púrpura
+766|Una capa ligera, la preferida de los artistas.
+767|Capa de Gasa
+768|Una capa que hace fallar los golpes mortales.
+769|Túnica de Mago
+770|Ropa de los Viajeros que dominan los hechizos.
+771|Túnica de Sabio
+772|Solo puede llevarla un verdadero sabio.

@@ -1,0 +1,301 @@
+4472|Tú, la de ahí. Oí que fueron a la Oscuridad.
+4473|¡Sí, señora! ¿Impresionada? Debería.
+4474|¡Pues claro que sí! Y tengo un encargo para ustedes.
+4475|Verán, necesito otro manjar más...
+4476|¿No me diga que quiere que volvamos ahí a buscarlo?
+4477|Oh, está bien. ¿Nos dará una recompensa?
+4478|¡Por supuesto! Algo muy bueno.
+4479|¡Entonces diga su misión!
+4480|(Esta niña hace lo que sea por una recompensa...)
+4481|Entonces está decidido. Necesito [Cartílago Extraño],
+4482|de un monstruo llamado [tiburcroac furioso].
+4483|¡Ese cartílago es sublime! Tembloroso, gelatinoso...
+4484|y tan... ¡mmm! Para morirse.
+4485|Y, otra vez, el tiburcroac tiene que estar enfurecido para sacarle el cartílago.
+4486|¡¿Otra vez?! Aaah...
+4487|El de tiburcroac normal no tiembla ni se menea igual, tesoro.
+4488|Los tiburcroacs furiosos a veces enloquecen si los golpeas con agua.
+4489|No hay prisa. Tráiganme el cartílago cuando lo encuentren.
+4490|No hace falta que se maten, solo den lo mejor de un highlander.
+4491|¿Consiguieron el [Cartílago Extraño]?
+4492|Recuerden: el [tiburcroac furioso] tiene que estar enfurecido.
+4493|Prueben a golpearlo con ataques de agua.
+4494|¡Trajimos su [Cartílago Extraño]!
+4495|Entregas [Cartílago Extraño].
+4496|¡Oigan! ¡Es este! Muy bien.
+4497|Más le vale, con lo que nos hizo pasar para conseguirlo.
+4498|Bueno, les agradezco la ayuda.
+4499|¡Uh, gracias!
+4500|¡Entonces ya tiene todo para cocinar una comida deliciosa!
+4501|¡No digas disparates! Esta es MI cena.
+4502|¡No me canso de este cartílago! Tiembla que tiembla...
+4503|Mmmm... ¡un sabor para morirse! (Casi literalmente, en su caso)
+4504|Mmm... No sé si este último valió la pena.
+4505|Nadie se va hasta que deje limpio el plato, ¿ENTENDIDO?
+4506|¡Eso va para ti también!
+4507|¿Ya conocen a Kutz? Pone cara de pocos amigos, pero es una gran highlander.
+4508|Es un orgullo tenerla como jefa de [Gasara].
+4509|Ahora mismo Kutz está en [Lyris]...
+4510|por asuntos de highlanders, según dijo.
+4511|Kutz todavía no ha vuelto.
+4512|Al pueblo como que le falta vida sin la jefa...
+4513|Uf, creí que no la contaba. Esa abuela Yuna da mucho miedo...
+4514|¡No puede ser! ¿Hablas en serio?
+4515|Obrero A
+4516|Espero que no nos estés tomando el pelo, enano.
+4517|Obrero B
+4518|Sí, estoy seguro, por sombrío y/o molesto que parezca el panorama.
+4519|Tipo Chiquito
+4520|Si nadie los frena, los monstruos de Visión serán más feroces y/o infames.
+4521|¿Y si nos mientes? ¡Quizá la competencia te mandó a espiar!
+4522|¡O quizá con tantos monstruos vendamos más!
+4523|¡Les aseguro que lo que digo es cierto y/o no es un invento!
+4524|¿Qué ganaría yo con hacerme pasar por su rival para frenarlos?
+4525|Nada. La sola idea es ilógica, tonta y/o absolutamente ridícula.
+4526|¡Serás...! ¡Ya estuvo bueno!
+4527|¡Oigan! ¿Qué está pasando aquí?
+4528|...¡Oh, oh! ¡Es Trone!
+4529|Huyamos...
+4530|¿Estás bien?
+4531|¿Eh? ¿No tendrías que decir "gracias" en un momento así, niño?
+4532|No, no, estoy bastante seguro de que tengo razón.
+4533|Supongamos que esos brutos groseros y/o descerebrados se pusieran violentos.
+4534|Dado que tengo derecho a defenderme,
+4535|sin duda y/o sumariamente los habría reducido a cenizas.
+4536|Y la responsabilidad de todo el asunto habría caído sobre ustedes,
+4537|ya que su negligencia habría provocado dicha quemazón.
+4538|Así que, como ven, son ustedes los que deberían darme las gracias.
+4539|Yo solo seguí esa lógica de antemano y pasé directo al "de nada".
+4540|Por cierto, no soy algo tan vago y/o insignificante como un "niño".
+4541|Deberían llamarme "señor Ropple"...
+4542|o quizá "Dr. Ropple", porque me darán el título en cualquier momento.
+4543|@n0, ¿entendiste algo de eso?
+4544|Se llama Ropple, eso sí lo pesqué...
+4545|¿Por qué siempre nos topamos con bichos raros? ¿No hay nadie normal?
+4546|Intenta seguir la lógica de un pankin
+4547|y le darás vueltas desde el desayuno hasta la noche.
+4548|A ver, "señor Ropple", ¿a qué venía toda esa pelea?
+4549|¡En absoluto!
+4550|...Eh, quizá no notaste que no damos los mismos saltos mentales que tú.
+4551|Mmm, muy bien. Apretaré los dientes y se lo explicaré para tontos.
+4552|Investigo unos sucesos paranormales que ocurren en Visión,
+4553|por orden del Dr. Baksan, de Lourdes.
+4554|Fíjense que dije "sucesos", en plural. Hay más de uno,
+4555|y cada alumno del doctor eligió uno para estudiarlo.
+4556|Yo elegí "Aumentos Recientes y/o Notorios de Atrocidades de Monstruos...
+4557|y Soluciones Propuestas al Susodicho Problema".
+4558|Y hace un rato solo les conté mis hallazgos a esos rufianes.
+4559|Después de todo, el Dr. Baksan dijo que no me contaría la tarea...
+4560|SALVO que ayudara a otras personas.
+4561|Habla y habla... No le sigo el ritmo...
+4562|¿Y qué fue lo que descubriste?
+4563|Que la región de Gasara es un caso especial.
+4564|En todas las regiones he visto que aumenta la violencia de los monstruos,
+4565|pero en Gasara crece a un ritmo rápido y/o alarmante.
+4566|Todavía no he hallado la causa,
+4567|pero sin duda la situación les dará muchos problemas y preocupaciones.
+4568|¡Es terrible!
+4569|Mejor hagamos algo antes de que sea tarde.
+4570|Volvamos a la delegación. Kutz y Meladee tienen que oír esto.
+4571|¿Te importaría venir con nosotros?
+4572|¡Ya se los dije! "En absoluto."
+4573|Episodio secundario:/"Terror Demoníaco"
+4574|Lo siento, no puedo dejarlos pasar. Hubo un derrumbe en el barranco.
+4575|Estamos investigando el asunto, así que tengan paciencia.
+4576|La entrada a la [Caverna Fronteriza] está dando toda la vuelta a las montañas.
+4577|¿Van a [Paulta]? Entonces primero tendrán que cruzar a [Arikita].
+4578|¡Un enjambre de demonios apareció de la nada!
+4579|¡Apenas pude espantar a esos canallas!
+4580|Los pueblos deben de ser un caos.
+4581|¡Alto ahí! ¡Yo que ustedes no seguiría!
+4582|¡Un demonio rojo se ha declarado general de la horda demoníaca
+4583|y ha empezado a atacar en oleadas!
+4584|Sabía que tarde o temprano algún aprovechado tomaría esa antorcha.
+4585|¡La antorcha del mal!
+4586|¿Ponemos en su sitio a ese "general"?
+4587|¡Claro que sí! ¡A él, y al siguiente, y al que venga después!
+4588|¡Sí!
+4589|Pues ahí lo tiene, señor.
+4590|¿Cuándo sería buen momento para recoger la preciada y/o valiosa recompensa?
+4591|¡Qué descaro! ¡¿Primero ignoran mi advertencia y luego piden recompensa?!
+4592|...Bien. Derroten al general, si pueden.
+4593|¡Les tendré preparado un premio fabuloso!
+4594|Venimos por la recompensa.
+4595|¡Ah, así que acabaron con el general! Espléndido, espléndido.
+4596|Como recompensa, ¡podrán casarse con mi fabulosa hermana!
+4597|Eh, no.
+4598|¿No tiene un hermano?
+4599|Me temo que ya estoy casado.
+4600|¿Volver a casarme? No, ¡mi difunta señora fue la única!
+4601|Y @n0 es muy joven.
+4602|¡Y muy MÍO! ¡Ni hablar!
+4603|Bueno, bueno. Mi hermana es de buen comer, pero de MUY buenos modales.
+4604|Con los colmillos más lindos... Y tiene una melena fabulosamente tupida.
+4605|¡Y oh! No conocen el sonido del amor hasta que la oyen roncar.
+4606|¡Fabuloso! ¿Me equivoco?
+4607|¿Les hablé de su trasero? Oh, qué trasero...
+4608|(¡Psst! ¡Eh!)
+4609|(¡Corran mientras puedan! Esto se va a poner aún más raro.)
+4610|(Tomen, llévense esto de mi parte y váyanse.)
+4612|Me temo que aquí acaba el camino. Hay un gran derrumbe más adelante.
+4613|En cuanto se pueda pasar sin peligro, volveremos a abrir la frontera.
+4614|¡El paso está más tapado que la nariz de un darbaba!
+4615|Tendrán que ir por la [Caverna Fronteriza] para llegar a [Arikita].
+4616|A veces pasan demonios, pero los dragones ígneos los liquidan enseguida.
+4617|¡Esos dragones sí que saben limpiar! Con razón son legendarios.
+4620|Lo siento, pero no podemos dejarlos pasar.
+4621|¿Pasó algo?
+4622|Sí, un derrumbe en el paso de montaña, más adelante.
+4623|Por lo que se ve, nadie podrá cruzar a Arikita en un buen tiempo.
+4624|¿No hay otro camino?
+4625|Bueno, sí y no. Pero más bien sí. Pero no.
+4626|...Quizá le sorprenda, pero hemos pasado por unas cuantas pruebas.
+4627|Podemos con un poco de peligro, si eso es lo que le preocupa.
+4628|Mmm, supongo que se ven bastante fuertes...
+4629|Miren, hay una cueva si siguen las montañas al sur y dan la vuelta.
+4630|Antes era el puesto fronterizo, hasta que lo tomaron los monstruos.
+4631|Pero si se atreven, ¡que no los detenga un ejército de bestias sedientas de sangre!
+4632|¡Sin duda estamos a la altura y/o bajura de la tarea, señor! ¡Bah!
+4633|Vengan, amigos.
+4634|Yo los guiaré y/o conduciré victoriosamente por la cueva en cuestión.
+4635|¡Pedir perdón o fingir ignorancia! He ahí la cuestión...
+4636|¡Pedir perdón, por supuesto! ...Espera, ¿por qué?
+4637|¿Sufrir los golpes de la venganza o las flechas de unos gritos feroces,
+4638|o tomar las armas contra un mar de errores y, haciéndoles frente, repararlos?
+4639|Qué teatral.
+4640|Está citando a "Omelette". Lo vi una vez en Lyris.
+4641|Discúlpenme. No me saco de la cabeza una obra que vi hace unos días.
+4642|Bueno, ¿qué es lo que te preocupa?
+4643|Verán, rompí la vasija de mi madre. Era la favorita de mi difunto padre.
+4644|Sé que debería pedir perdón, pero pensar en mi madre llorando me acobarda...
+4645|Ah, ya veo...
+4646|¿Y si te hacemos un accesorio que te devuelva el valor?
+4647|¡¿Harían eso?!
+4648|Mmm... Pero entonces nunca...
+4649|Con mucho gusto.
+4650|Aquí tiene, señor. ¡Póngaselo y se llenará de valor!
+4651|Pero, pero espera...
+4652|SIN EMBARGO.
+4653|Recuerda esto: "dile la verdad de la vasija, si quieres que tu madre te cobija".
+4654|Como nos enseñó Omelette.
+4655|Tienen razón, tengo que hallar yo solo el valor para pedir perdón.
+4656|Gracias por abrirme los ojos. ¡Tomen!
+4658|Uf... Lo manejaste muy bien.
+4659|¿Cómo iba a dejar que un hombre con mis defectos cometiera mis mismos errores?
+4660|Otra lección que aprendí de la obra.
+4661|¿Saben? ¡Yo también he visto algunas obras!
+4662|"¡Oh, @n0! ¿Dónde está tu cola, @n0?"
+4663|Este...
+4664|Creo que no era así.
+4665|A [Villalágrima] ya la llamaban el "Pueblo de las Penas"...
+4666|mucho antes de que se formaran las Naciones Unidas del Sur.
+4667|Es un pueblo con mucha historia.
+4668|Todos los que viven aquí eran infelices en el lugar de donde vinieron;
+4669|tan infelices que solo querían morirse.
+4670|Este pueblo es como un hospital del corazón, digamos, para que se curen.
+4671|Mi padre no ha vuelto. ¡Pero lo espero aquí para ser la primera que vea!
+4672|Mamá se puso a llorar.
+4673|No me gusta que llore, así que me voy a quedar aquí con ella.
+4674|No la dejaré nunca más.
+4675|Ohh, ¿no habrá algún buen guardaespaldas por ahí?
+4676|¡Aquí tiene a su hombre!
+4677|Su espada es grande, ¡pero estos brazos tampoco son tan flacos como parecen!
+4678|¿Bromean?
+4679|No, no, no. ¡Un niñito así no puede con esa bruja vil y malvada!
+4680|¿Una bruja, dice?
+4681|Así es. La que destroza nuestros campos buscando hierba huhulune.
+4682|Intentamos detenerla, pero con la magia que usa...
+4683|Mmm... ¿Y dónde tiene su guarida esa bruja?
+4684|En la Ciénaga del Pesar, por allá, pero... no, no, no, es muy peligroso. ¡A casa!
+4685|Claro, señor, lo que usted diga. Nos vamos a casa.
+4686|¿Oíste, guardaespaldas? ¡La Ciénaga del Pesar! ¡Vamos!
+4687|Tranquilo. Ya verás que los demás no se aguantan las ganas de meterse.
+4688|¿Dónde estaban ustedes dos?
+4689|¡Oh, justo a tiempo! Oigan esto...
+4690|¿Hierba huhulune? La necesitan para hacer lágrimas, ¿no?
+4691|¡Tenemos que ayudar!
+4692|(Guiño, guiño) Te lo dije...
+4693|¿Alguien capaz de vencer a la malvada bruja de la Ciénaga del Pesar?
+4694|Oh. ¿La vencieron? Ya decía yo que hacía tiempo que no venía a robar.
+4695|¡Qué alivio! Tomen esto como recompensa.
+4696|Ay, no podemos acep...
+4697|Yo lo acepto.
+4699|¿Para qué robaría huhulune la bruja?
+4700|Creo que sus motivos eran más femeninos que criminales...
+4701|Intente perdonarla, si puede.
+4702|Se les ve algo decaídos. ¿Qué pasa?
+4703|A la pobre le hacía falta pecho. O sea, corazón. Bueno, hasta luego.
+4704|Agh...
+4705|Los acuanos vemos bien en la oscuridad, así que casi no usamos luces de noche.
+4706|Por eso [Sakawa] se ve tan oscura de noche. ¿Lo habías notado?
+4707|¿Ese lugar, Dela Rubesi, que está justo en el centro del continente?
+4708|Dicen que hace un frío tremendo.
+4709|Pero visto desde lejos es una vista preciosa.
+4710|En Villalágrima, si pones triste a otra persona, tienes que irte del pueblo.
+4711|Aunque nadie hace nunca esas cosas.
+4712|¡La gente de este pueblo no se rendirá ante unos demonios!
+4713|Bienvenidos a Villalágrima, cuna de las [Lágrimas] y el [Lamento Líquido].
+4714|Yo era un vagabundo...
+4715|pero aquí falta gente fuerte, así que ahora vigilo las puertas.
+4716|¿Quieres saber algo sobre el combate?
+4717|Las [Lágrimas] que hacemos aquí son el agua más pura del mundo.
+4718|Dicen que curan casi cualquier enfermedad.
+4719|El [Lamento Líquido] es una versión aún más destilada.
+4720|Ninguno de los dos se consigue en otra parte.
+4721|Bueno, ¿quieres saber algo sobre el combate?
+4722|Por fin cayeron las lluvias que necesitamos para hacer [Lágrimas].
+4723|Gracias a los dragones ígneos podemos volver a salir.
+4724|¿Eh? ¿No fue por los dragones ígneos?
+4725|¿Que una persona hizo más que los dragones ígneos? ¡Ja! Quisiera verlo.
+4726|Los enemigos "furiosos", como los llamamos, son más fuertes que los normales...
+4727|Dicen que más allá de este continente hay una pequeña isla,
+4728|Me preocupa Leynart. Vamos a verlo antes de irnos de Villalágrima.
+4729|Uh, por ahí.
+4730|Esperen un momentito...
+4731|Vergonzoso. Un buen highlander no escucha a escondidas.
+4732|¿Qué? ¡Nada que ver!
+4733|¡Cáspita! ¡Asombroso! ¡Y/o pasmoso!
+4734|¿Cómo que qué? ¡¿Q-qué está pasando?!
+4735|Oh, no, a mí no me engañas con eso...
+4736|...¡Buaa! ......¡Buaa, buaa, buaa!
+4737|Snif, snif... Deja de llorar, Sogreth... Nos va a oír... ¡Buaaaaaah!
+4738|Pero... su historia es tan patética y/o un poco cliché.
+4739|¡Tienes que estar bromeando! ¡Su historia parte el corazón!
+4740|Ah... Parece que nos descubrieron.
+4741|¡Claro que sí!
+4742|¡Tendría que ser sordo para no oír todos esos llantos y sollozos!
+4743|¡Oh, Leynart! ¡Este acuano lo acompaña en el sentimiento!
+4744|Pensar que tenía tan cerca un alma gemela... ¡Buaaaaaa!
+4745|Es cierto... Sogreth perdió a su esposa.
+4746|O sea que Sasha tiene amnesia. Lo siento tanto... ¿Se sabe la causa?
+4747|La causa soy yo. La dejé sola para concentrarme en mi trabajo.
+4748|La dejé sola día y noche, hasta que un día la atacaron en la calle
+4749|y quedó herida en cuerpo y mente.
+4750|Es demasiado buena para mí. La Diosa lo sabía y borró sus recuerdos...
+4751|me borró a mí de su corazón.
+4752|¡No diga tonterías!
+4753|A la Diosa le importan sus sentimientos tanto como los de Sasha.
+4754|Deje de culparse.
+4755|Gracias... Son... son todos muy amables.
+4756|No tengo derecho a pedirlo, pero... ¿me dejan seguir viajando con ustedes?
+4757|Entiendo lo que es tener un deseo por el que vale la pena morir, @n0.
+4758|¿Y Sasha?
+4759|Si me quedo aquí, solo sufrirá más. Tengo... tengo que darle espacio.
+4760|Le pedí al Alcalde Mag que cuide de ella.
+4761|¡Pues véngase con nosotros! No hay quien pare a un hombre decidido.
+4762|Gracias. Juntos, @n0, haremos realidad nuestros deseos.
+4763|¡Leynart se une a tu grupo!
+4764|Mmm, no sé. ¡Si yo fuera Sasha, querría a mi apuesto caballero siempre a mi lado!
+4765|A veces... amar a una persona significa dejarla.
+4766|...E-en fin, volvamos a Paulta. Me preocupa la gente de allá.
+4768|Solo vendemos lo mejor en armas y armaduras. ¡Echen un vistazo!
+4769|Quedan pocas [Lágrimas], pero ¿necesitan? Todavía puedo venderles algunas.
+4770|Ya podemos volver a fabricar [Lágrimas]. ¿Quieren comprar?
+4771|¿Haces accesorios, miauuu?
+4772|...¡No te burles de cómo hablo, miauuu!
+4773|Soy de Lanka, pero... pasaron cosas...
+4774|así que vine aquí a tratarme. Mi hija Kanon vino conmigo.
+4775|¿Has visto a mi hija por ahí? Desapareció.
+4776|No tenía idea de que hacía sufrir tanto a mi hija.
+4777|Fui débil. Solo pensaba en mis problemas y no veía los de mi hija.
+4778|De ahora en adelante estaré más atenta a sus sentimientos.

@@ -1,0 +1,301 @@
+2183|Los puedo cruzar por 10 tems...
+2184|En realidad, mentira. El río está crecido, así que por ahora no se puede.
+2185|Vuelvan cuando los rápidos no sean tan rápidos.
+2186|Los puedo cruzar por 10 tems. ¿Qué me dicen?
+2187|¿Vieron ese enjambre de no-sé-qués que anda suelto? Claro que yo no puedo irme...
+2188|¿Ya se fueron todos esos no-sé-qués? No he visto ninguno por aquí.
+2189|En fin. Los puedo cruzar por 10 tems. ¿Qué me dicen?
+2192|Los puedo cruzar por 10 tems. ¿Qué me dicen?
+2193|En fin. Los puedo cruzar por 10 tems. ¿Qué me dicen?
+2194|Ya veo... Bueno, vengan a verme pronto.
+2196|Ah, es verdad... Tomen, llévense esto.
+2197|En su viaje se toparán con monstruos de toda clase y tamaño.
+2198|Usen este libro para anotar las bestias que encuentren.
+2200|Quizá aún no tengan mucho que poner, pero sigan anotando esos monstruos.
+2201|¡Guau, qué útil! ¡Lo haremos!
+2202|¡Bueno! Ya llegamos.
+2203|¿Y qué nos va a dar, señor? ¡Vamos, a ver!
+2204|Ah, sí. Esperen un momentito.
+2205|Para ti, señorita. Lo prometido.
+2208|¿Una red y una jaula? ¿Para qué son?
+2209|¡Me alegra que lo preguntes! Tienes en tus manos lo esencial...
+2210|para la [caza de pájaros]. Es la última moda en Visión, para que sepan.
+2211|[Caza de pájaros]...
+2212|¡Créanme, es divertidísima! Hay que probarla, no se puede explicar...
+2213|Pues mejor inténtalo, Vortus. Sobre todo después de la última vez.
+2214|¡Oh! ¡Ben!
+2215|Bienvenido, amigo.
+2216|¿Cómo van las cosas en Nacht?
+2217|Gracias por preguntar. Diría que allá la gente aceptó bien mis consejos.
+2218|¡Vaya, qué maravilla!
+2219|Señor, ¿quién es su amigo?
+2220|Ah, niños, él es Ben. Es un gran amigo mío y un ilustre miembro de [SNOB].
+2221|¿"[SNOB]"?
+2222|¡La Sociedad Nacional de Ornitófilos Bondadosos, por supuesto!
+2223|Ben, ¿podrías enseñarles a estos jovencitos la [caza de pájaros]?
+2224|Con gusto. Pero, Vortus...
+2225|por mucho que aplauda tu entusiasmo por la [caza de pájaros],
+2226|que es una noble labor, insisto en que expliques las reglas a los nuevos.
+2227|A los de [SNOB] nos encanta cazar a esas preciosuras como a cualquiera...
+2228|y nada nos gustaría más que compartir esa dicha con toda Visión...
+2229|pero, como sabes, regulamos el deporte para que no sufran los pajaritos.
+2230|Y, sin embargo, el otro día un niño que decía que TÚ le habías enseñado...
+2231|¡ay, hizo un desastre terrible! ¡Ni el más mínimo respeto por las reglas!
+2232|¡Sí, sí, ya lo sé! Qué gracia... JUSTO iba a explicarles las reglas...
+2233|pero te vi venir y decidí dejárselo a un hombre más sabio.
+2234|Y, este... ¿cómo es la [caza de pájaros] exactamente?
+2235|¡Oh! Perdonen la discusión. Anda, Ben. ¡Cuéntales!
+2236|Muy bien. ¿Tienen un ratito?
+2237|Para explicarlo bien hay que ir a otra parte. Prefiero enseñar con la práctica.
+2238|¿O sea que nos va a dejar probar?
+2239|¡Yo me apunto! ¡@n0 también se apunta!
+2240|¿Entonces nos vamos?
+2241|¡Que se diviertan!
+2242|¡Bienvenidos de vuelta! ¿Se divirtieron con la [caza de pájaros]?
+2243|¡Sí! Lo pasamos genial.
+2244|Qué maravilla.
+2245|¡Y resulta que @n0 ya lo había hecho! Podría haberme avisado, el muy pillo.
+2246|¡Ja, ja, ja! Bueno, bueno, no te alteres.
+2247|Por cierto, Ben, ¿les hablaste de las [avipeleas]?
+2248|No, todavía no.
+2249|¡¿[Avipeleas]?! ¡Uh!
+2250|Mmm... si vas a enseñarles, ¿me harías un favor?
+2251|¿Cuál?
+2252|Bueno, a mí me encanta una buena [avipelea]...
+2253|Y resulta que siempre peleo con un amigo en el [Bosque de Lanka].
+2254|Hoy tenía que enfrentarme a él, pero me surgió algo y no puedo ir.
+2255|Ya veo... O sea que quieres que vayamos a pelear en tu lugar.
+2256|¡Me leíste la mente!
+2257|Bueno, a mí no me molesta. Depende de ellos dos.
+2258|¡Ni que hubiera que preguntar! ¡CLARO que vamos!
+2259|¿Verdad, @n0? Verdad. ¡Decidido!
+2260|(Qué amiguita tan mandona...)
+2261|Muy bien, si ya lo decidieron... ¡Andando!
+2262|¡Gracias, Ben! ¡Que disfruten la [avipelea]!
+2263|¡Uh, qué ganas!
+2264|¿Y? ¿Qué tal la [avipelea]?
+2265|¡Los pájaros eran liiindos!
+2266|¡Ya lo creo! Bueno, ahora que han aprendido a apreciar a los golgueros...
+2267|mi trabajo aquí ha terminado.
+2268|Muchas gracias, Ben. A ver si pronto nos tomamos algo.
+2269|Sí, claro.
+2270|¡Suerte, niños, con la [caza de pájaros] y las [peleas]!
+2271|Gracias por todo, Ben.
+2272|¡Hasta la próxima!
+2273|La verdad, me salvaron la vida al pelear en mi lugar.
+2274|Kee Tarma se pone de muy mal humor si no aparezco.
+2275|Bueno, no los retengo más. Tomen, un pequeño agradecimiento.
+2276|¡Guau, genial! Si nos sigue dando regalos, se va a quedar sin nada.
+2277|No digas tonterías. No tiene nada de malo que un viejo comparta sus aficiones.
+2278|Eso es un cuaderno para anotar los innumerables monstruos de Visión.
+2279|De joven recorrí toda Visión en busca de materiales raros,
+2280|con un [álbum de monstruos] como ese bajo el brazo.
+2281|Anotar por dónde rondaba cada monstruo...
+2282|hacía muy fácil encontrar los [materiales] que buscaba.
+2283|¡Qué útil!
+2284|Toma, @n0. Te toca anotar a ti.
+2285|Que se diviertan llenándolo de principio a fin.
+2286|Bueno, ¿adónde iban ustedes?
+2287|¡Ah! Casi se me olvida.
+2288|A [Lyris], señor.
+2289|Ah, Lyris. Una ciudad preciosa.
+2290|Pero les recomiendo pasar por [Sakawa]. Solo sigan el río hacia el norte.
+2291|Es famosa por su comida de mar. ¡El mejor pescado de Visión! Vale la pena.
+2292|¡¿Pescado?! Mmm, me encanta el pescado...
+2293|Pero no importa. Tú eliges adónde vamos, @n0.
+2294|¡Oiga, señor, muchísimas gracias por todo!
+2295|No hay de qué. Que tengan buen viaje.
+2296|¿Listo, @n0?
+2297|Lyris o Sakawa, me da igual, ¡pero pongámonos en marcha!
+2298|Oye, ¿no es este el niño que sacó a Minos del lío?
+2299|El mismo, Wastus. Deja que te lo presente. Este de aquí es @n0.
+2300|Mucho gusto, @n0. Me llamo Wastus.
+2301|Ahora que me acuerdo... Necesito un favor, y creo que tú puedes.
+2302|¿Qué clase de favor?
+2303|¿Podrías traerme [Miel Selecta]?
+2304|¿"[Miel Selecta]"? ¿Y eso qué es?
+2305|La hacen los véspidos gaia del [Bosque de Lanka].
+2306|¡Yo no valgo na' peleando, pero mi próxima entrega depende de esa miel!
+2307|¿Le das una mano a este pobre?
+2308|Si lo haces, te doy este [Plano Extraño 2].
+2309|¿Qué dices, @n0?
+2310|Claro
+2311|No puedo
+2312|¿Lo harás? ¡Gracias! Recuerda, es la [Miel Selecta] de los véspidos gaia.
+2313|Entendido.
+2314|Aaah, qué lástima.
+2315|Si cambias de idea, avísame. Aquí voy a estar.
+2316|Trajimos lo que buscabas. Es esto, ¿no?
+2317|Entregas [Miel Selecta].
+2318|¡Oh, la encontraron! Justo lo que necesitaba. ¡Un millón de gracias!
+2319|Aquí tienen el plano prometido.
+2321|Gracias otra vez. ¡Lo digo en serio!
+2322|¡Oh, me conseguiste la [Miel Selecta]!
+2323|Un millón de gracias. ¡Lo digo en serio!
+2324|¿Cambiaste de idea sobre la [Miel Selecta]?
+2325|Te cambio este [Plano Extraño 2] si me traes un poco.
+2326|Los véspidos gaia del Bosque de Lanka hacen la [Miel Selecta] que necesito.
+2327|¿Eh? ¿Sogreth no viene contigo?
+2328|¿Se te antoja un pescadito? Deberías pasar por la posada.
+2329|¡Su comida te deja como nuevo!
+2330|¿Nadie sabe dónde puede uno ganarse unos billetes?
+2331|A lo mejor tendría que dar gracias solo por estar vivo...
+2332|pero más las daría si el negocio mejorara, pa' variar.
+2333|Las áreas de estudio varían muchísimo de un astrónomo a otro.
+2334|Yo soy sobre todo analista: escritor de crónicas, si se quiere.
+2335|¡Háblame del rescate! A mis colegas les fascinaría leer la crónica.
+2336|¿Me contarás cómo te hiciste highlander? ¡Espléndido! Voy por mi pluma.
+2337|¡Ya sé! Ayúdame con mi próxima crónica: "¡Conducir Darbabas para Tontos!".
+2338|El mundo está en peligro y, por desgracia, mi pluma NO puede más que la espada...
+2339|¡Si alguien hubiera escrito cómo enfrentar semejante desastre!
+2340|¿Sabes? A los darbabas les encanta un buen cepilla'o.
+2341|Ah, ustedes usan el carro de darbabas, ¿no? Cuídenlo bien.
+2342|Nunca hubo tiempos que dieran más miedo, con to's esos demonios sueltos.
+2343|¡Hay que cepillar a los darbabas! Eso siempre los calma.
+2344|Con [artes de bravura] puedes causar mucho daño y tomar la delantera.
+2345|Pero ojo: necesitas ["poder de valor" (BP)] para usarlas.
+2346|En Sakawa casi todos son acuanos, menos los astrónomos que vienen a estudiar.
+2347|Ay... ¿dónde se habrá metido el pequeño Minos?
+2348|Seguimos respirando, y gracias a la Diosa por eso.
+2349|Si vas al oeste llegas a una cueva.
+2350|Mis papás dicen que está prohibida, ¡pero no me da ni pizca de miedo! ¡Grr!
+2351|Minos fue a esa cueva.
+2352|Dijo que iba a buscar una medicina pa' curar al Anciano.
+2353|Aaah, ojalá hubiera ido yo también...
+2354|¡Guau! ¡Qué fuerte eres!
+2355|Mi darbaba no se ha sentido bien últimamente. Necesitará un descanso.
+2356|¡Ve a preguntarle a esa Cecilia por la baqua arcoíris, por favor!
+2357|Gracias otra vez. ¡Lo voy a cuidar mucho!
+2358|¿Bordo? ¡Está mucho mejor, gracias!
+2359|¡Bienvenido a [Sakawa]! Esta es una aldea de acuanos.
+2360|¡Hogar, dulce hogar!
+2362|Oh, no... Mi pobre darbaba, tan bueno...
+2363|¿Qué le pasa?
+2364|¿Quién eres tú?
+2365|Una highlander de la delegación de Vahadina.
+2366|Alguien que conozco me enseñó un par de cosas sobre darbabas.
+2367|Quizá pueda ayudar.
+2368|¿Le echarías un vistazo? El pobre Bordo nunca se había puesto así.
+2369|Claro. Tranquilo, amiguito...
+2370|¡Ay, no! Es un caso grave de darbapatitis. Mi hermana Cecilia me habló de ella.
+2371|¡¿Darbapatitis?! ¿No es una enfermedad muy rara?
+2372|Solo la cura una [Baqua Arcoíris],
+2373|pero son muy difíciles de conseguir...
+2374|¡Oh, no! ¿Y qué va a ser de Bordo?
+2375|¡Cálmate, maldita sea!
+2376|Iremos a hablar con mi hermana.
+2377|@n0, Cecilia nunca me perdonaría que abandonara a un darbaba que sufre.
+2378|¿Podemos ir a Vahadina?
+2379|¡Por favor, no dejen que Bordo siga sufriendo!
+2380|Claro, vamos a verla
+2381|Sabía que lo entenderías.
+2382|¡Oh, gracias!
+2383|Cecilia sabrá qué hacer.
+2384|Sabe tanto de darbabas como cualquier acuano, créeme.
+2385|¿Qué? Eso no es nada propio de ti.
+2386|Bien. Iré sola.
+2387|...¿Era broma? ¡¿Qué clase de enfermo bromea con la darbapatitis?!
+2388|En fin, Cecilia sabrá qué hacer.
+2389|¡La tenemos! ¡La [Baqua Arcoíris]!
+2390|Dásela de comer a tu darbaba y se pondrá mejor.
+2391|Entregas [Baqua Arcoíris].
+2392|¡G-gracias a la Diosa!
+2393|Bien, está comiendo.
+2394|La baqua puede tardar un poco en hacer efecto,
+2395|así que mientras tanto cuida bien a Bordo.
+2396|¡Encantado, con tal de que se mejore!
+2397|Uf, muchísimas gracias.
+2398|No sé cómo podría pagarles lo que hicieron,
+2399|pero tomen, déjenme darles esto.
+2401|Gracias, qué amable. Cuídense mucho, Bordo y tú.
+2402|(Listo. Ahora Cecilia no me va a regañar...)
+2403|Perdón por el desvío. ¿Seguimos?
+2404|¡Tú, el de ahí! ¡Despeja el camino! ¡Kee Keema y Turbo van a toda!
+2405|Voz
+2406|¡¿Qué?! ¡Epa!
+2407|¡Uy, perdón! ¡Pero tengo que entregar esto o me curten el cuero!
+2408|¡Oye! ¡Fíjate por dónde vas!
+2409|¿Quieres ver si corres más que mis flechas? ¡¿EH, IDIOTA?!
+2410|...¡Ejem! Disculpa mi poco femenina conducta. Así que esto es Sakawa.
+2411|¿Pescamos alguna pista...? O mejor, ¿algún PESCADO? ¡Ji, ji, qué rico!
+2412|Cuídate mucho, Minos.
+2413|Buen viaje, papá. ¡Ya verás lo fuerte que estaré cuando vuelvas!
+2414|Joven Viajero. Vine a traerte las últimas palabras del Anciano:
+2415|"Si pierdes el rumbo en el camino, confía en tus amigos.
+2416|Ellos te mostrarán la senda correcta".
+2417|Además, esto es para ti.
+2419|¿Qué es?
+2420|Un regalo de despedida del Anciano.
+2421|Como [Viajero], tienes un poder y un talento que nosotros no.
+2422|En tu viaje sin duda conocerás gente que necesite de esa fuerza.
+2423|Si decides ayudarla, puedes anotar los detalles en este libro.
+2424|Dele las gracias al Anciano.
+2425|Así lo haré.
+2426|¡Bueno, a Lyris! ¡A aprobar ese examen de highlander!
+2427|Sogreth, ¿seguro que te quieres ir? Minos estaba temblando.
+2428|Mi muchacho dijo que va a estar bien, y yo le creo.
+2429|Hay que hacer lo que hay que hacer.
+2430|Lo sé... Nadie más puede detener a los demonios.
+2431|Pero acabemos pronto con esto. ¿Sí?
+2432|Encantado...
+2433|¡Les voy a enseñar a esos desgraciados a meterse con mi familia!
+2434|¿Qué... qué está pasando?
+2435|¡Sogreth aprende el alma valiente [Piel Gruesa]!
+2436|¡Guau! Sogreth, ¡bri... brillaste!
+2437|Mmm, parece que la Diosa vela por mí.
+2438|¡Bueno, vamos a darles su merecido a esos demonios!
+2439|¡Encantado!
+2440|Solo tenemos lo mejor. ¡Echen un vistazo!
+2441|¿Cuál será el arma ideal para mí...? ¡Un highlander tiene que ser exigente!
+2442|¡Oí de sus hazañas! ¡Seguro que llevan un arma buena!
+2443|¿Son highlanders? ¡Vaya! ¡Todo highlander que se precie lleva un arma fiable!
+2444|¡Hace falta un arma buena pa' abollar a esos demonios!
+2445|Buenas, ¿necesitas algo? ¡Lleva bayas mako ahora y no te arrepentirás!
+2446|Menudo lío, ¿eh? ¡Buen momento pa' comprar bayas mako!
+2447|¿Quieres hacer accesorios conmigo? ¡Toda chuchería sirve pa' algo!
+2448|Disculpe, ¿nos da un poco de pescado?
+2449|¡Buenas, tomen asiento! ¿Vienen a almorzar?
+2450|Posadero
+2451|La pesca de hoy está fresquísima. ¡Les prepararé algo muy especial!
+2452|¿Oíste, @n0? Uh, NO aguanto las ganas.
+2453|¡Aaay!
+2454|¡OYE! ¿Quién me chocó esta vez? ¡Lo voy a hacer pedazos!
+2455|¡Pe... pe... perdón!
+2456|Niño Acuano
+2457|Vuelve acá, Minos. Vas a seguir practicando hasta que te salga.
+2458|Vozarrón
+2459|Deja de molestar a los clientes y vuelve acá.
+2460|Acuano
+2461|Perdón por las molestias de mi muchacho. Ya nos vamos.
+2462|¡Ay! ¿Usted es su padre? (Fue un gusto conocerte, niño...)
+2463|De vuelta al trabajo, Minos. Ya.
+2464|Vaya, vaya... Les digo que ese Sogreth es un hueso duro de roer.
+2465|¿El grandote es Sogreth?
+2466|Su hijo se veía muy triste.
+2467|¡Es que está entrenando! Su papá lo tiene practicando mañana y noche.
+2468|Con razón el pequeño Minos se quiere escapar, ¡jar!
+2469|Guau. Qué estricto.
+2470|Bueno, aquí tienen. Lo mejor de Sakawa: bomba asado en salsa de hígado.
+2471|¡Yujuuu! ¡A comer!
+2472|¡Urrrp! ¡Ese pescado sí que LLENA!
+2473|¿Listo para... ¡urrrp!... ir a Lyris, @n0?
+2474|Vine a ver a mi muchacho, pero parece que no está...
+2475|Los dos hacemos entregas, así que quién sabe cuándo lo vea.
+2476|Parece que Kee Keema no está. Qué lástima.
+2477|Ohh, ¿qué vamos a hacer?
+2478|¡Oh, Sogreth! Llegas justo a tiempo.
+2479|¡Tengo un encargo pa' ti!
+2480|¡Phu Phten, señor! ¿Qué se le ofrece?
+2481|Bueno, resulta que tengo una entrega pendiente en [Lyris],
+2482|pero prometí estar en [Arikita] pa' llevar materiales al hospital nuevo.
+2483|Perdona la molestia, pero ¿podrías hacer tú la entrega de [Lyris]?
+2484|...¿Hasta [Lyris], señor?
+2485|¡¿Lo harás?! ¡Estupendo!
+2486|Llévale este [Paquete] a Nelson. Es un posadero de allá.
+2488|¡Pero, señor! Tenemos nuestros propios asuntos...
+2489|¡Gracias por la ayuda!
+2490|Ah, es verdad. Nelson trabaja en la posada de la [ciudad alta]. ¡No lo olvides!
+2491|Lo siento, @n0... Creo que nos tocó cargar con esto.
+2492|Ese era el papá de Kee Keema.
+2493|Me ha cuidado desde chico. Es medio adicto al trabajo...
+2494|En fin, vamos a Lyris.

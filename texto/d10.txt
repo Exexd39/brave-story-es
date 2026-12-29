@@ -1,0 +1,306 @@
+3514|¡Guau, increíble! Creía que Mitsuru y yo éramos los únicos Viajeros.
+3515|Pero no importa, me alegra.
+3516|Y bien, Wataru, ¿cómo vamos a encontrar a los verdaderos culpables?
+3517|Deberíamos empezar por preguntar a la gente.
+3518|¡Wataru y Meena se unen a tu grupo como invitados!
+3519|Sé cómo te sientes, @n0, pero empecemos por preguntar a la gente.
+3520|Mi mamá siempre veía en la tele esas series de investigar crímenes,
+3521|y los detectives siempre empezaban por hacerle preguntas a la gente.
+3522|Espera, @n0. Por ahí se va a [Sasaya].
+3523|A los bandidos los vieron en el lado de [Bog] de la frontera.
+3524|Ven, vamos a revisar el este de [Bog].
+3525|Por aquí se va a [Sasaya]. ¡Tenemos que seguirles la pista a los bandidos!
+3526|O sea que vamos para el lado equivocado.
+3527|Bueno... que les vaya bien.
+3528|Algún día te devolveré el favor, Kee Keema. En cuanto te arresten.
+3529|Cuidado con lo que comes, Yuno.
+3530|¡Agh, que ya te lo dije! No comí tanto...
+3531|Adiós, @n0. Ojalá se cumpla tu deseo.
+3532|¡El tuyo también!
+3533|Ah... se me olvidó el mío
+3534|¡Gracias!
+3535|¡Ja, ja! Dale mis saludos a @n1.
+3536|Buen viaje.
+3537|¡Hasta pronto!
+3538|¡Yuno y Sogreth vuelven a tu grupo!
+3539|Ojalá hubiéramos podido quedarnos todos juntos.
+3540|Ellos también tienen su propio viaje que acabar.
+3541|Y supongo que ese viaje es la verdadera prueba del Viajero y sus amigos.
+3542|Me ofrecería a acompañarlos...
+3543|pero me temo que tengo asuntos que atender.
+3544|¿Asuntos personales?
+3545|Espero que acepten esto en lugar de mi ayuda.
+3546|Uh, ¿un regalo? Me da cosa aceptarlo, con lo bien que nos trató.
+3547|Pero no tanta. O sea, alguna ventaja tiene que tener que te arresten.
+3548|No es un regalo mío.
+3549|Lo mandan las víctimas de los bandidos, agradecidas, para su viaje.
+3550|¡Epa! ¡Adentro hay cuatro gemas preciosas!
+3551|Yuno... esa gema que brilla... ¿No creerás que...?
+3552|¿Eh? ¿Cuál? Si ya dije que hay cuatro.
+3553|La roja
+3554|La azul
+3555|La morada
+3556|La verde
+3557|¡Ayayay! ¡Esta gema quema!
+3558|¿Seguro que quieres esta?
+3559|¡Brrr! ¡Esta gema está helada!
+3560|¡Gzz-zzz-zzzt! ¡Ay! ¡Esta gema da corriente!
+3561|¡Epa! ¡De esta gema sale una brisa!
+3562|Espera, quizá no
+3563|¡Sí! ¡Esa!
+3564|Bueno, ¿entonces cuál?
+3565|¡Tachán!
+3566|Por fin nos conocemos, Viajero.
+3567|Gema de los Espíritus
+3568|Soy la portadora de una parte del poder de la Diosa.
+3569|Y abro el camino a los Viajeros que la Diosa ha llamado.
+3570|Gracias por librarme de las garras de los malvados.
+3571|Increíble...
+3572|¡@n0! ¡Es una gema!
+3573|Has demostrado cuánto te importan tus amigos.
+3574|Creo que usarás mi poder para lo justo y lo bueno.
+3575|¡Joven Viajero, levanta tu espada!
+3576|Soy el espíritu del fuego, siervo de la naturaleza.
+3577|Soy el espíritu del agua, siervo de la naturaleza.
+3578|Soy el espíritu del rayo, siervo de la naturaleza.
+3579|Soy el espíritu del viento, siervo de la naturaleza.
+3580|¡A ti te concedo la bendición de los espíritus!
+3581|¡Obtienes la Gema de los Espíritus y otras tres gemas preciosas!
+3582|¡Tu espada gana el poder del fuego y resistes mejor los ataques de fuego!
+3583|¡Tu espada gana el poder del agua y resistes mejor los ataques de agua!
+3584|¡Tu espada gana el poder del rayo y resistes mejor los ataques de rayo!
+3585|¡Tu espada gana el poder del viento y resistes mejor los ataques de viento!
+3586|¡Ya van dos gemas!
+3587|Nunca pensé que encontraríamos una aquí.
+3588|Ahora solo falta encontrar un sello estelar.
+3589|¿Es por casualidad un dibujo en forma de estrella?
+3590|¿Ha visto uno, Leynart?
+3591|Aparecieron unas marcas así en el muro del puesto fronterizo.
+3592|Creí que era vandalismo, así que mandé a mis hombres a limpiarlo.
+3593|¡¿Q-qué hizo qué?! ¡Rápido, @n0!
+3594|Por allá.
+3595|¡Oigan, alto! ¡Manos fuera!
+3596|Eso... Eso fue...
+3597|¿Asombroso? Ya lo sé.
+3598|¡Ya volvió!
+3599|¿Qué tal te fue?
+3600|¿Rei? ¡Pero si ese es el que mató al Jefe Kyte!
+3601|Claro, ese malvado también quiso hacerle daño a @n1. ¿Entonces es un Viajero?
+3602|...Ahora entiendo.
+3603|¿Se acuerdan? El Anciano dijo que @n0 estaba atado a alguien peculiar.
+3604|Rei. Es él.
+3605|¡Claro! ¡La Diosa quería advertirte por boca del Anciano!
+3606|Vaya, parece que ustedes tienen sus propios problemas.
+3607|¿"Nuestros propios"? ¿Qué quiere decir?
+3608|...Deben de tener prisa. Sigan su camino.
+3609|Le rezaré a la Diosa por su buen viaje.
+3610|Algo no nos está contando.
+3611|Pero es bastante simpático.
+3612|Mejor nos vamos.
+3613|¡A Vahadina!
+3614|Perdónenme por recurrir a medidas tan bruscas.
+3615|Sigan su camino. Y tengan cuidado.
+3616|De verdad lamento haber retenido a tus amigos.
+3617|Espero que me perdones por cumplir con mi deber, @n0. Estarás furioso.
+3618|Claro que lo estoy
+3619|La verdad, no
+3620|Ay, no seas así.
+3621|A veces el trabajo nos obliga a hacer cosas que no queremos.
+3622|Además, eso fue más un banquete que un interrogatorio.
+3623|Sí... No me cabe ni un bocado más. ¡Urrrp!
+3624|¡Muchísimas gracias, Teniente!
+3625|Pues mira, si yo fuera @n0, ESO sí que me enojaría.
+3626|@n0 entiende por qué lo hizo.
+3627|Los caballeros no lo tendrán nada fácil.
+3628|Uf, la que no lo tiene fácil es mi panza. No me cabe más. ¡Urrrp!
+3629|¡Gracias por el banquete, Leynart!
+3630|¡Psst! ¿Sabes, Wataru?... Yuno es tal como me la imaginaba.
+3631|¡Sí! ¡Ya entiendo cómo se comió todo el pescado de Sakawa!
+3632|¡¿Cómo que qué?!
+3633|¡Kee Keema! ¡¿Qué clase de historias les contaste?!
+3634|¿Eh? No te oigo... De repente tengo un, eh, un zumbido en los oídos...
+3635|¡Asombroso! Suerte que en el cuartel queda comida para mis hombres.
+3636|¡Usted también no!
+3637|¡Pff, buajajaja!
+3638|¡Qué les pasa! ¿Qué clase de bruto se burla de una dama? ¡URRRP!
+3639|Un día más con la silla de mi marido vacía... ¿Cuántos más?
+3640|En las tierras del sur viven muchos pueblos distintos,
+3641|pero todos le rezan a la Diosa de la Torre.
+3642|Esa de ahí es mi hija. Se llama Sasha.
+3643|Está casada con un teniente de los Caballeros de Stengel...
+3644|pero el trabajo tiene a mi yerno casi siempre lejos de casa...
+3645|El otro día mi hija se fue con su marido.
+3646|Pasó algo... muy triste.
+3647|Cómo pudo Sasha... Oh, no sé cómo consolarla.
+3648|Me pregunto cómo estará mi hija.
+3649|El otro día recibí una carta de mi hija.
+3650|Parece que [Villalágrima] le está haciendo bien.
+3651|No me decido: no sé si ir a verla o darle tiempo para sanar.
+3652|Pero, sea como sea, quiero muchísimo a Sasha.
+3653|Cecilia está en el puesto de darbabas.
+3654|¿Van a buscar a Meladee?
+3655|Pues muchísima suerte. ¡Vahadina necesita a su jefa!
+3656|Volvieron los highlanders, pero ¿qué es eso de que la jefa se va con ustedes?
+3657|Je, esa Meladee. Cuando se le mete algo en la cabeza... Uf, madre mía.
+3658|Hace tiempo que no veo a Sasha, la señora bestiana.
+3659|¿Dónde se habrá metido...?
+3660|Así que Sasha está en [Villalágrima].
+3661|El "Pueblo de las Penas"...
+3662|Los ankha son el pueblo más numeroso de Visión.
+3663|¿Listos para partir?
+3664|Listos
+3665|Todavía no
+3666|Las ruinas que investigaba Meladee están al este. Cuidado con el desierto.
+3667|Está bien. Hablen conmigo cuando estén listos para partir.
+3668|¡Ve en busca de nuevos rivales! ¡Difunde la dicha de cazar pájaros! ¡VEEE!
+3669|Ah, eso me recuerda algo.
+3670|No les he hablado de la importancia de las avipeleas.
+3671|¿Importancia?
+3672|¡Sí, importancia!
+3673|¿Sabían que los más devotos de SNOB están escondidos por toda Visión,
+3674|criando golgueros mientras esperan al avipeleador definitivo?
+3675|Guau.
+3676|¿Y eso por qué es importante?
+3677|...¿Tus padres te regañan por interrumpir?
+3678|...¿Cómo lo supo?
+3679|Llámalo intuición.
+3680|Pff...
+3681|Como decía, si vencen a esos aficionados, se ganarán su admiración,
+3682|además de una [Pluma de Golguero] como trofeo.
+3683|¿Pluma de golguero?
+3684|Sí, uno de mis SNOB, medio artesano, las usa en sus planos de accesorios.
+3685|¡El hombre es un genio! ¡Solo lo supera Toni Fanlon!
+3686|...Al menos eso nos dice él.
+3687|Qué bien.
+3688|¡Ah, ah, ah, nada de sarcasmos! ¡Les aseguro que es muy capaz!
+3689|¿Ven? Este es uno de sus planos.
+3690|A todo avipeleador le regalamos una copia.
+3692|Pueden recibir más planos si se ganan la admiración de más SNOB.
+3693|¿Y para qué son los planos?
+3694|¡Para cosas de pájaros, naturalmente!
+3695|Demuestren su temple en las peleas y el próximo podría ser suyo.
+3696|Mmm...
+3697|¡Bueno, @n0, vamos a ganarles a unos cuantos SNOB!
+3698|¡Espléndido! Veo que ya han reunido al menos cinco plumas.
+3699|Nada mal.
+3700|Tomen esto, en honor a sus hazañas.
+3702|¡Sigan difundiendo el amor por los pájaros!
+3703|¡¿Q-qué?! ¡¿Ya vencieron a diez de los mejores de SNOB?!
+3704|¡Cuánto he esperado este día!
+3705|¡Tomen! Insisto en que se lo queden.
+3707|Quizá muy pronto nos superen a todos...
+3708|¡Gracias! ¡@n0!
+3709|Así que llegó el momento. Han vencido a todos los avipeleadores de SNOB.
+3710|¡Ya no hay nadie en Visión que pueda con ustedes!
+3711|Tomen esto.
+3713|Su nueva misión: que el mundo sepa lo divertido que es cazar pájaros.
+3714|¡Ahora, vayan!
+3715|Nadie en Visión te iguala en las avipeleas.
+3716|Ahora ve, @n0.
+3717|¡Que todo el mundo sepa lo divertido que es cazar pájaros!
+3718|¿Alguna vez viste un cofre en una mazmorra y no supiste cómo llegar a él?
+3719|Bueno, tiene que haber algún modo de llegar, ¿no?
+3720|Lástima que los libros no digan nada del tema...
+3721|aunque ninguno de nosotros sabe qué hay más allá.
+3722|Les pusimos nombre a esas grietas: "[portales demoníacos]".
+3723|En el desierto hay un bosque extraño al que llamamos "[Foresta Morgana]".
+3724|Como unas rocas misteriosas bloquean sus senderos,
+3725|solo se ha explorado bien una parte de la Foresta Morgana. Pero...
+3726|hemos descubierto que se puede avanzar más con la... ¿persuasión adecuada?
+3727|Por ejemplo, unas rocas con dibujos especiales que llevan ciertos monstruos.
+3733|¡Cecilia!
+3734|¡Hermana!
+3735|¡¿Cómo se te ocurre dejar la delegación sin nadie al mando?!
+3736|¡Oh! Ahh, yo, este...
+3737|Seguro que es genial hacer lo que te da la gana...
+3738|pero deberías pensar más en cómo afecta a los que te rodean.
+3739|¡Warth y los demás se están matando a trabajar! Necesitan más ayuda.
+3740|Necesitan más habilidad...
+3741|¡Meladee!
+3742|¡Eres su jefa! ¡Necesitan que los guíes! ¿Es que no te das cuenta?
+3743|T-tienes razón, yo...
+3744|¡No! ¡Claro que no te das cuenta!
+3745|Cuando Warth me dijo que te ibas por un tiempo,
+3746|¡me preocupé muchísimo! ¿Tienes idea?
+3747|P-p-perdón...
+3748|Guau, nunca pensé que vería cómo regañan a Meladee...
+3749|Parece que la que manda es la hermanita.
+3750|A ver si adivino.
+3751|Solo vendrías arrastrándote después de abandonar tus deberes...
+3752|si NECESITARAS algo, ¿verdad?
+3753|S-s-sí, mi señora. Como usted diga, mi señora.
+3754|¡Epa! Ahora habla raro...
+3755|(Cof, cof)
+3756|Verás, en Sakawa hay un darbaba que se enfermó.
+3757|Creo que podría ser darbapatitis, esa enfermedad de la que me hablaste.
+3758|¡Un darbaba enfermo! ¡Oh, no! ¿Por qué no viniste ANTES?
+3759|...Pensé que quizá sabrías dónde encontrar una [Baqua Arcoíris].
+3760|Una [Baqua Arcoíris]... Mmm...
+3761|Había un huerto al suroeste de Vahadina...
+3762|Pero un mercader lo dejó pelado para ganarse unos tems fáciles.
+3763|¡¿Qué?! ¿Entonces ya no quedan?
+3764|Bueno, en el huerto no sobrevivió ni un árbol...
+3765|Muy bien. Se acabó...
+3766|Epa, hermana. ¿Adónde vas?
+3767|A sacarle el jugo de baqua a golpes a ese mercader.
+3768|Pero... ¡si ni siquiera sabes quién es!
+3769|Maldición... ¿NUNCA se hará justicia?
+3770|¿Me estás escuchando, hermana? Dije que en el HUERTO no quedó ni un árbol.
+3771|O sea...
+3772|Plantamos en otro sitio la fruta que ya habíamos cosechado.
+3773|¡Brillante, Cecilia!
+3774|Te traeré una fruta. Espera aquí.
+3776|Y ahora cura a ese darbaba antes de que la darbapatitis empeore.
+3777|Claro.
+3778|Oye... ten cuidado ahí afuera.
+3779|Ven a casa a ver a tu hermana de vez en cuando.
+3780|Y pídeles perdón a Warth y a los demás. ¿Entendido?
+3781|¿No vas a intentar detenerme?
+3782|¿Me harías caso?
+3783|Supongo que no.
+3784|Je. A estas alturas ya te conozco.
+3785|Perdón, Cecilia.
+3786|Haz lo que tengas que hacer. Y luego vuelve a casa, ¿sí?
+3787|Lo haré.
+3788|Cuiden a mi hermana.
+3789|¡Claro que sí! Déjanoslo a nosotros.
+3790|Bueno, de vuelta a Sakawa.
+3791|¿Qué pasa, Leynart?
+3792|Esa mujer de ahí es la madre de Sasha. Mi suegra.
+3793|Ohh... entiendo.
+3794|No puedo mirarla a la cara después de lo que le hice a Sasha.
+3795|Pero si no das la cara, ¿cómo vas a seguir con tu vida?
+3796|Pídele perdón ahora que puedes. Si no, te arrepentirás.
+3797|...Tienen razón. Bueno, allá voy.
+3798|¡Tú...!
+3799|Señora, yo... Lamento lo de Sasha.
+3800|Si me hubiera quedado con ella, ahora no estaría sufriendo...
+3801|¡Te diría unas cuantas verdades, si no te merecieras todas! ¡Bah!
+3802|Tengo todo el derecho a odiarte.
+3803|Pero no puedo... No cuando recuerdo cómo te miraba ella.
+3804|Casi nunca estabas con ella,
+3805|pero Sasha jamás dijo ni una sola palabra de queja.
+3806|"La ausencia hace crecer el cariño", decía.
+3807|¿Eso decía Sasha?
+3808|Pero... yo me enterré en el trabajo y no le hice ningún caso...
+3809|Te quería igual, desde el fondo de su corazón.
+3810|Por eso siguió contigo.
+3811|...Supongo que no sabes qué ha sido de ella.
+3812|Está en Villalágrima.
+3813|Villalágrima...
+3814|Bueno, supongo que no hay mejor lugar para sanar un corazón roto.
+3815|Se pondrá bien.
+3816|¡Pero pasa a verla seguido, o ni esa armadura te salvará de mí!
+3817|Y cuando Sasha esté mejor, más te vale visitarme. ¡Religiosamente!
+3818|Y no vuelvas a descuidarla.
+3819|¡Prométemelo!
+3820|Lo prometo.
+3821|¡Leynart aprende el alma valiente [Ojo Mental]!
+3822|¡¿Qué... qué es esta fuerza?!
+3823|¡Cielos! ¿Una bendición de la Diosa?
+3824|O quizá un mensaje: "Usa este poder para que Sasha sane".
+3825|Sí. Quizá sea justo eso.
+3826|Bueno... que tengas suerte.
+3827|La próxima vez que vengas, quiero ver a mi hija en tus brazos.
+3828|A mí también me gustaría.
+3829|Qué buena madre.

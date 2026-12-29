@@ -1,0 +1,330 @@
+3830|Mmm...
+3831|Mmm, mmm, mmm...
+3832|¿Qué pasa, señor?
+3833|¡Mmm-mmm-mmm-MMMMM...!
+3834|¡TÚ! ¡Tú tienes la mirada!
+3835|¿Yo? Vaya, gra...
+3836|¡No, el otro TÚ! ¡El niño!
+3837|Pff. Bien. Como quiera.
+3838|¿Y usted quién es?
+3839|Ahh, olvidé presentarme. ¡Yo... soy Mamanmu!
+3840|Presidente de SNOB (la Sociedad Nacional de Ornitófilos Bondadosos).
+3841|¡Pues bien, señor SNOB estirado! ¿Qué quiere de nosotros?
+3842|Corrección, querida: ¡de ÉL!
+3843|¿De @n0?
+3844|Sí. ¡De ti, muchacho!
+3845|¡Hazme un favor y prueba este [kit agranda-redes]!
+3846|Solo tienes que ponérselo a tu red,
+3847|¡y los pájaros prácticamente se echarán a tus pies!
+3848|¡¿Qué?! ¿Dices que no quieres probarlo?
+3849|¡Y yo tan seguro de que eras tú! ¡El que devolvería la gloria a la caza!
+3850|¡@n0! ¡Acepta el kit y ya!
+3851|Parece que nos agranda la red. ¡Muy útil!
+3852|Si tú no lo quieres, dámelo a mí.
+3853|¡NADA DE ESO! La [Red Mejorada] es muy exigente con su portador.
+3854|El muchacho quizá sea digno, pero me temo que tú no, señorita.
+3855|¡BIEN! ¡Acepta el kit, @n0, ¿quieres?!
+3856|Sí, sí. ¡Eso mismo!
+3857|¡Tu [Red] se transforma en la [Red Mejorada]!
+3858|¡Sí! ¡Ohh, sí! Ahora podrás atrapar pájaros espléndidos de verdad.
+3859|¡Y tú, niña! ¡No profanes la red, indigna!
+3860|¡BIEN! @n0 cazará los pájaros por mí.
+3861|Disculpe...
+3862|Lo siento, ya cerramos por hoy.
+3863|¿Usted es la señorita Cecilia?
+3864|¿Sí...?
+3865|Un hombre de la delegación nos mandó a ayudar.
+3866|Soy Yuno. Ellos son @n0 y Sogreth.
+3867|Oh, entonces deben de ser los nuevos highlanders.
+3868|Gracias a la Diosa. Ya era hora.
+3869|Se suponía que Lyris mandaría gente, pero no vino nadie...
+3870|¡La culpa es de esos bandidos!
+3871|...¿Y es cierto que quería ir sola a buscar a su hermana?
+3872|¿Y si nos lo deja a nosotros?
+3873|Se nota que maneja muy bien un carro de darbabas, señorita,
+3874|pero esos lindos bracitos no van a poder con una manada de monstruos.
+3875|Entonces... supongo que, si voy, solo sería un estorbo...
+3876|¡Pero Meladee es mi única familia!
+3877|No se preocupe. Cada quien tiene su papel.
+3878|Déjenos cumplir el nuestro. Averiguaremos dónde está su hermana, lo juro.
+3879|Psst, @n0...
+3880|¿Por qué Sogreth está tan galán? ¡A nosotros nunca nos habla así!
+3881|(Cof, cof) Los estoy oyendo, ¿eh?
+3882|Está bien. Les creo. Por favor, encuentren a mi hermana.
+3883|Pueden usar este carro de darbabas si quieren.
+3884|¡Guau, gracias! Eso nos hará todo más fácil.
+3885|Si Meladee está en apuros, el camino hasta ella será muy peligroso.
+3886|Prepárense el doble de bien. Hablen conmigo cuando quieran partir.
+3887|...Así que esto es Vahadina. Buen lugar pa' un acuano.
+3888|Nuestra nueva jefa se llama Meladee, ¿no? Veamos si está en la delegación.
+3889|Al sureste de [Vahadina] están las [ruinas del desierto].
+3890|Oh, ¿así que las [ruinas del desierto] dan a una [Colonia Emmet]?
+3891|Esos emmets hacen su nido en cualquier parte...
+3892|¿Tendrán también los demonios un nido en algún lado?
+3893|¿La Oscuridad? ¿Entonces es como el nido de los demonios?
+3894|Tenemos las mejores armas. Vean ustedes mismos.
+3895|¿Alguna vez hicieron accesorios? Sirven para más de una cosa.
+3896|¡Pasen, pasen! ¡En la tienda de Vahadina tenemos lo mejor de Visión!
+3897|Hace años que me separé de mi hija.
+3898|Vine a Vahadina con la esperanza de que los mercaderes supieran de ella...
+3899|Ay, ¿dónde estará?
+3900|Por fin encontré a mi hija. Está en Lanka con unos parientes.
+3901|Quiero ir a verla ya... pero ¿querrá siquiera hablarme?
+3902|Fui a Lanka a ver a mi hija
+3903|y resulta que se escapó con un circo o alguna tontería así.
+3904|¿Cuándo podré verla ahora?
+3905|Me dicen que mi hija viaja con un niño ankha y un acuano.
+3906|Si los ven, ¿me avisarían?
+3907|Por lo visto, el niño ankha que va con mi hija se llama Wataru.
+3908|Quizá debería volver a Lanka, por si Meena ya regresó a casa.
+3909|El desierto al sur de [Vahadina] se llama [Desierto sin Retorno].
+3910|Una vez que entras... Bueno, ya te imaginas.
+3911|Algunos objetos y artes cambian tu estado por un rato en combate,
+3912|pero los efectos parecidos no se acumulan.
+3913|O sea, solo cuenta el último efecto que recibiste.
+3914|¡Eh, ustedes! ¿Les gusta hacer accesorios?
+3915|¿Por qué? ¿Y a ti?
+3916|¡Ja, no solo me gusta! ¡Soy un artesano de verdad, formado en Lyris!
+3917|Por favor, no me comparen con artesanos de pacotilla como ustedes.
+3918|Eres... un idiota.
+3919|Seguro que al lado de Toni Fanlon no eres nada.
+3920|Ah, Toni. ¿Cómo está el chico? Le enseñé la mitad de lo que sabe.
+3921|¡No te creo!
+3922|Como a pelar a la perfección una baya mako...
+3923|(Eso no tiene nada que ver con hacer accesorios...)
+3924|¡Ya sé! ¿Y si les tomo el EPA? ¡El Examen de Pericia en Accesorios!
+3925|Si lo aprueban, serán oficialmente artesanos intermedios.
+3926|Grr... No necesitamos tu aprobación, amigo...
+3927|¡Pero tampoco le decimos que no a un reto!
+3928|Y con "nosotros" me refiero a @n0.
+3929|Muy bien. Entonces primero necesitan esto.
+3931|Hagan el accesorio de ese plano...
+3932|¡y listo! Aprobados.
+3933|Aunque quizá esto supere un poquito sus facultades.
+3934|¡¡¡Grr!!! ¡Se acabó! ¡@n0, haz ese accesorio! ¡Cueste lo que cueste!
+3935|No hay límite de tiempo. Tráiganlo cuando terminen.
+3936|¿Todavía no? Quizá les puse una prueba muy difícil...
+3937|Si tuvieran modales, se quitarían el accesorio antes de mostrármelo.
+3938|¡Listo!
+3939|Presentas [Anillo de Invasor].
+3940|¡Ajá! A ver... mmm, mmm...
+3941|¡Oh! ¡Está bien hecho!
+3942|Pff, claro que sí.
+3943|¡Todo un logro, muy bonito!
+3944|@n0, da un paso al frente.
+3945|Por la presente te nombro "artesano intermedio".
+3946|¿Juras trabajar sin descanso por tu arte, en las buenas y en las malas,
+3947|con tu kit de artesanía siempre pegado a tu regazo?
+3948|Lo juro
+3949|¿A mi qué?
+3950|¡Bien! Bienvenido al club, honorable artesano.
+3951|Pero... espera. ¿"Artesano intermedio" es un título increíble?
+3952|La verdad, no. Me lo acabo de inventar.
+3953|¡¿Qué?! ¿Entonces a qué vino toda esa ceremonia?
+3954|La armé a partir de la ceremonia de ingreso de los highlanders.
+3955|Pensé que sonaría genial, ¿sabes?
+3956|¿Entonces el examen era para...?
+3957|¡Para nada!
+3958|¡Increíble!
+3959|¿Qué te pasa? ¿Por qué nos haces perder el tiempo así?
+3960|Bueno, bueno. Es un honor que un artesano famoso les dé la hora.
+3961|Pulan un poco más su arte y quizá hagan el Examen Maestro de Accesorios.
+3962|¡No, gracias!
+3963|¡Hola! ¿Han mejorado en la artesanía?
+3964|¡Claro que sí! ¡Hasta Toni Fanlon se sorprendería!
+3965|¿Ah, sí? ¿Entonces quieren hacer el Examen Maestro de Accesorios?
+3966|El "Examen Maestro de Accesorios" que te acabas de inventar, dirás.
+3967|Eh... sí.
+3968|No cuentes con nosotros.
+3969|Aaah... no digan eso.
+3970|Les daré un plano nuevo...
+3971|Muy bien, aquí está su tarea.
+3973|Aunque es bastante complicada. Dudo que lo logren.
+3974|¡¡¡Grr!!! ¡Este tipo es insoportable!
+3975|¡@n0, tenemos que hacer ese accesorio cueste lo que cueste!
+3976|De nuevo, no hay límite de tiempo. Tráiganlo cuando terminen.
+3977|¿Todavía no? Quizá debí darles algo más fácil.
+3978|Presentas [Brazalete de Vendaval].
+3979|¡¿En serio?! Déjenme ver...
+3980|¿Cómo hicieron...?
+3981|Je, je, je. ¿Te comió la lengua el gato?
+3982|Ejem. ¡M-muy bonito!
+3983|¡Esta vez sin ceremonia!
+3984|¿Qué? ¿Por qué? ¡Si ya tenía todo el discurso preparado!
+3985|(Rayos, con lo genial que iba a estar.)
+3986|¡Sea como sea, han progresado muchísimo en muy poco tiempo!
+3987|Ya no me queda nada que enseñarles.
+3988|(Es que nunca tuviste nada que enseñarnos...)
+3989|Llegó la hora de que sigan su propio camino.
+3990|¡Vayan! ¡Incendien el mundo de la artesanía con su fuego ardiente!
+3991|(Ah, sí, todavía tengo ese don.)
+3992|¿Ya podemos irnos? Tenemos prisa.
+3993|Gracias. A-DIÓS.
+3994|...Amargada.
+3995|¡¿A quién examino ahora?! Je, je...
+3996|Ya no quedan highlanders en la ciudad.
+3997|Se fueron todos a explorar las [ruinas del desierto].
+3998|Una delegación sin jefe es algo inaudito,
+3999|pero siempre tuve la impresión de que Meladee volaría del nido.
+4000|Los demás highlanders han trabajado el doble en ausencia de Meladee.
+4001|Cuiden a la jefa, ¿sí? ¿Vienen por su recompensa?
+4002|Por favor, hagan algo con Helldegard. ¿Vienen por su recompensa?
+4003|No te preocupes por los [Brazales Dragón Ígneo].
+4004|Pedimos unos nuevos. Deberían llegar pronto.
+4005|¡Pensar que los mismísimos dragones ígneos se han unido a nuestra causa!
+4006|Nunca había estado tan orgulloso de ser highlander.
+4007|Helldegard ronda por la colonia emmet.
+4008|Quien da el golpe final a un enemigo gana más EXP que el resto del grupo.
+4009|Déjenos Vahadina a nosotros. Daremos lo mejor en su ausencia, Jefa.
+4010|¡Compañía de Lanceros Yuno, a sus órdenes!
+4011|...Yyy no hay nadie.
+4012|Habrán salido de patrulla.
+4013|¡Ah, hola! ¡Ya era hora! ¿Son los nuevos, supongo?
+4014|Sí, señor. Este, ¿usted es highlander?
+4015|¡Cielos, no! Todos los highlanders de Vahadina desaparecieron hace tres días.
+4016|Yo solo soy un vecino.
+4017|Epa, ¿cómo dijo?
+4018|La jefa y sus hombres salieron a explorar las ruinas del desierto,
+4019|y no ha vuelto ni uno.
+4020|Tenían que volver ese mismo día, antes del atardecer.
+4021|...Primer día de trabajo y ya tenemos problemas.
+4022|Ya que son highlanders, ¿podrían echarle una mano a Cecilia?
+4023|¿Cecilia? ¿Quién es?
+4024|La hermana menor de Meladee. Lleva el puesto de darbabas de la esquina.
+4025|Quiere ir a buscar a los highlanders y nadie logra disuadirla.
+4026|Pero quizá puedan acompañarla.
+4027|Bueno, entonces. Vamos a verla, @n0.
+4028|¡Warth! Sigues en pie, por lo que veo.
+4029|¡Jefa! ¡Llega en el momento justo!
+4030|¿Pasa algo?
+4031|¡Sí! Tenemos otra amenaza entre manos...
+4032|Ya veo...
+4033|O sea que al matar a Emmestina
+4034|dejamos sin comida a esa tal "Helldegard", y ahora caza cerca de la ciudad.
+4035|Eso nos pasa por meternos con la cadena alimenticia.
+4036|Supongo que no había otra, pero igual nos toca limpiar el desastre.
+4037|Helldegard ataca por todos lados, pero siempre vuelve a la [Colonia Emmet].
+4038|Entendido. Acabaremos con ella.
+4039|Después de todo, sigo teniendo mis obligaciones de jefa.
+4040|¡Gracias, Jefa!
+4041|¿Qué tal les fue?
+4042|Je, je, je...
+4043|Helldegard ya no los molestará más.
+4044|¡Excelente! Ojalá el desierto vuelva a ser tranquilo.
+4045|Tomen, esto es para ustedes.
+4046|Lo encontramos el otro día en una incursión a la colonia emmet.
+4048|Bueno, aún tenemos un viaje que acabar. Cuida la delegación, Warth.
+4049|¡Por supuesto, Jefa!
+4050|Hola, señorita Cecilia.
+4051|¿Eh? Oh, hola, Yuno. ¿Cómo estás?
+4052|¿Qué pasa? Se te ve decaída.
+4053|No sabes ni la mitad. Ando con la cabeza en otra parte...
+4054|¡Oh, no! ¿Por qué? ¡Cuéntame, soy toda oídos!
+4055|Je, ya lo creo. Está bien. Verás...
+4056|Alguien me pidió matrimonio.
+4057|¡¿QUÉ?! ¡¿QUIÉN?!
+4058|¡Ay! ¡No me asustes así, Sogreth!
+4059|¡Oh! Ahh... Yo solo... (Cof, cof, cof)
+4060|¿Y? ¿Quién te pidió matrimonio?
+4061|Se presentó como el [Príncipe Insecto], heredero del reino de los insectos.
+4062|Entonces debe de ser un insectano.
+4063|¡Eso es! Y no sé qué pensar de un matrimonio interinsectal.
+4064|Así que lo rechacé con educación... ¡pero sigue picando y picando!
+4065|Eh, por así decirlo...
+4066|¡El muy canalla! ¡Yo lo pongo en su sitio!
+4067|¿De verdad? ¿Lo harás? ¡Oh, gracias!
+4068|Mmm, Sogreth tiene muchas ganas de ayudar a la señorita Cecilia...
+4069|¡¿D-de qué hablas?!
+4070|Solo cumplo con mi deber de highlander y ayudo a la pobre señorita.
+4071|¡Mejor deja de burlarte y cumple con el tuyo! ¡Vamos!
+4072|¿Vamos adónde? No nos ha dicho dónde está él.
+4073|¡Eso... eso ya lo sé! ¡Justo iba a preguntarle!
+4074|...Disculpe, señorita. ¿Dónde podemos encontrar a ese "Príncipe Insecto"?
+4075|Dijo que vive en la [Foresta Morgana].
+4076|¡Ahí tienen! ¿Oyeron?
+4077|¡Empuñad las ardientes espadas de la justicia! ¡Acabemos con ese malandrín!
+4078|¡Buajajajaja!
+4079|¿Desde cuándo Sogreth habla así?
+4080|El [Príncipe Insecto] vive en la [Foresta Morgana].
+4081|¡Todo salió bien!
+4082|¡Ese bicho nunca más la va a molestar!
+4083|¿De verdad? ¡Oh, gracias!
+4084|Tendrías que haber visto a Sogreth, tan macho, plantándole cara...
+4085|¡Shh, silencio! ¡Cierra el pico!
+4086|¡Oh, Sogreth, tienes que haber sido tan valiente!
+4087|Yo, eh, bu, de-de-de... Solo hice lo que haría cualquier highlander, señorita.
+4088|Tomen esto como un pequeño agradecimiento.
+4090|Sirve para entrar a las zonas secretas de caza de pájaros.
+4091|¿De verdad? ¡Genial! ¿Dónde están?
+4092|No lo sé. Pero dicen que la entrada está en un lugar muy peligroso.
+4093|¡No es lugar para mí, eso seguro! Quédense con el pasaporte.
+4094|Muy agradecido.
+4095|Bueno, vendremos a verte otra vez. ¿Verdad, Sogreth?
+4096|C-claro.
+4097|¡Vengan cuando quieran! Cuídense.
+4098|Ahora estoy hasta el cuello. Si necesitan algo, vuelvan más tarde.
+4099|Por favor, encuentren a Meladee.
+4100|Oí la noticia. Cuiden de Meladee.
+4101|Hermana, ya no basta con proteger Vahadina. ¡Tienes que salvar Visión!
+4102|A los darbabas les encanta que les rasquen detrás de las orejas.
+4103|¡Santo cielo! ¡Cómo voy a rascarles las orejas a los darbabas ahora!
+4104|¿Ya se podrá volver a rascar a los darbabas detrás de las orejas?
+4105|Los highlanders han desaparecido,
+4106|así que los Caballeros de Stengel los reemplazamos mientras tanto.
+4107|Y a Vahadina le va mejor así, te lo aseguro.
+4108|Bien, ¿querías saber algo sobre el combate?
+4109|Ahora que volvieron los highlanders, mis hermanos caballeros se han ido...
+4110|y me dejaron aquí cuidando la casa.
+4111|La [Foresta Morgana] es un bosque misterioso que cambia de lugar al azar.
+4112|Quizá merezca una mirada más de cerca.
+4113|¿Demonios sueltos? ¡El mundo se ha vuelto loco!
+4114|Con tantos pueblos sin defensa, los Caballeros de Stengel no damos abasto.
+4115|En fin, ¿querías saber algo sobre el combate?
+4116|Usa artes de bravura para causar mucho daño o ganar ventaja en combate.
+4117|Si tus HP bajan a cero, quedarás K.O. y no podrás seguir peleando.
+4118|Te digo que la cacería de lobos barrena del otro día fue digna de verse.
+4119|¡Esos desgraciados retorcidos salieron a montones!
+4120|Pero los Caballeros de Stengel los hicimos picadillo. Lástima que te lo perdiste.
+4121|Cada persona tiene un talento oculto y único llamado alma valiente.
+4122|Pero no todos descubren el suyo.
+4123|Y quienes lo hacen, lo hacen cada uno a su manera...
+4124|Con permiso. ¿Le podemos preguntar algo?
+4125|Bueno, es que encontramos una puerta en las [ruinas del desierto],
+4126|y queríamos saber si usted sabe qué hay detrás.
+4127|¡¿En las [ruinas del desierto]?! ¡Por fin! ¡Después de tanto tiempo!
+4128|¿Qué le pasa?
+4129|¡Este pergamino! Durante generaciones, los astrónomos lo hemos estudiado...
+4130|pero nos daba miedo explorar las ruinas en persona.
+4131|¡Pero por fin, gracias a ustedes, sé para qué sirve!
+4132|Entonces echémosle un vistazo...
+4133|¡Ohhhhh, no, no, no! ¡Es información delicada!
+4134|¡Un pergamino antiguo no se le da a cualquiera, ohhh, no!
+4135|Mmm, ¿y qué quiere que hagamos, entonces?
+4136|Toma y daca, mi amigo acuano.
+4137|Primero, cuéntenme todo lo que sepan de las [ruinas del desierto].
+4138|Bueno, no será muy largo. Solo encontramos algo escrito...
+4139|¡¿ESCRITO?!
+4140|...Sí, eso dije.
+4141|¿Q-qué clase de escrito?
+4142|Estoy casi seguro de que decía: "Quita la arena de tus zuecos".
+4143|¿La arena de mis zuecos?
+4144|Pero eso no significa na...
+4145|¡Ah! ¡Cáspita!
+4146|Había olvidado ese pasaje indescifrable del pergamino...
+4147|¿Significará que...?
+4148|¡Sí! ¡Madre mía, lo conseguí!
+4149|Solo tengo que ignorar las letras A-R-E-N-A...
+4150|¡cuando aparezcan entre las letras Z-U-E-C-O-S!
+4151|¡Increíble! ¡Gracias! ¡Por fin puedo leer el pergamino!
+4152|Eh... qué bien. Me alegro por usted.
+4153|Ahora esperen mientras descifro esto...
+4154|Entonces borro esto...
+4155|Luego quito estas...
+4156|Y después bla, bla, bla...
+4157|¡Listo! ¡Esta clave tiene que ser la que abre esa puerta!
+4158|Tomen, se la pueden quedar.
+4159|Creí que era información delicada...
+4160|Lo es. Pero ustedes me ayudaron a descifrarla.
+4161|Para un astrónomo, aprender vale mucho más que un trozo de papel.
+4162|Anden, quédense con la clave.
+4163|Si insiste. Muchas gracias.

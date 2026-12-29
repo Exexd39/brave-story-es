@@ -1,0 +1,766 @@
+# Menús y mensajes del programa (BOOT.BIN). id|texto. «/» = salto de línea, «//» = barra, [ ] = color.
+157|Objetos
+158|Armas
+159|Armaduras
+160|Accesorios
+161|Materiales
+162|Valiosos
+163|Prólogo
+164|Cap. 1
+165|Cap. 2
+166|Cap. 3
+167|Cap. 4
+168|Cap. 5
+169|Cap. 6
+170|Cap. 7
+171|Cap. 8
+172|Cap. 9
+173|Cap. 10
+174|Cap. 11
+175|Epílogo
+176|Cabaña del Guía Lau
+177|Pueblo de Lanka
+178|Cruce del Río Grandera
+179|Cruce del Río Grandera
+180|Pueblo de Sakawa
+181|Lyris (ciudad alta)
+182|Lyris (ciudad baja)
+183|Puesto Fronterizo
+184|Vahadina
+185|Gasara
+186|Puesto Fronterizo
+187|Villalágrima
+188|Paulta, Ciudad Peñasco
+189|Observatorio de Lourdes
+190|Dela Rubesi
+191|Aldea de los Dragones
+192|Cabaña del Artesano
+193|Cabaña de Observación
+194|Cueva de las Pruebas
+195|Bosque de Lanka
+196|Cueva Costera
+197|Hospital Triankha
+198|Guarida de Bandidos
+199|Ruinas del Desierto
+200|Colonia Emmet
+201|Foresta Morgana
+202|Lago Subterráneo
+203|Caverna Fronteriza
+204|Ciénaga del Pesar
+205|Minas de Paulta
+206|Catedral de Cistina
+207|Guarida Demoníaca
+208|Santuario de Cristal
+209|La Gran Grieta
+210|Hospital Triankha
+211|Minas de Paulta
+212|Arboleda Golguera
+213|Gruta Golguera
+214|Reunión Golguera
+215|Claros Golgueros
+216|Pedregal Golguero
+217|Garganta Golguera
+218|Guarida Demoníaca
+220|Lugar: %s/Dinero: %7d %s/Tiempo: %2u %s %2u %s
+221|Datos de Caza de Pájaros
+222|Puedes usar estos datos al empezar/una partida nueva en la versión final/de Brave Story: New Traveler.
+225|h
+226|h
+228|min
+230|        Bravura          BP
+238|Se encontraron datos de caza/de pájaros. ¿Quieres cargarlos?
+240|      Elige el nombre del héroe.
+242|   Elige el nombre de la heroína.
+243|       Héroe: 
+244|     Heroína: 
+245|¿Seguir con estos nombres?
+250|     Nueva partida
+251|       Continuar
+252|    Enlace Golguero
+253|　　　NAVEGADOR　　　
+254|PULSA EL BOTÓN START
+259|Pueblo de Lanka
+260|Bosque de Lanka
+261|Cruce del Río Grandera
+262|Arboleda Golguera
+263|Pueblo de Sakawa
+264|Lyris, Ciudad de las Artes
+265|Cueva Costera
+266|Hospital Triankha
+267|Frontera Bog-Sasaya
+268|Gruta Golguera
+269|Guarida de Bandidos
+270|Observatorio de Lourdes
+271|Vahadina, Puesto Desértico
+272|Ruinas del Desierto
+273|Colonia Emmet
+274|Foresta Morgana
+275|Reunión Golguera
+276|Gasara, Ciudad Mercante
+277|Capilla en Ruinas
+278|Frontera Nacht-Arikita
+279|Caverna Fronteriza
+280|Villalágrima
+281|Ciénaga del Pesar
+282|Cabaña de Observación
+283|Claros Golgueros
+284|Paulta, Ciudad Peñasco
+285|Minas de Paulta
+286|Pedregal Golguero
+287|Cabaña del Artesano
+288|La Gran Grieta
+289|Cabaña del Guía Lau
+290|Cueva de las Pruebas
+291|Aldea de los Dragones
+292|Dela Rubesi
+293|Puerta a Visión
+294|Guarida Demoníaca
+295|●：Cambiar
+296|Mazmorras
+297|Pueblos
+300|◎ Aceptar
+301|      Artículo         Precio  Cant  Tienes
+302|Aceptar
+303|Cancelar
+304|At. máx.
+305|At. mín.
+306|Defensa
+307|Dinero:
+308|Total:
+312|Objetos
+313|Armas
+314|Armaduras
+315|Accesorios
+316|Materiales
+317|◎ Aceptar
+318| Precio  Cant  Tienes
+319|Dormir
+320|Guardar
+321|Salir
+322|¡Bienvenidos! Serán @v0 tems/por noche. ¿Querrán camas?
+323|¿Descansar aquí?
+324|No te alcanza el dinero.
+325|Que pasen buena noche.
+326|¿Guardar la partida?
+327|¡Ah, ya despertaron!/¿Descansaron bien?/Cuídense mucho.
+328|Cobrar
+329|Consultar
+330|Salir
+331|¿Cobrar recompensa?
+332|Como siempre, agradecemos/su esfuerzo por la paz.
+333|highlanders novatos.
+334|aspirantes a highlander.
+335|highlanders de primera.
+336|highlanders expertos.
+337|highlanders veteranos.
+338|highlanders de élite.
+339|¡lo mejor de los highlanders!
+340|monstruo
+341|monstruos
+344|Vencieron a @v0,/lo que suma @v1.
+345|Vuelvan cuando hayan acabado/con algunos monstruos.
+346|Con @v0 presas en total,/ya se han convertido en/
+347|Comprar
+348|Vender
+349|Equipo
+350|Salir
+351|Comprar
+352|Vender
+353|Salir
+354|      Accesorio         Cant  Tienes
+355|◎ Aceptar
+356|No tienes ningún/accesorio fabricado.
+357|◎ Aceptar
+358|      Accesorio         Cant  Tienes
+359|Todavía no tienes/ningún plano.
+360|Hacer accesorios
+361|Desarmar
+362|Materiales           Cant  Tienes
+363|Obtienes              Cant  Tienes
+364|¿Qué pájaro?
+365|¿Hacer el cambio?
+366|◎ Aceptar
+367|Objeto a cambio       Pájaro
+368|Verde
+369|Azul
+370|Rojo
+371|Amarillo
+372|Morado
+373|Blanco
+374|Negro
+386|HP por debajo del 20%
+387|HP por debajo del 30%
+388|Sufre un estado/alterado
+389|BP del grupo por/debajo del 30%
+390|Suben los atributos/del grupo
+391|Empieza el turno 3
+392|Recibe un ataque/normal de cerca
+393|HP del grupo por/debajo del 20%
+394|Empieza el turno 4
+395|Se usa Roer/Zanahoria
+396|Se usa Comer Hojas
+397|Recibe un ataque/de fuego
+398|Recibe un ataque/de agua
+399|Recibe un ataque/de viento
+400|Recibe un ataque/de rayo
+401|Empieza el turno 2
+402|HP por debajo del 10%
+403|Se usa Emerger
+404|Recibe un arte
+405|Se usa Néctar
+406|Cae una aliada
+407|Se usa Concentración
+408|Cae un maestro/espadachín
+409|Cae un arquero/peligroso
+410|Cae un bandido/peligroso
+411|Se usa Drenar HP
+412|Invocan a un/dragón ígneo
+413|Se usa Drenaje/Tentacular
+414|Cae una zespora
+415|Cae una gran/zespora
+416|El contador de/valentía llega a 5
+417|El contador de/valentía llega a 7
+418|Cae una giraña
+439|◎：Entrar
+440|◎：Hablar
+441|◎：Mirar
+445|Grupo de combate
+446|Objetos
+447|Bravura
+448|Atributos
+449|Equipo
+450|Otros
+451|Formación
+454|Sí
+456|Usar
+457|Ordenar
+458|Tirar
+459|¿Tirar/%s?
+460|¿A quién?
+461|Bravura de %s
+462|Unión de %s
+463|Arm
+464|Def
+466|Gema del Guerrero
+467|Gema de los Espíritus
+468|Gema del Sabio
+469|Gema del Dragón Ígneo
+470|Gema de la Oscuridad
+471|Gemas halladas
+472|Nivel
+475|Fuerza
+476|Constitución
+477|Agilidad
+478|Sabiduría
+479|Ataque
+480|Defensa
+482|Sig. nivel
+483|Alma valiente
+484|-- Espíritu Indomable --
+485|-- Doble Golpe --
+486|-- Piel Gruesa --
+487|-- Justo Merecido --
+488|-- Ojo Mental --
+490|Te revive a veces cuando/quedas K.O. y recuperas/la mitad de tus HP.
+491|Permite a Yuno elegir/dos blancos en el/ataque normal.
+492|Sube mucho la defensa/cuando los HP están en/estado crítico.
+493|A veces Meladee devuelve/el golpe después de/que la atacan.
+494|Aumenta la probabilidad/de golpes críticos.
+495|Crea una barrera que/reduce el daño de los/ataques mágicos.
+496|Espada del Viajero
+497|Azote Demoníaco
+498|¿De quién?
+499|Vel. del texto
+500|Recordar cursor
+501|Voces en combate
+502|Alta
+503|Media
+504|Baja
+505|Sí
+507|Inglés
+508|Japonés
+509|Ajustes
+510|Libros
+511|Artesanía
+512|Jaula
+514|Plantel
+515|Nombre
+516|Soltar
+517|¿Soltar a %s?
+518|Elige el nombre de tu golguero.
+519|¿Qué pájaro?
+521|Pico
+522|Valor
+523|Vel.
+524|HP máx.
+525|BP máx.
+526|Fuerza
+527|Constitución
+528|Agilidad
+529|Sabiduría
+530|Menos fatiga
+531|Más ataques sorpresa
+532|Menos emboscadas
+533|Curación más potente
+534|Más EXP ganada
+535|Carga BP más rápido
+536|Botín más frecuente
+537|Suben más los HP máx.
+538|Suben más los BP máx.
+539|Sube más la fuerza
+540|Sube más la constit.
+541|Sube más la agilidad
+542|Sube más la sabiduría
+543|Anti-veneno
+544|Anti-parálisis
+545|Anti-confusión
+546|Anti-olvido
+547|Anti-aislamiento
+548|Absorbe HP enemigos
+549|Cura HP cada turno
+550|Cambia los encuentros
+552|No se fabrica
+553|Anti-estados
+554|◎：Detalle
+556|Accesorio:
+557|Materiales:
+558|Efectos extra:
+559|Descripción:
+560|○：Volver
+562|◎：Detalle
+564|Monstruo:
+565|Descripción:
+566|Hábitat:
+567|Botín:
+568|Se enfurece si:
+569|Furia:
+570|No se enfurece
+571|NM./FU.
+572|NM.
+574|○：Volver
+575|Libro de Accesorios
+576|Álbum de Monstruos
+577|Libro de Misiones
+578|Encargo del Mercader 1
+580|Consigue la [Escama Peculiar] en la Cueva Costera para Kukuwa.
+581|Habla con Kukuwa en Lanka.
+582|Misión Highlander 5
+583|Vence al Dragón Azul en el Bosque de Lanka.
+584|Entra en la delegación de Lanka.
+585|Accesorio del Cielo
+586|Obtén de Maree el [Brazalete de la Diosa].
+587|Habla con Maree en Lanka tras completar la misión 57.
+588|Viajero Inmortalizado
+589|Consigue cinco [Metal de Cristal] de los conejitos de metal para reparar la estatua de un Viajero legendario.
+590|Habla con Isshin en Lanka tras terminar el juego.
+591|Encargo del Mercader 2
+593|Consigue la [Miel Selecta] de un véspido gaia del Bosque de Lanka.
+594|Habla con Wastus en Sakawa.
+595|El Darbaba Enfermo
+596|¡El darbaba de Hasil enfermó! Cecilia, en Vahadina, sabrá qué hacer.
+597|Habla con Hasil en Sakawa.
+598|¿Viajero o Recadero?
+599|Entrega el [Paquete] a Nelson en Lyris.
+600|Habla con Phu Phten en Sakawa.
+601|De Tal Palo, Tal Astilla
+602|Aprende el alma valiente de Sogreth.
+603|Habla con Minos en Sakawa.
+604|El Pintor Exigente 1
+606|Consigue el [Polvo Rojo] de una zespora.
+607|Habla con Vincent en Lyris.
+608|El Pintor Exigente 2
+609|Consigue el [Pétalo Azul] de un nepente alba.
+610|Habla con Vincent en Lyris tras completar la misión 9.
+611|El Pintor Exigente 3
+612|Consigue la [Pluma Azabache] de un balbylone.
+613|Habla con Vincent en Lyris tras completar la misión 10.
+614|La Inspiración de Toni 1
+615|Halla materiales que despierten la creatividad de Toni.
+616|Habla con Toni Fanlon en Lyris.
+617|La Inspiración de Toni 2
+618|El Artesano Legendario
+619|El maestro de Toni parece estar en la cabaña del artesano.
+620|Habla con Toni Fanlon en Lyris tras completar las misiones 12 y 13.
+621|Misión Highlander 4
+622|Vence a La Ilustrísima en la Catedral de Cistina.
+623|Entra en la delegación de Lyris.
+624|¡La Red Definitiva!
+625|Consigue la mejor red de pájaros en el Hospital Triankha.
+626|Habla con Memenmo en Lyris tras completar la misión 22.
+627|Vendedor Ambulante 1
+628|Frontera Bog-Sasaya
+629|Halla el [Imán de la Suerte] en la guarida de los bandidos.
+630|Habla con Trison en la frontera Bog-Sasaya.
+631|Vendedor Ambulante 2
+632|Halla la [Olla de la Suerte] en la guarida de los bandidos.
+633|Habla con Trison en la frontera Bog-Sasaya tras completar la misión 17.
+634|La Astrónoma Torpe
+635|Observatorio Lourdes
+636|Consigue cinco [Colas de N'bara].
+637|Habla con Romy en el Observatorio de Lourdes.
+638|El Astrónomo Sarcástico
+639|Consigue la [Aleta Escarlata] de una giraña sangrienta.
+640|Habla con Maruo en el Observatorio de Lourdes.
+641|El Prodigio Pankin
+642|Aprende el alma valiente de Ropple.
+643|Entra en el tercer piso del Observatorio de Lourdes.
+644|¡A Criar Pájaros!
+646|Obtén de Mamanmu la [Red Mejorada].
+647|Habla con Mamanmu en Vahadina.
+648|Ojo para los Pájaros 1
+649|Obtén de Mamanmu el [Plano de Ave 1].
+650|Habla con Mamanmu en Vahadina tras completar la misión 22.
+651|Ojo para los Pájaros 2
+652|Obtén de Mamanmu el [Plano de Ave 2].
+653|Habla con Mamanmu en Vahadina tras ganar 5 avipeleas.
+654|Ojo para los Pájaros 3
+655|Obtén de Mamanmu el [Plano de Ave 3].
+656|Habla con Mamanmu en Vahadina tras ganar 10 avipeleas.
+657|Ojo para los Pájaros 4
+658|Obtén de Mamanmu el [Plano de Ave 4].
+659|Habla con Mamanmu en Vahadina tras ganar 15 avipeleas.
+660|¡Fuera, Helldegard!
+661|Vence a Helldegard en la colonia emmet.
+662|Entra en la delegación de Vahadina.
+663|El "Examen de Pericia"
+664|Haz el [Anillo de Invasor].
+665|Habla con Ernace en Vahadina.
+666|El "Examen Maestro"
+667|Haz el [Brazalete de Vendaval].
+668|Habla con Ernace en Vahadina tras completar la misión 28.
+669|El Amor No Se Olvida
+670|Aprende el alma valiente de Leynart.
+671|Habla con Helha en Vahadina.
+672|El Príncipe Insecto
+673|El príncipe de los insectos, de la Foresta Morgana, quiere casarse con Cecilia. ¡Ayúdala!
+674|Habla con Cecilia en Vahadina tras completar las misiones 6 y 27.
+675|El Menú de Yuna 1
+677|Consigue el [Hígado de Naga] de una mistinaga.
+678|Habla con la abuela Yuna en Gasara.
+679|El Menú de Yuna 2
+680|Consigue la [Garra de Zespora] de una gran zespora.
+681|Habla con la abuela Yuna en Gasara tras completar la misión 32.
+682|El Menú de Yuna 3
+683|Consigue el [Cartílago Extraño] de un tiburcroac furioso.
+684|Habla con la abuela Yuna en Gasara tras completar la misión 33.
+685|Una Highlander Confiable
+686|Aprende el alma valiente de Yuno.
+687|Habla con Trone en Gasara.
+688|Misión Highlander 1
+689|Vence al cangrejo enemigo gigante del Lago Subterráneo.
+690|Entra en la delegación de Gasara tras completar la misión 35.
+691|Caza de Demonios
+692|Front. Nacht-Arikita
+693|Vence al Gorbioth Rojo en la Guarida Demoníaca.
+694|Habla con Rumando en la frontera Nacht-Arikita.
+695|La Niña Perdida
+696|Villalágrima
+697|Kanon se fue a la Ciénaga del Pesar. ¡Tráela de vuelta!
+698|Entra en la delegación de Villalágrima.
+699|Misión Highlander 2
+700|Vence al Lagarraptor Rex en la Ciénaga del Pesar.
+701|Entra en la delegación de Villalágrima tras completar la misión 38.
+702|El Valor de una Dama
+703|Líbrate de Tres-Trenzas en la Ciénaga del Pesar.
+704|Habla con Ketcha en Villalágrima tras completar las misiones 38 y 39.
+705|El Telar Averiado
+706|Consigue cinco [Púas de Metal] de los karacoles de metal.
+707|Habla con Yazuri en Villalágrima.
+708|¡Denme Valor!
+709|Haz un accesorio que le dé a Urana el valor de pedir perdón.
+710|Habla con Urana en Villalágrima.
+711|El Pedido de Xin Sunxi
+712|Cabaña Observación
+713|Consigue cinco [Fragmentos de Metal] de los karacoles de metal.
+714|Habla con Xin Sunxi en la cabaña de observación.
+715|Encargo del Joyero 1
+717|Haz el [Collar de Defensor].
+718|Habla con Dennen en Paulta, Ciudad Peñasco.
+719|Encargo del Joyero 2
+720|Haz el [Emblema de Ingenio].
+721|Habla con Dennen en Paulta tras completar la misión 44.
+722|Encargo del Joyero 3
+723|Haz el [Brazalete de Bruto].
+724|Habla con Dennen en Paulta tras completar la misión 45.
+725|Misión Highlander 3
+726|Vence a Murasame en las Minas de Paulta.
+727|Entra en la delegación de Paulta.
+728|Disciplina Adulta
+729|Aldea de Dragones
+730|Aprende el alma valiente de Meladee.
+731|Habla con el Rey Dragón en la Aldea de los Dragones Ígneos.
+732|El Volador Hambriento
+733|Cabaña del Artesano
+734|Lleva cinco [Carne Lobo Barrena] a Tofu, en la cabaña del artesano.
+735|Entra en la cabaña del artesano, en el norte de Arikita.
+736|Obra Legendaria 1
+737|Haz que Steel Will fabrique el [Amuleto Infernal].
+738|Habla con Steel Will en la cabaña del artesano tras completar las misiones 14 y 49.
+739|Obra Legendaria 2
+740|Haz que Steel Will fabrique el [Emblema Infernal].
+741|Habla con Steel Will en la cabaña del artesano tras completar las misiones 50 y 63.
+742|Obra Legendaria 3
+743|Haz que Steel Will fabrique la [Gargantilla Infernal].
+744|Habla con Steel Will en la cabaña tras terminar el juego y completar la misión 50.
+745|La Señal del Alba
+746|Cueva de las Pruebas
+747|Consigue la [Guirnalda del Alba] en la Cueva de las Pruebas.
+748|Examina la estatua del Guardián del Alba en la Cueva de las Pruebas con la [Lanza del Alba].
+749|La Señal del Ocaso
+750|Consigue el [Brazalete del Ocaso] en la Cueva de las Pruebas.
+751|Examina la estatua del Guardián del Ocaso en la Cueva de las Pruebas con el [Cetro del Ocaso].
+752|La Señal de la Nieve
+753|Consigue el [Collar de la Nieve] en la Cueva de las Pruebas.
+754|Examina la estatua del Guardián de la Nieve en la Cueva de las Pruebas con el [Hacha de la Nieve].
+755|La Señal del Sol
+756|Consigue el [Anillo del Sol] en la Cueva de las Pruebas.
+757|Examina la estatua de la Guardiana del Sol en la Cueva de las Pruebas con el [Arco del Sol].
+758|Las Cuatro Señales
+759|Consigue la [Diadema de la Diosa] en la Cueva de las Pruebas.
+760|Completa las misiones 53, 54, 55 y 56.
+761|Mensaje de las Estrellas
+762|Ruinas del Desierto
+763|Busca a alguien que sepa cruzar la puerta del bosque de las ruinas del desierto.
+764|Examina la puerta del bosque en las ruinas del desierto.
+765|Saber del Pueblo de Agua
+766|Busca a alguien que sepa cruzar la puerta de la nube de las ruinas del desierto.
+767|Examina la puerta de la nube en las ruinas del desierto.
+768|Enigma del Pasado
+769|Busca a alguien que sepa cruzar la puerta de la arena de las ruinas del desierto.
+770|Examina la puerta de la arena en las ruinas del desierto.
+771|Los Golgueros Fantasma
+772|La Gran Grieta
+773|¡Hallaste la zona secreta de caza de pájaros!
+774|Habla con K'moo en la Gran Grieta tras completar la misión 31.
+775|La Prueba del Ermitaño
+776|Vence a Sheng en la Gran Grieta.
+777|Habla con Sheng en la Gran Grieta.
+778|El Arma Suprema
+779|Vence al guerrero más poderoso de Visión en el fondo de la Gran Grieta.
+780|Habla con la persona que está en el fondo de la Gran Grieta.
+783|◎：Detalle
+785|Misión:
+786|Resumen:
+787|Lugar:
+788|Estado:
+789|Inicio:
+790|○：Volver
+791|Completada
+792|En curso
+794|Sin empezar
+796|¿De quién?
+797|¿Quién lo necesita?
+798|Espera, siento un cosquilleo.../¡Bah! Ya encontramos todos los/tesoros escondidos aquí...
+799|Espera, siento un cosquilleo.../¡Ajá! ¡Todavía nos faltan %d/tesoros de aquí!
+800|¿De quién?
+801|Fuerza
+802|Constitución
+803|Agilidad
+804|Sabiduría
+805|HP máx.
+806|BP máx.
+807|At. máx.
+808|At. mín.
+809|Defensa
+810|Arm
+811|Def
+813|(Quitar)
+814|Combate
+815|Elige quiénes lucharán.
+816|¡No pueden estar todos K.O.!
+817| Elige quiénes esperarán.
+818|En espera
+819|Aprendido: %s
+876|Espíritu Indomable
+877|Piel Gruesa
+878|Justo Merecido
+879|%s y los suyos han caído...
+880|¡Ataque elemental absorbido!
+881|¡Ataque extra!
+882|¡%s cae en la confusión!
+883|Faltan BP.
+884|¡%s no recuerda sus artes!
+885|%s ya no confía en nadie.
+886|El arte de unión falló.
+887|Aparece %s.
+888|%s va a lo seguro...
+889|%s decide marcharse.
+890|%s huye del combate.
+891|Acción cancelada.
+892|Mejoras canceladas.
+893|%s se queda en las nubes.
+894|¡BP reducidos!
+895|¡Ataque mágico absorbido!
+896|Vyne se ha ido.
+897|¡Cortaron el tentáculo derecho!
+898|¡Cortaron el tentáculo izquierdo!
+899|Vyne no aparece.
+908|Objetos
+909|aprende el arte "%s".
+910|aprenden la unión "%s".
+911|Botín
+913|Obtenida
+914|EXP total
+915|Sig. nivel
+916|¡%s sube al nivel %d!
+919|         Unión           BP
+920|Atacar
+921|Bravura
+922|Defender
+923|Unión
+924|Objetos
+925|Huir
+979|¡No hay escapatoria!
+1000|¡Los tomaron por sorpresa!
+1001|¡Ataque sorpresa!
+1002|%s y %s 
+1003|%s, %s y %s 
+1004|Reflejo
+1005|¡Ataque mágico absorbido!
+1006|¡Robaste %s!
+1007|¡No queda nada que robar!
+1008|¡El robo salió mal!
+1009|%s pierde su mejora de ataque.
+1010|%s pierde su mejora de defensa.
+1011|%s pierde su mejora de agilidad.
+1012|%s pierde su mejora de sabiduría.
+1013|%s recupera su ataque normal.
+1014|%s recupera su defensa normal.
+1015|%s recupera su agilidad normal.
+1016|%s recupera su sabiduría normal.
+1017|%s se cura del veneno.
+1018|%s se cura del olvido.
+1019|%s se cura del aislamiento.
+1020|%s se cura de la parálisis.
+1021|%s se cura de la confusión.
+1022|%s ya puede moverse.
+1023|Acabaron los efectos sobre %s.
+1024|%s pierde su defensa física.
+1044|¡%s sube al nivel %d!
+1045|¡%s aprendió %s!
+1090|Rojo
+1091|Azul
+1092|¡¿Pío?!
+1094|AVIPELEA
+1095|EMPATE
+1096|¡TIEMPO!
+1097|¡PERDISTE!
+1098|¡GANASTE!
+1099|Aves activas
+1100|Tuyas 
+1101|Suyas 
+1102|Cámara manual
+1103|  Cámara auto
+1104|START: Pausa
+1105|◎ Acercar
+1106|○ Alejar
+1107|● Cámara
+1108|◇ Rendirse
+1109|Tiempo restante
+1110|¡Que vengan los pájaros!
+1111|★　PAUSA　★
+1112|-- Resultado --
+1164|Pico 
+1165|Valor
+1166|Vel. 
+1168|Alpiste +1
+1169|TODO +%g
+1170|Vel. +%g
+1171|Pico +%g
+1173|Valor +%g
+1174|TODO -%g
+1175|Pajarín
+1176|CAZA DE PÁJAROS
+1177|Tiempo restante
+1178|Cazados
+1179|Alpiste
+1180|START: Pausa
+1181|◎ Usar red
+1182|○ Dar alpiste
+1183|◇ Salir
+1184|Listos...
+1185|¡YA!
+1186|★　PAUSA　★
+1187|¡Tiempo!
+1188|¡Los cazaste todos!
+1189|¡Te rendiste!
+1190|Resultado
+1191|¡Fusión!
+1192|La Fusión
+1193|Tu jaula está llena, así que sueltas al golguero.
+1194|¡Es el pájaro número %d! Tu jaula está llena.
+1195|Tendrás que soltar un pájaro para poder cazar más.
+1196|¡Es el pájaro número %d! Puedes cazar %d más.
+1197|¡Mutación!
+1198|¡El golguero evolucionó a una raza rara!
+1199|¡El golguero evolucionó a una raza superrara!
+1202|Nombrar
+1203|Soltar
+1204|Cambiar
+1205|    Sí        No
+1206|Jaula
+1207|◎ Abrir menú  ○ Volver al menú de Enlace
+1209|Pico  %2d
+1210|Valor %2d
+1211|Vel.  %2d
+1212|◎ Elegir  ○ Cancelar  ↑↓ Mover
+1213|Golguero
+1214|◎ Elegir  ○ Borrar letra  ↑↓←→ Mover
+1215|¿Soltar a %s?
+1216|Ponles nombre a los golgueros que has cazado.
+1217|Suelta a uno de los golgueros que has cazado.
+1218|Cambia golgueros con otros jugadores/por la red inalámbrica.
+1219|Esperando la respuesta del otro jugador.
+1220|Cambio de pájaros: conectando a la sala...
+1221|Recepción de pájaros: conectando a la sala...
+1222|◎ Enviar solicitud  ○ Cancelar  ↑↓←→ Mover
+1223|Recepción de pájaros: enviando solicitud...
+1224|Cambio de pájaros: enviando solicitud...
+1225|Recepción de pájaros: recibiendo solicitud...
+1226|Cambio de pájaros: recibiendo solicitud...
+1227|◎ Aceptar  ○ Rechazar
+1228|Te ofrecen un pájaro./Pulsa ◎ para aceptarlo.
+1229|Te proponen un cambio./Pulsa ◎ para aceptar este pájaro a/cambio del que elegiste.
+1230|/Pulsa ◎ para volver a la sala.
+1231|Cambio de pájaros: error.
+1232|◎ Volver a la sala
+1234|Pico    %2d
+1235|Valor   %2d
+1236|Vel.    %2d
+1237|Recepción de pájaros: datos recibidos.
+1238|Cambio de pájaros: datos cambiados.
+1239|Datos recibidos./Pulsa ◎ para volver al menú de Enlace.
+1240|Datos cambiados./Pulsa ◎ para volver al menú de Enlace.
+1241|Recepción de pájaros: falló la recepción.
+1242|Cambio de pájaros: falló el cambio.
+1243|Operación cancelada./Pulsa ◎ para volver al menú de Enlace.
+1244|La operación falló./Pulsa ◎ para volver al menú de Enlace.
+1245|◎ Volver al menú de Enlace
+1246|El otro jugador canceló la solicitud.
+1247|El otro jugador se negó.
+1248|El otro jugador está ocupado con otra persona.
+1249|El otro jugador se desconectó.
+1250|Solicitud de recepción enviada./Espera a que el otro jugador responda.
+1251|Solicitud de cambio enviada./Espera a que el otro jugador responda.
+1252|○ Cancelar
+1253|◎ OK  ○ Cancelar  ←→ Mover
+1254|◎ OK  ○ Cancelar  ↑↓ Mover
+1255|◎ Cerrar
+1256|Envía el minijuego de caza de pájaros a otro jugador/por la red inalámbrica.
+1257|Recibe pájaros del jugador al que le enviaste/el minijuego de caza de pájaros.
+1258|Nombra a los golgueros de tu jaula, suéltalos/o cámbialos con otros por la red inalámbrica.
+1259|Guarda o carga la partida.
+1260|Recibe pájaros del jugador al que le enviaste/el minijuego de caza de pájaros./*No puedes recibir pájaros con la jaula llena.
+1261|○ Cancelar
+1263|Menú de Enlace Golguero
+1264|Volverás al título./Lo no guardado se perderá./¿Continuar?
+1265|Enviar Juego
+1266|Recibir Pájaros
+1267|Jaula
+1268|Guardar//Cargar
+1269|Guardar
+1270|Cargar
+1271|  Sí             No
+1272|Todavía no puedes usar el menú de Enlace Golguero/con esta partida. Tienes que avanzar un poco más/en el juego principal.
+144|Crear datos nuevos.
+1650|Nada equipado

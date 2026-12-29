@@ -1,0 +1,303 @@
+5095|¡Ahh! ¡Mi sustento es una vela que parpadea en los vientos del desastre!
+5096|¡Ay! ¿Qué pasó?
+5097|Bueno, verán, me llegó otro encargo de un accesorio, de la abuela Yuna, de Gasara.
+5098|Acepté, pensando que se haría rapidito,
+5099|pero ¡cielo santo, es el accesorio más complicado que he visto!
+5100|El problema es que si me echo atrás ahora...
+5101|Lo va a matar.
+5102|¡Ahh, ya lo sé!
+5103|Oh, ¿qué hago? ¿QUÉ VOY A HACEEEER?
+5104|Podríamos intentarlo.
+5105|¡Rayos y hobrablins! ¿Harían eso?
+5106|Sabemos el miedo que puede dar la abuela Yuna.
+5107|Lo ayudaremos. ¿Verdad, @n0?
+5108|¡Ohh, muchísimas gracias! Este es el accesorio que necesito.
+5110|¡Háganlo rapidito, por favor! ¡Me va la vida en ello!
+5111|¡Bien! ¡Cuente con ello!
+5112|¿Todavía no está el accesorio? ¡Lo necesito cuanto antes!
+5113|Ah, eso sí: no olviden quitarse el accesorio que me quieran dar.
+5114|Entregas [Brazalete de Bruto].
+5115|¡Uf! ¡Parece que viviré para contarlo, después de todo!
+5116|¡Esta vez les di un cincuenta por ciento más!
+5118|Lástima que un cincuenta por ciento más que poco siga siendo poco.
+5119|Bueno, mejor me voy a Gasara.
+5120|La abuela Yuna me despelleja si no se lo entrego al tiro. ¡Chaíto!
+5121|¿Saben qué? Me alegro de no ser mercader.
+5122|¿Quieres guardar tu avance en el registro de la posada?
+5123|Parece que se llevaron a todos los hombres de Paulta a las minas.
+5124|¿Yo? Yo soy viejo. No di la talla, supongo.
+5125|Así que los únicos hombres que quedan son viejos rengos y niñitos.
+5126|Y yo que creía que estiraría la pata mucho antes que los muchachos fuertes...
+5127|¿Qué? ¿Ahora hay demonios volando? ¿Por qué la Diosa es tan cruel...?
+5128|Quizá la Diosa todavía no nos ha abandonado.
+5129|Mejor vivo lo mejor que pueda, aunque tenga los días CONTADOS, jo, jo, jo.
+5130|Averigüen qué pasó en las [Minas de Paulta], por favor. ¿Vienen a cobrar?
+5131|Entonces... no sobrevivió nadie. Me siento tan impotente...
+5132|... ¿Vienen por su recompensa?
+5133|Ahí afuera es una locura, pero tengo un deber de highlander.
+5134|Bueno, ¿vienen por su recompensa?
+5135|Habrán vencido al líder de los demonios, pero el mundo no está a salvo.
+5136|Siempre harán falta highlanders. Bueno, ¿vienen a cobrar?
+5137|Un tipo raro se metió en las [Minas de Paulta] y no podemos trabajar.
+5138|Hay un viejo dicho entre los mineros de Paulta:
+5139|que la primera mina la cavaron en un hoyo que dejó un dragón ígneo al caer.
+5140|Hace mucho, mucho tiempo, cuando los terribles demonios atacaron Visión...
+5141|¡llegaron los dragones ígneos y los achicharraron a todos!
+5142|Muchos pueblos quedaron hechos cenizas mientras dragones y demonios se mataban.
+5143|¡Y ahora el fantasma de un dragón ígneo mató a los mineros de Paulta!
+5144|¡Tuvo que ser un dragón ígneo! ¡Nada más podría hacer un destrozo así!
+5145|Tet, soy yo. Meladee. ¡¿Qué pasó en Paulta?!
+5146|Qué ciudad más lúgubre. ¿Por qué nadie nos saluda?
+5147|Más importante: ¿por qué Tet es el único hombre que queda en la ciudad?
+5148|Muy extraño...
+5149|¡Eh! ¡Usted! ¡¿Puede hablar?!
+5150|Hombre
+5151|¡AAAAAH! ¡No me asusten así!
+5152|¡Oiga! Usted es... hombre.
+5153|La última vez que miré, sí. Perdón por asustarlo.
+5154|Me llamo Chakka. Soy el jefe de la asociación de mineros.
+5155|¿Puede contarnos qué pasó aquí, Chakka?
+5156|La verdad, no tengo la menor idea.
+5157|Me fui una semana, y al volver nadie decía ni una palabra.
+5158|¡Y encima los hombres ya no estaban!
+5159|¡Esto es obra de un mago sumamente superior!
+5160|Una ciudad entera de una sola vez... Fascinante.
+5161|¿Magia? ¿Entonces crees que se relaciona con lo del lago subterráneo?
+5162|Es muy probable.
+5163|Algún gran hechicero debe de tener planes para esta región.
+5164|¿No podemos hacer nada para ayudar a esta gente, Ropple?
+5165|¿Por qué?
+5166|¡¿Cómo que por qué?! ¡Porque necesitan ayuda!
+5167|A ver, ¿necesito ayuda yo? ¿Necesitas ayuda tú?
+5168|Vinimos a buscar información sobre las gemas.
+5169|Por suerte el jefe minero está a salvo, así que hay a quién preguntarle.
+5170|Si hubiera que salvarlos para conseguir lo que buscamos, sería otra cosa...
+5171|pero ¿salvarlos solo por salvarlos? Es de lo más ilógico.
+5172|Serás...
+5173|¡@n0, di algo!
+5174|¡Ropple... idiota!
+5175|¡Ropple... bien pensado!
+5176|¿Me acabas de llamar "idiota"?
+5177|¿A mí, el GENIO más listo y/o prodigioso y distinguido de esta sala?
+5178|¡Retira lo dicho! ¡Mientras puedas!
+5179|¡No va a retirar nada!
+5180|Porque eres el más tonto y/o estúpido y/o... eh... más tonto...
+5181|(Rayos, eso ya lo dije...)
+5182|Por supuesto y/o naturalmente. Todo lo que pienso está "bien pensado".
+5183|¿Por qué le das cuerda, @n0?
+5184|¡Agh! No eres más que un tonto y/o... este... TONTO... eh...
+5185|¡Enano! ¡Personaje secundario!
+5186|¡Y tú, tú, juponés! ¡ALUMNO DE QUINTO!
+5187|¿No te dijo el Dr. Baksan que no te contaría la tarea si no ayudabas a la gente?
+5188|¿No te das cuenta de por qué?
+5189|No. No tiene nada que ver con el conocimiento ni con la investigación...
+5190|y por lo tanto no debería influir en mi nota.
+5191|Santo cielo...
+5192|Pues yo sí sé por qué te lo dijo. Porque tienes un corazón pequeño.
+5193|Y el doctor sabe que en un corazón pequeño no cabe el aprendizaje.
+5194|Bueno, reconozco que soy bastante pequeño de estatura, sí.
+5195|¿Quieres que te cuente la tarea? Ahora la clave son Yuno y @n0.
+5196|Se me ocurre una idea loca: empieza a prestarles más atención.
+5197|A sus caras. A cómo los haces sentir.
+5198|¿A cómo... se sienten?
+5199|¿Entonces hay un modo de ayudar a esta gente o no?
+5200|...Bueno, en la escuela me especialicé en magia ofensiva.
+5201|Pero si tuviéramos [Lamento Líquido], de [Villalágrima], al este...
+5202|¡Entendido! ¡Villalágrima! ¡Aguante, Chakka!
+5203|Eh... claro, gracias. Yo iré a las minas a ver si encuentro a los hombres.
+5204|Bien, démosle primero la medicina a este hombre.
+5205|¡Oh, alabada sea la Diosa! Les doy las gracias en nombre de todo Paulta.
+5206|¿Nos cuentas qué pasó? Hemos atado algunos cabos, pero...
+5207|Bueno... No sabría decir hace cuánto fue,
+5208|pero empezó cuando llegó un muchacho de 17 o 18 años con una túnica negra.
+5209|Lo recuerdo todo hasta que lo saludé, pero después, nada...
+5210|Lo siento.
+5211|¡Sabía que era él!
+5212|El muchacho de la túnica negra, ¿lo conocen? ¿Quién es?
+5213|Un Viajero, igual que @n0.
+5214|¿Un Viajero, dices?
+5215|¡Pero si a los Viajeros los envía la Diosa! ¿Por qué darían problemas en Visión?
+5216|No hay base para suponer que todos los Viajeros son buenos, señor.
+5217|Cada uno viene a Visión por sus propios motivos. Eso incluye a @n0.
+5218|Que @n0 no haya actuado contra los intereses de Visión...
+5219|solo puede atribuirse a su carácter individual.
+5220|No sé si comparto esa teoría, "doctor" Ropple.
+5221|Creo que no se trata de ser "bueno" o "malo", sino de lo que uno elige.
+5222|De cómo decide tratar a los demás, ¿sabes?
+5223|¿Osas cuestionar mi lógica? ¡Ja, haz lo que quieras!
+5224|¿Cuestionar su lógica, señor? Jamás.
+5225|¡Por favor, que alguien me ayudeeeeee!
+5226|¡Chakka! ¿Qué pasa?
+5227|Los hombres... En las minas, uf, uf... ¡los mineros!
+5228|¿Los encontró?
+5229|¡Están... están todos muertos!
+5230|Oh, no... ¿Otra vez fue Rei?
+5231|Creo que tenemos que ir.
+5232|¡Tet, quédate aquí y cuida a las mujeres y a los niños!
+5233|Está bien. ¡Prométeme que atraparán a ese muchacho!
+5234|¿Dónde están las minas?
+5235|Al norte de aquí.
+5236|Qué matanza más terrible... ¡Es la maldición del dragón ígneo!
+5237|Tet. ¿Cómo has estado?
+5238|Ah... Meladee.
+5239|De verdad siento que las cosas terminaran así.
+5240|Hemos rezado por las almas de sus mineros.
+5241|¿Cómo lo lleva la gente?
+5242|Ya te imaginas. Pero... hay que seguir adelante.
+5243|Esta es una ciudad minera,
+5244|así que ya buscamos cómo volver a poner en marcha las excavaciones.
+5245|Bien. Están saliendo adelante.
+5246|Pero hay un problema: un tipo raro se instaló en las [Minas de Paulta]
+5247|y ahora no podemos trabajar.
+5248|¡Qué malvado molestaría a gente que ya ha sufrido tanto!
+5249|¡Es de lo más infame y/o cruel!
+5250|¡Oye! Cada vez entiendes mejor los sentimientos de la gente.
+5251|¡No tema!
+5252|¡Acabaremos con ese bribón al instante y/o antes de que diga achís!
+5253|¿Lo dicen en serio?
+5254|Claro que sí. ¿No es cierto, @n0?
+5255|¡Pues gracias!
+5256|El tipo que buscan es un espadachín. Viste medio raro. Tengan cuidado.
+5257|El Escuadrón Justiciero de Ropple ha vuelto, señor.
+5258|Ah, bienvenidos. ¿Se encargaron de ese espadachín raro?
+5259|¡Indudable y/o definitivamente! El bribón no volverá a molestarlos.
+5260|¡Excelente! Es una noticia maravillosa.
+5261|Gracias. Tomen esto como recompensa.
+5263|No ayudé porque quisiera algo a cambio,
+5264|así que supongo que esto es lo que llaman una muestra de... ¿gratitud?
+5265|Así es. Gratitud. Y lo cortés es aceptar el regalo con una sonrisa.
+5266|Ya veo. ¡Entonces aceptémoslo con una sonrisa!
+5267|Ja, ja, por favor. Eres un tipito gracioso, ¿eh?
+5268|Disculpa. Este todavía aprende el abecé de los sentimientos.
+5269|Suerte con la reconstrucción.
+5270|Gracias. Buen viaje.
+5271|Supe que nos salvaron con el [Lamento Líquido]. Gracias.
+5272|Ya veo... O sea que los hombres no volverán a casa...
+5273|Suspendimos los darbabas con todos esos bichos volando. Nos falta un milagro.
+5274|Ya no están esos bichos que volaban. ¿Será seguro salir?
+5275|Los darbabas volvieron a salir, pero ¡ay! El mundo ahora da mucho más miedo.
+5276|Por favor, hagan algo con las [Minas de Paulta], ¿sí?
+5277|Entonces... ese era uno de los dragones ígneos de las leyendas.
+5278|¡Y yo que lo llamé maldición! Qué vergüenza...
+5279|Desde ahora rezaré por el alma de ese dragón ígneo, y no solo por los mineros.
+5280|¡Llegaron los dragones ígneos y acabaron con los demonios!
+5281|¡Yujuuu! ¡Eran tan increíbles como cuentan las leyendas!
+5282|Conozco a un niño que se llama Ropple.
+5283|Es un pankin, igual que el Dr. Baksan, el erudito más respetado de Lourdes.
+5284|Quedan muy pocos de los suyos en Visión.
+5285|Los pankins serán bajitos, pero lo compensan con su cerebro.
+5286|Superan con facilidad en ingenio a las demás razas.
+5287|¿Y Ropple? ¿Está siendo útil?
+5288|Hay astrónomos por todo el país trabajando sin descanso...
+5289|para encontrar cualquier libro que mencione a los demonios.
+5290|Pero todavía no hay novedades.
+5291|Nos han mandado tratados sobre los demonios de todos los rincones del país.
+5292|De mucho nos sirven ahora.
+5293|Esto es un observatorio.
+5294|Al estudiar el cielo esperamos explicar lo que ocurre en Visión.
+5295|¡¿Una invasión de demonios?! ¡Debo estudiarlo ya! ¡En el acto! ¡De inmediato!
+5296|En el centro de este continente hay un lugar llamado [Dela Rubesi].
+5297|Allí están las armas de los Viajeros que abandonaron su viaje,
+5298|y versiones en miniatura de los pueblos que visitaron.
+5299|Claro que son solo rumores, sacados de antiguos pergaminos de astrónomos.
+5300|A menos que un dragón ígneo se digne a llevarnos allá arriba,
+5301|nunca lo sabremos con certeza.
+5302|Vaya, vaya, pero si es Ropple.
+5303|¿Qué mentiras andas contando sobre que irías a la Oscuridad, eh?
+5304|Te preguntaría cómo inventaste mentiras más infladas que tu ego...
+5305|si valiera la pena perder mi tiempo.
+5306|El mismo insufrible y/o irritante de siempre.
+5307|¡Pero acepta los hechos, Maruo! ¡Yo fui a la Oscuridad y tú no!
+5308|Si dudas de mí, pregúntale a la chusma demoníaca cuyo jefe derrotamos.
+5309|¿Ven? Sabía que diría eso.
+5310|Los mentirosos siempre hacen eso. Te mandan a preguntarle a quien no está.
+5311|Bah, te aplaudiría por usar un truco tan descarado...
+5312|¡Aaarrrgh! ¡Me siento sucio!
+5313|¿Cómo lo haces? ¡¿Cómo sacas de quicio a la gente solo con tu forma de HABLAR?!
+5314|Epa, Ropple. Mira quién habla.
+5315|Yo lo apoyaría... si valiera la pena perder mi tiempo.
+5316|Yo también... si valiera la pena perder mi tiempo.
+5317|¡Agh! ¡Esa muletilla! ¡Esa frecuencia y/o entonación!
+5318|Ofende y/o agrede mis sentidos y/o mi cordura...
+5319|¡Y/o me da unas ganas atroces Y/o inexorables de vomitar Y/o devolver!
+5320|Lo que queremos decir es: ¿y TÚ te quejas?
+5321|En fin, Ropple dice la verdad. Te lo juro por este brazal sagrado.
+5322|Los highlanders siempre dicen eso.
+5323|Como si los highlanders no mintieran. ¿Qué prueba ese brazal que llevas?
+5324|No me impongas tu moral ni esperes que me la trague.
+5325|¡Bah! Me reiría de lo predecible que es todo...
+5326|¡Guaaagh! ¿Y cómo se supone que te convenzamos, entonces?
+5327|Muéstrenme algo que solo exista en la Oscuridad y quizá les crea...
+5328|¿Qué tal una [Aleta Escarlata] de una [giraña sangrienta]?
+5329|¿Qué mentiras andas contando sobre que irías a la Oscuridad, Ropple?
+5330|Ni siquiera tienes pruebas. Por favor...
+5331|Vaya, vaya, pero si es Maruo.
+5332|¿Qué mentiras andas contando sobre que NO fui a la Oscuridad, eh?
+5333|¡Ah!
+5334|Ese aire altanero y/o engreído.
+5335|Ese tono deliberado y/o burlón. ¡Otra vez no!
+5336|Aquí mismo tengo tu prueba. Y te la restregaría en la cara...
+5337|...¡Trágate esta!
+5338|Entregas [Aleta Escarlata].
+5339|Oigan, ¿esos dos cambiaron de papeles?
+5340|Ajá... y lo increíble es que el diálogo sigue funcionando.
+5341|Pues sí.
+5342|¿Se fijaron? Hace un momento Maruo dijo: "¡Otra vez no!"
+5343|¿O sea que juegan a esto todo el tiempo?
+5344|¡Guaaagh! ¡Toma esto y déjame en paz!
+5346|¡Uii, ji, ji!
+5347|Nuevo marcador: Ropple 31, Maruo 30.
+5348|¡Ya van 31 planos que le saco a este bobo a fuerza de irritarlo!
+5349|Santo cielo... ¿Para qué nos molestamos?
+5350|Lo admito de una vez: Ropple me irrita...
+5351|Uy, es horrible, horrible. ¿Qué hago?
+5352|¡Nosotros nos encargamos!
+5353|Eh, ¿no deberías preguntarle primero qué le pasa?
+5354|¡Bah! ¡Qué importa!
+5355|Igual la vamos a terminar ayudando.
+5356|Mmm... tienes razón. Bien, señorita, díganos qué hacemos.
+5357|Este... bueno...
+5358|Necesito cinco [Colas de N'bara] cuanto antes.
+5359|Las [n'baras] viven en esa montaña que dicen que frecuentan los bandidos.
+5360|Iría yo misma, pero al Dr. Baksan le daría un ataque si me voy...
+5361|¡Ja! Por suerte tiene de su lado a alguien que no se deja atacar. ¡A mí!
+5362|Espere aquí mismo.
+5363|Las [n'baras] viven en esa montaña que dicen que frecuentan los bandidos.
+5364|Necesito cinco [Colas de N'bara].
+5365|¡Aquí tiene! ¡Cinco [Colas de N'bara], tal como pidió!
+5366|Entregas [Cola de N'bara].
+5367|¡Oh, qué maravilla! Muchísimas gracias.
+5368|Ahora el Dr. Baksan no me va a regañar.
+5369|¿Entonces son pa'l doctor?
+5370|No exactamente...
+5371|Verán, soy tan torpe que me lastimo todo el tiempo.
+5372|Me gasté toda la medicina del observatorio,
+5373|así que las necesito para preparar más.
+5374|¡Oh! Prométanme que no le dirán al doctor que me la gasté.
+5375|Les daré esto si guardan el secreto.
+5377|¿Nos está sobornando? Guau... ¡qué turbio!
+5378|En fin.
+5379|¡Avísenos cuando vuelva a necesitar cómplices! Je, je.
+5380|Ay, por favor...
+5381|Mmm, ¿adónde tenía que llevar este libro?
+5382|Tengo que llevarle al Dr. Baksan los libros sobre los demonios,
+5383|pero no encuentro ni uno. ¿Adónde habrán ido a parar?
+5384|Los últimos sucesos nos han dejado muchos relatos sobre los demonios,
+5385|pero no tengo la menor idea de cómo archivarlos todos...
+5386|A veces, en el desierto más allá de Lourdes, aparece un bosque como un espejismo.
+5387|A ese fenómeno lo llamamos la [Foresta Morgana].
+5388|Pero no sabemos dónde aparece exactamente. ¡Ese es el gran misterio!
+5389|Ay, cómo me gustaría explorarla...
+5390|Hay un lugar llamado "[la Oscuridad]" que me muero por investigar.
+5391|¿Y cómo era [la Oscuridad]?
+5392|En el centro del continente hay una meseta mucho más alta que las montañas.
+5393|Sobre ella están las [Tierras Altas de Undoor]
+5394|y el "Estado Administrativo Especial" de [Dela Rubesi].
+5395|¿Una entrada a la [Torre del Destino] en las [Tierras Altas de Undoor]? ¡No sabía!
+5398|El Dr. Baksan me pidió que no dejara subir a nadie.
+5399|Así que no sigan, por favor. ¡Prométanmelo!
+5400|Se arma un buen lío cuando dejo pasar gente sin avisar.
+5401|Y ahora, en marcha. Las estrellas los llaman a [Lyris].
+5402|Deben ir a la [Encrucijada de la Luz y la Oscuridad].
+5403|Está dentro de la [Caverna Fronteriza].
+5404|¡Ve a la [Torre del Destino], Viajero, con las cinco gemas en la mano!

@@ -1,0 +1,7 @@
+juego_og/
+trabajo/
+salida/
+__pycache__/
+*.pyc
+*.iso
+*.cso

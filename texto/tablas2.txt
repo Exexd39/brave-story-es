@@ -1,0 +1,1021 @@
+773|Cómplices del Robo
+774|Roba a un enemigo y le causa daño de paso.
+775|Gran Molestia
+776|Revienta un saco de veneno. Daña y envenena a todos.
+777|¡No Me Mires!
+778|Hechiza a todos y los ataca. Ignora la defensa.
+779|Lluvia de Fuegos
+780|Deslumbra con fuegos artificiales. Crítico a todos.
+781|Mil Coscorrones
+782|Pedradas en la cabeza. Daño y olvido.
+783|Los Más Duros
+784|Arte acuano. Sube la defensa de ambos.
+785|Golpe Insecticida
+786|Arte acuano que daña a todos. Ideal para insectos.
+787|Caza Acuana
+788|Una baba pegajosa que estorba. Baja la agilidad.
+789|Suerte de Viajero
+790|Un aura protectora que debilita la magia enemiga.
+791|Péndulo Cruzado
+792|Ataque en pinza a todos. Crítico garantizado.
+793|Alma Highlander
+794|Arte highlander que sube el ataque de ambos.
+795|Azote de Bestias
+796|Shurikens a todos. Ideal para aves y bestias.
+797|Corte de Aquiles
+798|Hiere los músculos de todos y baja su ataque.
+799|Rosa del Desierto
+800|Su belleza distrae a todos y cancela sus acciones.
+801|Robavidas
+802|Espadas en resonancia que absorben HP de uno.
+803|Código Caballeresco
+804|Honor de caballeros. Sube ataque y defensa de ambos.
+805|Lanza vs. Espada
+806|Una carrera por atacar. Sube la agilidad de ambos.
+807|Rompearmaduras
+808|Golpe feroz que rompe armaduras. Baja la defensa.
+809|Tiro Demoledor
+810|Un tiro certero a un enemigo. A veces mata de una vez.
+811|Corte Fantasma
+812|Tajo sagrado a todos. Ideal para fantasmas.
+813|Providencia Mágica
+814|Ataque mágico a uno. Protege al héroe de estados.
+815|Hoja Sagrada
+816|Tajo sagrado a todos. Ideal para demonios.
+817|Dicha y Desdicha
+818|Ataca a todos y cura todos los estados alterados.
+819|Nebulosa Oscura
+820|Un vacío oscuro que anula las mejoras del enemigo.
+821|Arcoíris Cósmico
+822|Revive, recupera HP y cura los estados alterados.
+823|¿Los Héroes?
+824|¡Unión de héroes de videojuego! Sube el ataque de ambos.
+825|Triple Axel
+826|Daña a todos con estilo y cancela sus acciones.
+827|Zas, Filete
+828|Para escamar peces gigantes. Ideal en seres acuáticos.
+829|Estigma
+830|Llamas que dejan cicatriz. Daña y envenena a todos.
+831|Me Fui de Pesca
+832|Una riada atrapa a todos. Daño de agua.
+833|Líos de Chicas
+834|Hechiza y luego arrasa a todos. Causa confusión.
+835|Danza Macabra
+836|Danza mortal. A veces mata de una vez.
+837|Canto Sanador
+838|Potencia el canto de Yuno. Cura a todos cada turno.
+839|Arena de la Diosa
+840|Un vórtice de arena. Daño de viento a todos.
+841|Trío de Hierro
+842|Carga de tres. Sube la defensa de cada aliado.
+843|Rompehielos
+844|Congela y destroza a todos. Causa parálisis.
+845|Escolta Justiciera
+846|Llama a los guardianes. Sube el ataque de cada aliado.
+847|Hojas Ardientes
+848|Llamas avivadas por espadas. Daño de fuego a todos.
+849|Tormenta Eléctrica
+850|Armas cargadas de truenos. Daño de rayo a todos.
+851|Mezcla Explosiva
+852|Un grupo de todas las formas y tallas. Daña a uno.
+853|Expreso Chiquito
+854|¡Para ellos el tamaño no importa! Crítico garantizado.
+855|Asalto Dragón
+856|Sube el ataque y se lanza contra todos.
+857|Paliza
+858|Golpe Descendente
+859|Golpe Lateral
+860|Embestida
+861|Guardia Unida
+862|Tajo
+863|Patada Torbellino
+864|Corte Horizontal
+865|Golpe de Arco
+866|Francotirador
+867|Bomba
+868|Bastonazo
+869|Pedir Ayuda
+870|Mordisco
+871|Arañazo
+872|Embestida Espiral
+873|Presa del Débil
+874|Aliento Fétido
+875|Aliento Rancio
+876|Esperar y Ver
+877|Ataque Rodante
+878|De Vuelta al Nido
+879|Roer Zanahoria
+880|Zanahoriazo
+881|Coz
+882|Ataque de Orejas
+883|Superembestida
+884|Cornada
+885|Golpe Total
+886|Comer Hojas
+887|Cuellazo 1
+888|Cuellazo 2
+889|Estornudo
+890|Contramagia
+891|Bomba Conejito
+892|Planeo
+893|Picotazo
+894|Caída en Picada
+895|Garra
+896|Ráfaga de Viento
+897|Triple Patada
+898|Curación Gradual
+899|Babear
+900|Baba Paralizante
+901|Lengua
+902|Burbujas
+903|Planchazo
+904|Ataque de Cuerno
+905|Lengua Venenosa
+906|¡Soltar la Cola!
+907|Ráfaga de Colazos
+908|Colazo
+909|Rocío Venenoso
+910|Mirada Feroz
+911|Mordida Venenosa
+912|Mordida Paralizante
+913|Embestida Giratoria
+914|Mucosidad
+915|Esconderse
+916|Salir a Flote
+917|Cabezazo
+918|Dominar
+919|Retumbo
+920|Meterse al Caparazón
+921|Emerger
+922|Esfumarse
+923|Pistola de Agua
+924|Doble Pistola Agua
+925|Aletazo
+926|Estocada
+927|Estocada con Salto
+928|Zarpazo
+929|Embestida de Cola
+930|Cola Paralizante
+931|Chorro de Tinta
+932|Golpe Décuple
+933|Golpe de Patas
+934|Golpe Quíntuple
+935|Mano Izq. Cortada
+936|Mano Der. Cortada
+937|Regenerar Tent. Der.
+938|Regenerar Tent. Izq.
+939|Aguijonazo
+940|Aguijonazo Mortal
+941|Néctar
+942|Enjambre
+943|Aleteo
+944|Aguijón Paralizante
+945|Aguijón Negro
+946|Melodía del Bosque
+947|Cuádruple Patada
+948|Patada Frontal
+949|Batir de Alas
+950|Polvo Travieso
+951|Escamas Venenosas
+952|Qigong Interior
+953|Qigong Refinado
+954|Cañón de Qigong
+955|Triple Amenaza
+956|Triple Terror
+957|Arremetida
+958|Golpe
+959|Doble Disparo
+960|Tiro en el Límite
+961|Revuelvesesos
+962|Embestida y Mordida
+963|Defensa de Hierro
+964|Telaraña
+965|Patas Venenosas
+966|Patas Delanteras
+967|Trampa de Telaraña
+968|Corte
+969|Doble Corte
+970|Empalar
+971|Rescate de Damisela
+972|Postura Defensiva
+973|Contraataque
+974|Concentración
+975|Hierba
+976|Hoja de Vendaval
+977|Canción Pirata
+978|Elegía Pirata
+979|Porrazo
+980|Arañazo Paralizante
+981|Onda Ultrasónica
+982|Vandalismo
+983|Grito de Guerra
+984|Bofetada
+985|Doble Pinza
+986|Seducción
+987|Drenar HP
+988|Aliento de Fuego
+989|Cinco Cabezas
+990|Mirada Penetrante
+991|Furia de Raíces
+992|Llamar Véspidos
+993|Disparo de Semilla
+994|Cañón de Semillas
+995|Látigo de Raíz
+996|Savia de Nepente
+997|Drenaje Tentacular
+998|Lluvia de Esporas
+999|Corte de Esporas
+1000|Danza de Polvo
+1001|Lanzar Fruta
+1002|Lanzar Fruta Venen.
+1003|¡Arte Ninja! Viento
+1004|Desplomarse
+1005|Miasma
+1006|Llamar Abeja
+1007|Excavar
+1008|Chillido
+1009|Quedarse en Blanco
+1010|Reaparecer
+1011|Chillido Espantoso
+1012|Aliento de Huracán
+1013|Cero Absoluto
+1014|Suspiro Umbrío
+1015|Patada de Pelea
+1016|Losa en la Cara
+1017|Maldición del Muerto
+1018|Inmortalidad
+1019|Represalia
+1020|Irrompible
+1021|Consternación
+1022|Honda Consternación
+1023|Fuego Fatuo
+1024|Arrastre Total
+1025|Marca Maldita
+1026|Drenar BP
+1027|Terremoto
+1028|Volverse Piedra
+1029|Fin de la Piedra
+1030|Patada Giratoria
+1031|Ojo de Halcón
+1032|Rompecorazones
+1033|Bocadillo de Emmet
+1034|Pinza
+1035|Salpicar Arena
+1036|Barrera de Arena
+1037|Aparece un Emmet
+1038|Hojas de Aire
+1039|Ataque en Aumento
+1040|Onda de Choque
+1041|Silbato de Insectos
+1042|Drenar BP a Todos
+1043|Anular Daño Físico
+1044|Doble Tajo
+1045|Triple Tajo
+1046|Cuádruple Tajo
+1047|Redefinición
+1048|Guardia con Escudo
+1049|Barrida
+1050|Bala Incendiaria
+1051|Llamarada
+1052|Temblor
+1053|Tromba de Agua
+1054|Relámpago
+1055|Corriente de Aire
+1056|Contratemblor
+1057|Defensa Perfecta
+1058|Defensa
+1059|Niebla de Agujas
+1060|Ferricidio
+1061|Atarrivales
+1062|Absorber Magia
+1063|Aliento Oscuro
+1064|Cubrir a Rei
+1065|Pisotón Sísmico
+1066|Avalancha Renacuajos
+1067|Aparece la Diosa
+1068|Misil de Hielo
+1069|Suspiro Oscuro
+1070|Lamento Rencoroso
+1071|Bendición Negativa
+1072|Anular Mejoras
+1073|Fulminación
+1074|Cañón Mágico
+1075|Cargar Cañón Mágico
+1076|Novachispa Oscura
+1077|Megachispa Oscura
+1078|Llamado Solitario
+1079|Última Palabra
+1080|Desaparecer
+1081|Aullido
+1082|Atacar a Helldegard
+1083|Llama
+1084|Escarcha
+1085|Tormenta
+1086|Trueno
+1087|Fuerza
+1088|Protección
+1089|Tormenta Zeta
+1090|Llama Enfocada
+1091|Escarcha Enfocada
+1092|Tormenta Enfocada
+1093|Trueno Enfocado
+1094|Soledad
+1095|Borrar Memoria
+1096|Trueno Zeta
+1097|Trueno Ex
+1098|Escarcha Zeta
+1099|Escarcha Ex
+1100|Tormenta Ex
+1101|Llama Zeta
+1102|Llama Ex
+1103|Encanto
+1104|Baya Mako
+1105|Recupera muy pocos HP de un aliado.
+1106|Carne Seca
+1107|Recupera pocos HP de un aliado.
+1108|Lomo
+1109|Recupera bastantes HP de un aliado.
+1110|Costillar de Primera
+1111|Recupera muchos HP de un aliado.
+1112|Almuerzo de Lau
+1113|Antídoto
+1114|Cura el veneno de un aliado.
+1115|Antiparalizante
+1116|Cura la parálisis de un aliado.
+1117|Trago de Cordura
+1118|Cura la confusión de un aliado.
+1119|Jugo de Memoria
+1120|Cura el olvido de un aliado.
+1121|Pega-Corazón
+1122|Cura el aislamiento de un aliado.
+1123|Lágrimas
+1124|Cura todos los estados de un aliado.
+1125|Agua Vital
+1126|Revive a un aliado. También sirve para curar HP.
+1127|Agua de Luz
+1128|Recupera todos los HP del grupo.
+1129|Lluvia de la Diosa
+1130|Recuperación total de un aliado (HP/BP/K.O./estados).
+1131|Tónico de Fuerza
+1132|Sube el ataque de un aliado por un tiempo.
+1133|Tónico de Barrera
+1134|Sube la defensa de un aliado por un tiempo.
+1135|Tónico de Rapidez
+1136|Sube la agilidad de un aliado por un tiempo.
+1137|Tónico de Sabiduría
+1138|Sube la sabiduría de un aliado por un tiempo.
+1139|Cuerno del Valor
+1140|Anima al grupo y sube los BP.
+1141|Piedra de Fuego
+1142|Causa poco daño de fuego a un enemigo.
+1143|Piedra de Agua
+1144|Causa poco daño de agua a un enemigo.
+1145|Piedra de Viento
+1146|Causa poco daño de viento a un enemigo.
+1147|Piedra de Rayo
+1148|Causa poco daño de rayo a un enemigo.
+1149|Piedra Arrojadiza
+1150|Causa poco daño sin elemento a un enemigo.
+1151|Enzima
+1152|Causa poco daño a todos los enemigos.
+1153|Disolvente
+1154|Causa daño medio a todos los enemigos.
+1155|Corrosivo
+1156|Causa mucho daño a todos los enemigos.
+1157|Polvo Venenoso
+1158|Envenena a un enemigo.
+1159|Polvo Paralizante
+1160|Paraliza a un enemigo.
+1161|Polvo de Pánico
+1162|Confunde a un enemigo.
+1163|Polvo de Olvido
+1164|Causa olvido a un enemigo.
+1165|Ácido de Fuerza
+1166|Baja el ataque de un enemigo por un tiempo.
+1167|Ácido de Guardia
+1168|Baja la defensa de un enemigo por un tiempo.
+1169|Ácido de Rapidez
+1170|Baja la agilidad de un enemigo por un tiempo.
+1171|Ácido Mental
+1172|Baja la sabiduría de un enemigo por un tiempo.
+1173|Fruta de Vitalidad
+1174|Sube un poco los HP máximos de un aliado.
+1175|Fruta de Valor
+1176|Sube un poco los BP máximos de un aliado.
+1177|Fruta de Fuerza
+1178|Sube un poco la fuerza de un aliado.
+1179|Fruta de Constitución
+1180|Sube un poco la constitución de un aliado.
+1181|Fruta de Agilidad
+1182|Sube un poco la agilidad de un aliado.
+1183|Fruta de Sabiduría
+1184|Sube un poco la sabiduría de un aliado.
+1185|Cortina de Humo
+1186|Suelta humo para poder huir del combate.
+1187|Equipo de Campamento
+1188|Recuperación total del grupo (HP/K.O.). Solo en el mapa.
+1189|Campamento de Lujo
+1190|Recuperación total del grupo (HP/BP/K.O.). Solo en mapa.
+1191|Saco de Dormir
+1192|Recuperación parcial del grupo (HP/K.O.). Solo en mapa.
+1193|Piedra Brillante
+1194|Una piedra que brilla. Se vende a buen precio.
+1195|Piedra Reluciente
+1196|Una piedra que reluce. Se vende cara.
+1197|Platavolda
+1198|Metal precioso. Se vende muy caro.
+1199|Oropelio
+1200|Metal precioso. ¡Se vende a un precio ridículo!
+1201|Carne Lobo Barrena
+1202|Solo los karulas aguantan el olor de esta carne.
+1203|Ventaja Inicial
+1204|Muestra la agudeza del mejor alumno. Atacas primero.
+1205|Triple Estocada
+1206|Un ataque de espada que golpea tres veces a uno.
+1207|Práctica de Bateo
+1208|Arte de bateador. Alcanza a media distancia, a ambos lados.
+1209|Kamui
+1210|Esquiva el ataque enemigo y luego contraataca.
+1211|Superviajero
+1212|Duplica el ataque hasta el próximo turno.
+1213|Ojo de Halcón
+1214|Un flechazo a un punto vital. Crítico garantizado.
+1215|Ráfaga Salvaje
+1216|Dispara seis flechas a blancos al azar.
+1217|Lluvia de Flechas
+1218|Alcanza también a los lejanos, a ambos lados.
+1219|Flecha Venenosa
+1220|Flecha con veneno contra un enemigo. Envenena.
+1221|Sonrisa Eléctrica
+1222|Una sonrisa que deja helado al enemigo. Paraliza.
+1223|Guiño Escandaloso
+1224|Hechiza a un enemigo, que lo olvida todo. Causa olvido.
+1225|Beso Embrujador
+1226|Lanza un beso que turba al enemigo. Causa confusión.
+1227|Tajo Concentrado
+1228|Libera de golpe la energía guardada. Golpea a uno.
+1229|Hachazo Giratorio
+1230|Un ataque de hacha que golpea tres veces a uno.
+1231|Golpe Total
+1232|Onda de choque. Alcanza a media distancia, a ambos lados.
+1233|Hacha Tifón
+1234|Desata un vendaval. Alcanza a los cercanos de la izquierda.
+1235|¡Al Ataqueee!
+1236|Ataca de frente a un enemigo para darle una paliza.
+1237|Corte Limpio
+1238|Un golpe fuerte y profundo. Crítico garantizado.
+1239|Trastornamentes
+1240|Un golpe solemne que aturde al enemigo. Causa olvido.
+1241|Cascanueces
+1242|Golpe que raja la armadura. Ignora la defensa.
+1243|Gran Impacto
+1244|Hace temblar todo. Alcanza a los lejanos, a ambos lados.
+1245|Fuerza Interior
+1246|Arte secreto acuano. Aumenta el poder de ataque.
+1247|Corte Borrasca
+1248|Ataca veloz como el viento. Atacas primero.
+1249|Tajo Golondrina
+1250|Onda cortante. Alcanza a los cercanos de la derecha.
+1251|Seis Bajo Tierra
+1252|Un ataque giratorio que golpea seis veces a uno.
+1253|Hojas Perforantes
+1254|Hojas que nunca fallan el blanco. Crítico garantizado.
+1255|Ráfaga de Hojas
+1256|Diez golpes de hojas gemelas a blancos al azar.
+1257|Aguijón Mach
+1258|Estocada veloz. Atacas primero. Ideal para fantasmas.
+1259|Aguja de Escorpión
+1260|Una estocada que roba el movimiento. Paraliza.
+1261|Lanza Tornado
+1262|Desata un tornado. Alcanza a los cercanos de la izquierda.
+1263|Sacrificio
+1264|Golpe demoledor, pero baja tu defensa un turno.
+1265|Cien Pinchazos
+1266|Una ráfaga feroz que golpea cinco veces a uno.
+1267|Impulso Azul
+1268|Arte mortal de lanza. Alcanza a lejanos, a ambos lados.
+1269|Hoja Taladro
+1270|Estocada giratoria que perfora. Ignora la defensa.
+1271|Cabezazo Arriesgado
+1272|Cabezazo a un enemigo. Si no lo mata, recibes daño.
+1273|Giro de Espectáculo
+1274|Ataque de artista que golpea tres veces a uno.
+1275|Malas Vibras
+1276|Una resonancia que quita la mitad de los HP a un enemigo.
+1277|Molino de Viento
+1278|Diez latigazos salvajes a blancos al azar.
+1279|Chispa de Luz
+1280|Un estallido de luz de la Gema del Guerrero.
+1281|Megachispa
+1282|Una llamarada de luz de la Gema del Guerrero.
+1283|Novachispa
+1284|Estallido de luz. Media distancia, a ambos lados.
+1285|Yugo Demoníaco
+1286|La Gema Oscura sella un rato al enemigo.
+1287|Wataru Dinámico
+1288|Tres golpes heroicos con estilo. Crítico garantizado.
+1289|Jaula Espiral
+1290|Ráfaga de aire de una hoja que gira. Baja la defensa.
+1291|Esfera del Valor
+1292|Ataca con una bola de valor. El golpe supremo de Wataru.
+1293|Tajo Eléctrico
+1294|Corta al enemigo con una hoja eléctrica. Daño de rayo.
+1295|Bomba Keema
+1296|¡La ira de Kee Keema estalla! Diez golpes al azar.
+1297|En el Blanco
+1298|Un ataque que nunca falla. Crítico garantizado.
+1299|Jaque Mate
+1300|Seis cuchillos rodean y golpean a blancos al azar.
+1301|Círculo de Látigo
+1302|Corte de vacío. Alcanza a los cercanos de la derecha.
+1303|Ignición Aérea
+1304|Latigazo veloz. Alcanza a lejanos, a ambos lados.
+1305|Sobremarcha
+1306|Onda que atraviesa armaduras. Ignora la defensa.
+1307|Melodía Sanadora
+1308|Suave melodía que cura un poco los HP de un aliado.
+1309|Canción de Amor
+1310|Una canción pegajosa que cura los HP de un aliado.
+1311|Compases de Calma
+1312|Una voz serena que cura todos los estados.
+1313|Himno Alentador
+1314|Himno encantador. Revive y cura los HP de un aliado.
+1315|Balada de Bendición
+1316|Protege de estados al grupo por tres turnos.
+1317|Aguas Tranquilas
+1318|Elixir secreto acuano. Recupera HP cada turno.
+1319|Llama
+1320|Daño de fuego a uno. A veces baja la defensa.
+1321|Llama Ex
+1322|Gran daño de fuego a uno. A veces baja la defensa.
+1323|Llama Zeta
+1324|Fuego que alcanza a media distancia, a la derecha.
+1325|Escarcha
+1326|Daño de agua a uno. A veces baja el ataque.
+1327|Escarcha Ex
+1328|Gran daño de agua a uno. A veces baja el ataque.
+1329|Escarcha Zeta
+1330|Agua que alcanza a media distancia, a ambos lados.
+1331|Tormenta
+1332|Daño de viento a uno. A veces baja la agilidad.
+1333|Tormenta Ex
+1334|Gran daño de viento a uno. A veces baja la agilidad.
+1335|Tormenta Zeta
+1336|Viento que alcanza a media distancia, a la izquierda.
+1337|Trueno
+1338|Daño de rayo a uno. A veces baja la sabiduría.
+1339|Trueno Ex
+1340|Gran daño de rayo a uno. A veces baja la sabiduría.
+1341|Trueno Zeta
+1342|Rayo que alcanza a media distancia, a ambos lados.
+1343|Curar
+1344|Cura un poco los HP de un aliado.
+1345|Curar Ex
+1346|Cura los HP de un aliado.
+1347|Cura Total
+1348|Cura todos los HP de un aliado.
+1349|Curar Zeta
+1350|Cura los HP de todos los aliados.
+1351|Curar Veneno
+1352|Cura el veneno de un aliado.
+1353|Curar Parálisis
+1354|Cura la parálisis de un aliado.
+1355|Curar Mente
+1356|Cura confusión, olvido y aislamiento de uno.
+1357|Resucitar
+1358|Revive a un aliado con todos sus HP.
+1359|Fuerza
+1360|Sube el poder de ataque de un aliado.
+1361|Protección
+1362|Sube la defensa de un aliado.
+1363|Fuerza Zeta
+1364|Sube el poder de ataque de todos los aliados.
+1365|Protección Zeta
+1366|Sube la defensa de todos los aliados.
+1367|Reflejo
+1368|Crea una barrera que devuelve la magia enemiga.
+1369|Sigilo
+1370|Magia que aleja a los enemigos más débiles.
+1371|Regreso
+1372|Lleva al grupo a la última ciudad. Solo en el mapa.
+1373|Salida
+1374|Saca al grupo de una mazmorra en un abrir y cerrar de ojos.
+1375|Balbylone
+1376|Mirada paralizante. Alcanza a lejanos, a ambos lados.
+1377|Castigo
+1378|La especialidad de Mitsuru. Magia sin elemento a uno.
+1379|Invocar a Vyne
+1380|Llama a Vyne. Su valor evita gastar BP.
+1381|Sensor de Tesoros
+1382|Muestra cuántos objetos ocultos hay cerca.
+1383|Tornado Acuático
+1384|Ataca a uno con un ciclón. Daño de agua.
+1385|Raciones de Reserva
+1386|Saca provisiones para curar los HP de un aliado.
+1387|Tema de Batalla
+1388|Un himno que anima. Sube ataque y defensa.
+1389|Fuerza de Voluntad
+1390|Voluntad férrea que evita estados por unos turnos.
+1391|Fragmento de Fuego
+1392|Fragmento de cristal con un leve brillo de fuego.
+1393|Fuego de Cristal
+1394|Cristal rebosante de energía de fuego.
+1395|Fragmento de Agua
+1396|Fragmento de cristal con un leve brillo de agua.
+1397|Agua de Cristal
+1398|Cristal rebosante de energía de agua.
+1399|Fragmento de Viento
+1400|Fragmento de cristal con un leve brillo de viento.
+1401|Viento de Cristal
+1402|Cristal rebosante de energía de viento.
+1403|Fragmento de Rayo
+1404|Fragmento de cristal con un leve brillo de rayo.
+1405|Rayo de Cristal
+1406|Cristal rebosante de energía de rayo.
+1407|Fragmento de Metal
+1408|Fragmento de cristal con energía metálica.
+1409|Metal de Cristal
+1410|Cristal rebosante de energía metálica.
+1411|Caos de Cristal
+1412|Cristal rebosante de energía caótica.
+1413|Gracia de Cristal
+1414|Cristal rebosante de energía sagrada.
+1415|Mal de Cristal
+1416|Cristal que palpita con energía maligna.
+1417|Fragmento de Luz
+1418|Fragmento de cristal con un leve brillo de luz.
+1419|Luz de Cristal
+1420|Cristal rebosante de energía de luz.
+1421|Fragm. de Oscuridad
+1422|Fragmento de cristal con un leve brillo oscuro.
+1423|Oscuridad de Cristal
+1424|Cristal rebosante de energía oscura.
+1425|Linda Piedra Blanca
+1426|Una gema blanca.
+1427|Linda Piedra Negra
+1428|Una gema negra.
+1429|Tangrate
+1430|Una gema roja.
+1431|Ametrino
+1432|Una gema morada.
+1433|Aguamita
+1434|Una gema azul.
+1435|Shegonita
+1436|Una gema transparente.
+1437|Peridotur
+1438|Una gema verde.
+1439|Toblacio
+1440|Una gema amarilla.
+1441|Onicita
+1442|Espineral
+1443|Una gema carmesí.
+1444|Ametix
+1445|Lopislázuli
+1446|Zirquesa
+1447|Turmanda
+1448|Amberilo
+1449|Quópalo
+1450|Azabachita
+1451|Rupia
+1452|Fluorira
+1453|Hígado de Naga
+1454|El hígado de una mistinaga.
+1455|Lágrimas de Doncella
+1456|Las lágrimas cristalizadas de una doncella triste.
+1457|Imán de la Suerte
+1458|Un cristal que da buena suerte a quien lo lleva.
+1459|Colmillo Torcido
+1460|El colmillo de un lobo barrena.
+1461|Colmillo Dentado
+1462|El colmillo de un lobo barrena vil.
+1463|Colmillo Blanco
+1464|El colmillo de un lobo barrena blanco.
+1465|Colmillo Grande
+1466|El gran colmillo de un monstruo.
+1467|Garra de Zespora
+1468|La garra de una gran zespora.
+1469|Gran Garra
+1470|La enorme garra de un monstruo.
+1471|Antena Sedosa
+1472|La antena de una polilla.
+1473|Cuerno Afilado
+1474|La garra de un lagarraptor.
+1475|Cola de N'bara
+1476|La cola de un n'bara.
+1477|Plesiocuerno
+1478|El cuerno de un plesioasta.
+1479|Plesiocuerno Duro
+1480|El cuerno de un plesiolanza.
+1481|Púa de Metal
+1482|La púa de un karacol de metal.
+1483|Aguijón de Véspido
+1484|El aguijón de un véspido.
+1485|Aguijón Negro
+1486|El aguijón de un véspido negro.
+1487|Plesiohueso
+1488|La columna de una plesiobestia.
+1489|Hueso de Shagara
+1490|El asqueroso hueso negro azabache de un shagara.
+1491|Piel de Conejito
+1492|La piel de un conejito.
+1493|Cuero de Conejito
+1494|El cuero de un conejito del desierto.
+1495|Cuero Blanco Conejito
+1496|El cuero de un conejito de nieve.
+1497|Piel Tierna
+1498|La piel de un grogg.
+1499|Piel Carmesí
+1500|La piel de un grogg carmesí.
+1501|Piel Venenosa
+1502|La piel de un grogg venenoso.
+1503|Piel Endurecida
+1504|La piel de un grogg cornudo.
+1505|Piel de Darbaba
+1506|La piel de un darbaba.
+1507|Piel de Naumanni
+1508|La piel de un naumanni.
+1509|Telaseda
+1510|Tela tejida con la seda pegajosa de una araña.
+1511|Telaseda Venenosa
+1512|Tela tejida con la seda venenosa de una araña.
+1513|Aleta Escarlata
+1514|La aleta de una giraña sangrienta.
+1515|Muda del Fango
+1516|La muda de un anguis del fango.
+1517|Piel Enigmática
+1518|La piel de un monstruo, con un dibujo extraño.
+1519|Escama Reluciente
+1520|La dura y hermosa escama de una naga.
+1521|Aleta de Tiburcroac
+1522|La aleta de un tiburcroac.
+1523|Bazo de Giraña
+1524|El bazo que pierde una giraña cuando se enoja.
+1525|Pluma Azabache
+1526|La pluma de un balbylone.
+1527|Ala Oscura Demoníaca
+1528|El ala de un gorbioth vil, cargada de magia.
+1529|Pluma de Golguero
+1530|Pluma especial que se consigue cazando pájaros.
+1531|Concha Verde
+1532|La concha de un karacol.
+1533|Concha Roja
+1534|La concha de un karacol rodante.
+1535|Coraza de N'bara
+1536|La coraza de un n'bara.
+1537|Caparazón Firme
+1538|El caparazón de un testudo.
+1539|Caparazón Real
+1540|El caparazón de un rey testudo.
+1541|Coraza de Emmet
+1542|La coraza de un emmet.
+1543|Coraza Endurecida
+1544|La coraza de un archiemmet.
+1545|Coraza Resistente
+1546|La coraza de un lord emmet.
+1547|Tentáculo
+1548|El tentáculo de un monstruo.
+1549|Saco de Esporas
+1550|Una bolsa llena de esporas.
+1551|Saco Gran Espora
+1552|Una bolsa llena de esporas gigantes.
+1553|Página Censurada
+1554|Página arrancada de un libro encantado. Ilegible.
+1555|Página de Hechizos
+1556|Página arrancada de un libro encantado.
+1557|Pétalo Azul
+1558|El pétalo de un nepente alba.
+1559|Savia Endurecida
+1560|La savia calcificada de un treant.
+1561|Hierba Espiritual
+1562|Hierba cargada de la energía espiritual de las plantas.
+1563|Maleza Chillona
+1564|Una maleza que tiene un poder extraño.
+1565|Señal del Sol
+1566|Material de nivel 6. Casi imposible de conseguir.
+1567|Señal de la Nieve
+1568|Señal del Ocaso
+1569|Señal del Alba
+1570|Alma de Dragón Ígneo
+1571|Un orbe con el alma de un dragón ígneo.
+1572|Alma del Rey Demonio
+1573|Un orbe con el alma del líder de los demonios.
+1574|Alma Cautiva
+1575|Un orbe hecho con la tristeza de Visión.
+1576|Alma Caótica
+1577|Un orbe formado de maldad y odio.
+1578|Ánimus Rojo
+1579|Un orbe con la tenacidad de un general demonio.
+1580|Pieza de a Ocho
+1581|Una medalla que llevan los piratas peligrosos.
+1582|Núcleo
+1583|El núcleo de un gólem. Emana una magia fuerte.
+1584|Núcleo Azul
+1585|El núcleo de un gólem de hielo. Emana magia fuerte.
+1586|Cartílago Extraño
+1587|Cartílago de un tiburcroac furioso.
+1588|Sangre Demoníaca
+1589|La sangre maldita de un demonio.
+1590|Polvo Rojo
+1591|Polvo que suelta una zespora.
+1592|Marca del Viajero
+1593|Un collar que demuestra que eres un Viajero.
+1594|Mapa de Visión
+1595|Un mapa que muestra las tierras de Visión.
+1596|Anillos Dragón Ígneo
+1597|La marca de un highlander novato.
+1598|Brazalete de Meladee
+1599|La marca de un highlander. Se le cayó a Meladee.
+1600|Brazales Dragón Ígneo
+1601|La marca de un verdadero highlander.
+1602|Lamento Líquido
+1603|Lágrimas con un tratamiento especial.
+1604|Kit de Artesanía
+1605|Un kit necesario para fabricar accesorios.
+1606|Libro de Accesorios
+1607|Un cuaderno con los planos de los accesorios.
+1608|Álbum de Monstruos
+1609|Álbum con datos de los monstruos que encontraste.
+1610|Amuleto de la Suerte
+1611|El amuleto que llevaba en sus viajes el abuelo de Yuno.
+1612|Jaula
+1613|Una jaula en la que caben hasta cinco pájaros.
+1614|Jaula Mejorada
+1615|Una jaula en la que caben hasta siete pájaros.
+1616|Jaula Mágica
+1617|Una jaula en la que caben hasta diez pájaros.
+1618|Espejo de la Verdad
+1619|Sirve de portal entre Visión y tu hogar.
+1620|Libro de Misiones
+1621|Un cuaderno para anotar pedidos y encargos.
+1622|Red
+1623|Una red común y corriente. Nada especial.
+1624|Red Mejorada
+1625|Una red mejor, más apta para cazar pájaros.
+1626|Red Feérica Muramasa
+1627|Una red diseñada para cazar pájaros.
+1628|Anillo de Maree
+1629|El anillo que se le cayó a Maree.
+1630|Escama Peculiar
+1631|Una escama de pez con una forma única.
+1632|Paquete
+1633|Un paquete que te dio Phu Phten.
+1634|Olla Suerte (rota)
+1635|Una olla de la suerte rota.
+1636|Imán de la Suerte
+1637|Un cristal que da buena suerte a quien lo lleva.
+1638|Baqua Arcoíris
+1639|Rara fruta baqua. Dicen que cura a los darbabas enfermos.
+1640|Miel Selecta
+1641|Deliciosa miel hecha por un véspido gaia.
+1642|Clave del Bosque
+1643|Abre la puerta del bosque en las ruinas del desierto.
+1644|Clave de la Arena
+1645|Abre la puerta de la arena en las ruinas del desierto.
+1646|Clave de la Nube
+1647|Abre la puerta de la nube en las ruinas del desierto.
+1648|Rana de Cristal
+1649|Una estatua hallada en el Santuario de Cristal.
+1650|Pájaro de Cristal
+1651|Runarroca de Garra
+1652|Una roca extraña con una garra grabada.
+1653|Runarroca de Bandido
+1654|Una roca extraña con un bandido grabado.
+1655|Runarroca de Emmet
+1656|Una roca extraña con un emmet grabado.
+1657|Runarroca Tentáculo
+1658|Una roca extraña con un tentáculo grabado.
+1659|Runarroca de Guadaña
+1660|Una roca extraña con una guadaña grabada.
+1661|Runarroca de Mago
+1662|Una roca extraña con un mago grabado.
+1663|Runarroca de Dragón
+1664|Una roca extraña con un dragón grabado.
+1665|Runarroca Demoníaca
+1666|Una roca extraña con un demonio grabado.
+1667|Runarroca de Cristal
+1668|Una roca extraña con un cristal grabado.
+1669|Mapa de la Oscuridad
+1670|Un mapa con las tierras de la Oscuridad.
+1671|Pasaporte Golguero
+1672|Da acceso a las zonas secretas para cazar pájaros.
+1673|Espada del Viajero
+1674|Espada para Viajeros, regalo del Guía Lau.
+1675|Espada del Viajero con la Gema del Guerrero.
+1676|Espada del Viajero con la Gema de los Espíritus.
+1677|Espada del Viajero con la Gema del Sabio.
+1678|Espada del Viajero con la Gema del Dragón Ígneo.
+1679|Azote Demoníaco
+1680|Espada del Viajero alterada por la Gema Oscura.
+1681|Espada del Valiente
+1682|Una espada tan fuerte como quien la empuña.
+1683|Una espada con el poder de desterrar el mal.
+1684|Hacha de Hierro
+1685|Una enorme hacha de hierro de doble filo.
+1686|Hacha de Hueso
+1687|Hacha de hueso de darbaba. Dura como el metal.
+1688|Bardiche
+1689|Hacha de hoja curva. Ideal para el combate.
+1690|Hacha Doble
+1691|Hacha de leñador modificada. Ideal para plantas.
+1692|Hacha Primitiva
+1693|Réplica del hacha de los primeros acuanos.
+1694|Hacha de Plata
+1695|Hacha de plata de las minas de Paulta.
+1696|Doble Creciente
+1697|Un bardiche reforjado y más letal.
+1698|Martillo Pico Pico
+1699|Lo usó un hombre que fue grande y poderoso.
+1700|Hacha Destructora
+1701|Hacha demoníaca. Sus golpes envenenan.
+1702|Hacha Estelar
+1703|Lleva la luz de una estrella radiante.
+1704|Hacha de la Nieve
+1705|Hacha con el poder del Guardián de la Nieve.
+1706|Hacha de Kee
+1707|El hacha de Kee Keema. O sea, nada del otro mundo.
+1708|Hacha de Platavolda
+1709|Durísima hacha hecha con minerales raros.
+1710|Alfanjes de Latón
+1711|Las fieles hojas gemelas de latón de Meladee.
+1712|Matainsectos
+1713|De un famoso espadachín. Ideales para insectos.
+1714|Hojas Pluma
+1715|Hojas gemelas ligeras y fáciles de usar.
+1716|Pelaescamas
+1717|De escamas marinas. Ideales en seres acuáticos.
+1718|Hojas de Plata
+1719|Hojas gemelas de plata reluciente.
+1720|Alas Escarlata
+1721|Hojas pluma a medida, tan fuertes como gráciles.
+1722|Mil Agujas
+1723|Hojas como agujas que atacan con furia cegadora.
+1724|Hojas Diablada
+1725|Hojas gemelas demoníacas. Sus golpes absorben HP.
+1726|Hojas Estrella Fugaz
+1727|Llevan la luz de las estrellas fugaces.
+1728|Hojas Dragón Ígneo
+1729|Hojas gemelas de un rojo bruñido, como el dragón.
+1730|Arco de Cazador
+1731|El querido arco de Yuno. Lo usa para cazar.
+1732|Arco Francotirador
+1733|Arco de cazador modificado para ser más preciso.
+1734|Gran Arco
+1735|Arco de alcance medio: más fuerza, menos distancia.
+1736|Arco Shikari
+1737|Arco de tramperos. Ideal para animales.
+1738|Aguijón
+1739|Arco largo con flechas que atraviesan al blanco.
+1740|Arco Largo de Plata
+1741|Arco de plata diseñado para el combate.
+1742|Arco Silencioso
+1743|Fiel a su nombre, dispara sin hacer ruido.
+1744|Ángel Blanco
+1745|Ay, este pica un poquito...
+1746|Arco Lord Vampiro
+1747|Arco demoníaco. Sus flechas causan confusión.
+1748|Arco Celestial
+1749|Hermoso arco lleno de luz celestial.
+1750|Arco del Sol
+1751|Arco con el poder de la Guardiana del Sol.
+1752|Lanza de Stengel
+1753|Lanza ceremonial de los Caballeros de Stengel.
+1754|Lanza de Plata
+1755|Pesada lanza de plata con un brillo ilustre.
+1756|Luz Divina
+1757|Lanza perdida. Dicen que aterra a los demonios.
+1758|Orden de Picoteo
+1759|Su punta parece buscar los puntos débiles.
+1760|Lanza de Sombra
+1761|Lanza demoníaca. Sus estocadas causan olvido.
+1762|Lanza Nebulosa
+1763|Pesada lanza con el brillo de una estrella.
+1764|Lanza del Alba
+1765|Lanza con el poder del Guardián del Alba.
+1766|Bastón de Astrónomo
+1767|Lo usan los astrónomos del Observatorio de Lourdes.
+1768|Vara de Cristal
+1769|Su cristal en la punta potencia la magia.
+1770|Bastón de Sabio
+1771|Solo puede empuñarlo un verdadero sabio.
+1772|Vara Arcoíris
+1773|Lleva una piedra multicolor. Ideal para fantasmas.
+1774|Garrote Sanjaya
+1775|El garrote prohibido de un ídolo que fue famoso...
+1776|Bastón Atrapa-Almas
+1777|Bastón demoníaco. Su poder paraliza.
+1778|Bastón Polvo Estelar
+1779|Bastón sagrado con el poder de las estrellas.
+1780|Cetro del Ocaso
+1781|Cetro con el poder del Guardián del Ocaso.
+1782|Bastón de Mago
+1783|Un bastón tan fuerte como quien lo empuña.
+1784|Pesar del Demonio
+1785|Un bastón con el poder de desterrar el mal.
+1786|Látigo Viviente
+1787|Un látigo que se mueve como si estuviera vivo.
+1788|Castigo
+1789|Para los pecadores, castigo. Así será siempre.
+1790|Daga de Eleonora
+1791|Una daga. Dicen que es el recuerdo de cierta mujer.
+1792|Rasgavientos
+1793|Un cuchillo tan afilado que corta hasta el aire.

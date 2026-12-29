@@ -1,0 +1,387 @@
+3120|Los padres de Lyris la construyeron con su amor por las bellas artes.
+3121|Con razón la ciudad es hoy un paraíso para artesanos de todas partes.
+3122|Dicen que los [Bazos de Giraña] solo se sacan de una giraña [furiosa].
+3123|Ah, los niños de antes. No PARECEN más altos...
+3124|¡Bah! ¡Ya vas a ver!
+3125|¿Todavía aceptan aspirantes al examen de highlander o no?
+3126|La verdad, estaba a punto de cerrar la...
+3127|¡Cuenta con nosotros!
+3128|Señorita, ya te advertí de los peligros...
+3129|Oí que no hacían distinción de edad ni de sexo.
+3130|Cierto... ¿Saben que no respondemos por lo que les pase?
+3131|Bien. Danos los papeles. Aquí tienes a tus tres, contándome a mí.
+3132|Qué insistentes.
+3133|Está bien. Dos niños y una niñera. Firmen aquí.
+3134|El examen tiene dos partes. Para la primera
+3135|deben reunir tres [Bazos de Giraña] de las girañas de la Cueva Costera.
+3136|Pero ojo: esas bestias solo sueltan el bazo cuando están muy enojadas.
+3137|Vayan con cuidado. Las girañas enojadas son muy peligrosas.
+3138|Y buena suerte. La van a necesitar...
+3139|--Los monstruos furiosos--
+3140|En ciertas condiciones, un monstruo puede crecer de golpe.
+3141|Estos monstruos "furiosos" dan más EXP y un botín distinto,
+3142|pero también son poderosísimos.
+3143|Pero tranquilo: siempre puedes huir de ellos si la cosa se pone fea.
+3144|Vaya, vaya. Resulta que son algo más que pura palabrería.
+3145|¡Ja! ¿Ves? ¡¿VES?! Te lo dije.
+3146|Ejem... Ahora, la segunda parte de su examen...
+3147|¿Está el Jefe Kyte?
+3148|Pastor
+3149|¡Vaya... Padre Diamon! ¿Qué lo trae a nuestra humilde delegación?
+3150|Vengo a dar parte de un disturbio en las ruinas del Hospital Triankha.
+3151|Creo que su delegación se ocupa de ese tipo de problemas.
+3152|¿Qué clase de disturbio?
+3153|Por lo visto, un monstruo se ha instalado dentro del hospital.
+3154|Como muchos de mis fieles ya han sido víctimas de la bestia,
+3155|le agradecería mucho que usted o sus hombres tomaran las medidas oportunas.
+3156|Por supuesto, Padre. Iré ahora mismo con un grupo a investigar.
+3157|Ya lo oyeron.
+3158|Me encantaría examinar a dos niños y su niñera... pero tendrá que esperar.
+3159|¡¿Esperar hasta cuándo?! ¿Dónde meto yo todas estas ganas?
+3160|Aguántatelas. Al menos hasta que resuelva este asunto.
+3161|Déjalo ir, Yuno.
+3162|¡Balti! ¡Volkos! ¡Prepárense!
+3163|Vamos al [noroeste], al Hospital Triankha.
+3164|Aaah, qué chasco...
+3165|...Bien, ya se fueron. ¿Listos pa' seguirlos?
+3166|Piénsenlo. ¿Pa' qué gastar energías discutiendo con un tipo como ese?
+3167|Con los de su clase, basta con mirar y esperar.
+3168|...¿Entonces pensabas seguirlo desde el principio?
+3169|¡Ya entiendo! ¡Y él mismo soltó dónde está el hospital: al noroeste!
+3170|¡Sogreth, eres un genio! Será cosa de la edad, je, je.
+3171|Si el Padre no-sé-cuántos dijo la verdad,
+3172|quedarse aquí sentados es buscar problemas.
+3173|¿Y si terminamos el examen en el mismo hospital?
+3174|O mejor aún, ¡le damos una lección a ese highlander presumido!
+3175|Jiii, ja, ja... ¡Bueno, @n0, andando!
+3176|Jefe Kyte... ¿Cómo pudo pasar esto...?
+3177|Highlander Baucca
+3178|Perdónenos.
+3179|Estábamos a unos pasos, y solo pudimos ver, impotentes, cómo moría.
+3180|¿Y la bestia culpable?
+3181|Muerta. Ya no hay peligro en el hospital, pero... Bueno, había un muchacho.
+3182|...Ya veo. O sea que ese extraño dominaba la magia... ¿Quién sería?
+3183|Bueno, llorar sin fin no sirve de mucho...
+3184|así que hagamos lo que el Jefe Kyte querría: reorganizar la delegación.
+3185|...Tiene toda la razón.
+3186|En cuanto a ustedes, los nuevos highlanders: vayan rápido a Vahadina.
+3187|La Jefa Meladee lleva tiempo esperando ayuda.
+3188|Reuniré a mis fieles en el hospital para rezar por el alma del Jefe Kyte.
+3189|Les aseguro que será un oficio memorable...
+3190|Hola, señor.
+3191|Ah, mis novatos favoritos.
+3192|Gracias por encargarse del Padre Diamon.
+3193|¡Oh, saben qué! Llegan en el momento perfecto.
+3194|Es que tenemos una pequeña situación...
+3195|¿Qué clase de situación?
+3196|¿Otra?
+3197|Esta vez es una hechicera que se dice la mismísima encarnación de Cistina.
+3198|Con su belleza ha seducido a todos los hombres y los hizo sus siervos.
+3199|Me ahogo en quejas de mujeres que quieren de vuelta a sus maridos y novios.
+3200|Fui yo mismo a detener a la seductora, pero... ¡Ejem!
+3201|Estuve peligrosamente cerca de ser su próxima víctima y tuve que huir...
+3202|¡con el pantalón muy apretado!
+3203|¿Tan linda es?
+3204|Es... deliciosa.
+3205|Glup... Eso lo tengo que ver.
+3206|¡Sogreth!
+3207|Eh... digo... ¡como highlanders, debemos acabar con esa deliciosa amenaza!
+3208|Bueno, más linda que yo no va a ser.
+3209|¡Grr, se acabó! ¡No acepto rivales en lo de ser linda!
+3210|No te molesta, ¡¿verdad, @n0?!
+3211|¡Compañía de Lanceros Yuno, en marcha! ¡A la Catedral de Cistina!
+3212|¡La Compañía de Lanceros Yuno ha vuelto!
+3213|¿Qué tal les fue con la hechicera?
+3214|¡Le dimos una tremenda paliza! ¡Usaba magia seductora, la muy tramposa!
+3215|Ya veo... Eso explica muchas cosas.
+3216|Los hombres recuperaron la cordura cuando vencimos a la hechicera.
+3217|Ojalá sus parejas no los regañen por engañarlas "bajo los efectos".
+3218|Así es... Gracias por su ayuda. Tomen esto como recompensa.
+3220|Sé que estás hasta el cuello sin el Jefe Kyte, pero aguanta.
+3221|Lo haré. Cuídense, amigos.
+3222|Lyris tiene ahora su propio gremio de transportes, independiente,
+3223|así que apenas nos necesita a los de los darbabas. Casi no tenemos trabajo.
+3224|Pero qué le vamos a hacer. Su carga necesita embalajes y carros especiales...
+3225|¡y el papeleo! Mejor ni me hagan hablar, uf...
+3226|¡Lástima que no podamos usar de carga a los dragones! Nos forraríamos...
+3227|¿Pero qué digo? ¡Es horrible!
+3228|Sin los dragones ígneos, seríamos el desayuno de los demonios.
+3229|Ningún darbaba puede decirle que no a una baqua. Es su fruta favorita.
+3230|Pero los de dos patas mejor no coman muchas, o les va a doler la barriga.
+3231|Las bayas mako son deliciosas, aunque algo ácidas.
+3232|¡Pero intenta sacar una mancha de mako de la ropa! Nada divertido.
+3233|Vi con mis propios ojos luchar a los dragones ígneos contra los demonios.
+3234|Al ver por primera vez un dragón, sentí un escalofrío... ¡Uh, ji, ji!
+3235|¿Son ustedes los que acabaron con esa banda de bandidos?
+3236|¡Los mismos!
+3237|¿Vieron si tenían un cristal más o menos, no sé, así de grande?
+3238|El cristal se llama [Imán de la Suerte].
+3239|No lo vi entre lo que recuperaron de la guarida.
+3240|Mmm, el botín, ¿eh?
+3241|Esa parte se la dejamos a los Caballeros de Stengel.
+3242|Ya veo... Quizá a los caballeros se les pasó.
+3243|Iría yo a buscarlo, pero ahora que los caballeros no están...
+3244|Ay, qué puedo hacer...
+3245|¡Ya sé! ¿Me lo buscarían ustedes?
+3246|¡Por favor! ¡Necesito muchísimo ese imán de la suerte!
+3247|¡Se lo pagaré! ¡Por favor!
+3248|Mmm, parece desesperado... Debe de ser muy importante para él.
+3249|¿Quieres ayudarlo?
+3250|Vamos a buscarlo
+3251|Mejor no
+3252|Avísenme de inmediato si encuentran el [Imán de la Suerte].
+3253|Tiene que seguir en alguna parte de la guarida de los bandidos.
+3254|¡Buena suerte!
+3255|Bueno, a buscar.
+3256|Ya veo. Qué lástima. Avísenme si cambian de idea.
+3257|Estaré aquí, dándole vueltas con tristeza a qué hacer.
+3258|Mmm, debe de necesitarlo de verdad. Me siento un poco mal.
+3259|¿Y bien? ¿Irán a la guarida de los bandidos a buscar mi [Imán de la Suerte]?
+3260|¡Oh! ¡El [Imán de la Suerte]! ¡Lo encontraron!
+3261|¡"Gracias" se queda corto! ¡Cortísimo!
+3262|Nos alegra que estés contento.
+3263|Nos alegra haber ayudado.
+3264|Ese imán de la suerte debe de ser algo muy especial.
+3265|¿Qué, esto?
+3266|Bueno, no debería revelar mis secretos, pero... ay, qué más da.
+3267|¡Dicen que quien tiene este cristal goza de una gran fortuna!
+3268|¡Y además lo conseguí a precio de ganga!
+3269|¿Una ganga? ¿Seguro que no te estafaron?
+3270|Claro que no. Me lo robaron esos bandidos, y aun así lo recuperé.
+3271|¡Si eso no es suerte, no sé qué lo es!
+3272|¿Y no habría sido más suerte que no te lo robaran?
+3273|Ah. Eeeh... (Cof, cof)
+3274|¡E-en fin! Gracias por encontrarlo.
+3275|Aquí tienen la recompensa que les prometí.
+3277|Seguro que este cristal me traerá suerte a montones.
+3278|Vuelvan seguido para que les presuma, je.
+3279|Mmm... No veo qué tiene de afortunado depender de un objeto para tener suerte.
+3280|¡Oh, qué horror!
+3281|¿Y ahora qué pasa?
+3282|Ah, son los que recuperaron mi [Imán de la Suerte].
+3283|Gracias por eso, por cierto.
+3284|De nada.
+3285|¿Cómo has estado?
+3286|Bien, mal, triste, furioso... Un poco de todo, supongo.
+3287|Qué viaje es la vida, ¿no?
+3288|Viviendo se aprende.
+3289|Cuanto más viejo, más sabio.
+3290|¿Nos vas a decir qué pasa o no?
+3291|¡Ahh! ¡Es verdad! ...¡Oh, qué horror!
+3292|Conseguí una [Olla de la Suerte]...
+3293|que es como cien veces mejor que un [Imán de la Suerte]...
+3294|¡y llegaron tres rablins y se la robaron!
+3295|¿Tres rablins?
+3296|¡Sip! Ni uno, ni dos... ¡Tres!
+3297|Si no recupero mi olla de la suerte de manos de esos rablins,
+3298|¡estoy acabado! ¡Nunca más tendré suerte!
+3299|Toda mi suerte futura estaba en esa olla.
+3300|¡Y también quería presumírsela a ustedes!
+3301|Pobre. ¿Qué hacemos?
+3302|Ir a recuperarla
+3303|Reírse de él
+3304|¿La buscarán por mí?
+3305|¿De verdad?
+3306|¿Tanta suerte voy a tener? No, claro que no...
+3307|Bien. Si no quieres, no nos creas. Vamos, @n0.
+3308|¡Aah! ¡Esperen!
+3309|¡Les creo! Claro que les creo.
+3310|Por favor, recupérenla. Se los ruego.
+3311|¡Pues haber empezado por ahí! ¿Tienes alguna pista de adónde fueron?
+3312|Parece que se fueron hacia la guarida de los bandidos.
+3313|¿Por qué siempre acabamos volviendo ahí?
+3314|...¿Mala suerte?
+3315|Uf. Andando.
+3316|Tres rablins... ¿Qué se traerán entre manos?
+3317|Sí, que se las arregle este bobo.
+3318|Buaaa... mi suerte... perdida para siempre... BUAAA...
+3319|¡Aah, ya basta, por favor! Está bien. Iremos a buscarla.
+3320|¡Oh! ¿Encontraron mi [Olla de la Suerte]?
+3321|¿Eh? ¿Qué pasa?
+3322|¿Los rablins no estaban en la guarida?
+3323|¿Qué pasa? Pareces... molesta...
+3324|Aquí tienes.
+3325|Entregas [Olla de la Suerte] (en pedazos).
+3326|Mi olla de la suerte... está... ¡está... rota! ¡¡¡Nooooooo!!!
+3327|Perdón. Fui yo.
+3328|Lo siento muchísimo, de verdad.
+3329|Mi [Olla de la Suerte]... Oh, mi pobre y dulce olla de... ¡UN MOMENTO!
+3330|¿Qué pasa?
+3331|¡El oro puro no se rompe! ¡Es falsa! ¡Solo pintaron una olla común!
+3332|¿Me estafaron? ¿No hay suerte?
+3333|Aaah.
+3334|Bueno, que te sirva de lección.
+3335|Gánate la suerte con trabajo y no con un objeto tonto. ¿Sabes?
+3336|¿Ganármela?
+3337|Tienes razón. ¡Tengo que ganarme mi suerte!
+3338|Qué tonto fui al confiar en una estúpida olla... ¡pero ahora soy más listo!
+3339|¡Eso, no la necesitas!
+3340|¡Tan listo que les voy a cobrar la olla rota!
+3341|¡¿QUÉ?!
+3342|Es broma, es broma. Me enseñaron una valiosa lección.
+3343|Tengo que ser mi propia buena suerte.
+3344|Esto ya tampoco lo necesito, así que ¿por qué no se lo llevan?
+3345|Aunque no les va a servir de nada, eso ya quedó claro.
+3347|¡De ahora en adelante, les presumiré la suerte que me gane yo solo!
+3348|Suena bien.
+3349|¡Por favor, tienen que recuperar esa [Olla de la Suerte]!
+3350|Los rablins huyeron hacia la guarida de los bandidos.
+3351|Les vendo a los viajeros que cruzan la frontera, y te digo una cosa...
+3352|¡con el susto de los bandidos, las ventas se dispararon!
+3353|Tengo tanta suerte que es un crimen.
+3354|Gracias. De ahora en adelante venderé sin ayuda de amuletos.
+3355|Se supone que hay dos bandidos, un acuano y una felina...
+3356|Parece que están en todas partes. Cuando crees que atacaron un pueblo,
+3357|llega el aviso de que asaltaron otra aldea lejísimos. No tiene sentido.
+3358|¡Y para colmo, se hacen pasar por highlanders! Qué vergüenza...
+3359|La frontera apenas funciona en este momento.
+3360|Harías bien en buscar refugio lo antes posible, como los demás.
+3361|Pasa más gente que antes, pero muchos tardarán en salir de casa.
+3362|Espero que pronto vuelva la paz a Visión...
+3363|Tú y tus amigos pueden juntarse para lanzar artes de unión.
+3364|A los karulas nada nos gusta más que la sabrosa carne de lobo barrena.
+3365|¡Hace siglos que no pruebo la carne de lobo barrena!
+3366|Quizá debería encargar carne seca de lobo barrena...
+3367|Nuestro trabajo es vigilar esta frontera...
+3368|aunque esté desierta.
+3369|aunque signifique esperar y esperar a que alguien vuelva a usarla.
+3370|¡No se puede entrar a la oficina! La usamos para unos "sospechosos", ¡je!
+3371|Los mercaderes ya siguieron su camino, y ustedes deberían hacer lo mismo.
+3372|Me alegra ser un Caballero de Stengel, pero mi vida amorosa lo ha pagado.
+3373|Ojalá encontrara a la chica perfecta, como el Teniente Leynart.
+3374|Te cuento un secreto, pero no puedes decírselo a NADIE.
+3375|La Primera Compañía de Lanceros de Stengel tiene dos tenientes.
+3376|Uno de ellos, Vais, sonríe tan poco que le decimos "Corazón de Piedra".
+3377|Creo que me moriría del susto si algún día se riera.
+3378|Hace no mucho volcó un carro de darbabas en el lado de [Bog] de la frontera.
+3379|Qué desastre. Durante un rato no pudo pasar nadie.
+3380|Vi a dos viajeros en el paso de montaña del este, en el lado de [Bog].
+3381|Quizá una felina y un acuano, no estoy seguro... ¡pero qué prisa llevaban!
+3382|Hace un rato metieron a dos en la oficina. ¿Serán la banda de bandidos?
+3383|Aunque supongo que a dos personas no se les dice "banda", ¿no?
+3384|Dicen que anda suelta una pareja de bandidos. Estén alerta.
+3385|Dicen que los bandidos se hacen pasar por highlanders
+3386|y desvalijan a los pobres que les creen.
+3387|Hace poco asaltaron a un mercader en el paso de montaña del este, en [Bog].
+3388|Logró escapar, pero le robaron parte de la mercancía.
+3393|Su [pase], por favor. Sin él no puedo dejarlos cruzar.
+3394|Guardia Fronterizo
+3395|Aquí mismo, ¿ves esto?
+3396|Tienes las garras algo largas. Te hace falta un corte, creo yo.
+3397|Las garras no... ¡¡¡ESTO!!!
+3398|¿Acaso no ves el anillo?
+3399|Ohh, ¿son los nuevos highlanders?
+3400|Si contratan a enanos como ustedes, el mundo está perdido.
+3401|Pasen, pues. Y tengan cuidado.
+3402|¿Traen su [pase]? ¡Sin él no puedo dejarlos cruzar!
+3403|¡¿Qué?! ¿No podemos cruzar la frontera?
+3404|Si fueran highlanders, podrían ir adonde quisieran. Pero no lo son.
+3405|A ver, ¿tienen pase o no?
+3406|No.
+3407|¡Pues largo!
+3408|En fin. Volvamos.
+3409|¡Qué grosero, tratarnos como a niños! ¿Lo puedes creer, @n0?
+3410|Pero... si son niños.
+3411|¡Agh, tú también no, Sogreth!
+3412|Oye, ¿supiste? Atacaron en el paso de montaña.
+3413|Mercader Ankha
+3414|Sí. Pero ¿cómo? Al mismo tiempo asaltaron una mansión en Lyris.
+3415|Mercader Acuano
+3416|¡Deben de ser unos ladrones asombrosos, para robar en dos sitios a la vez!
+3417|¿Oíste eso? ¡Bandidos! Visión es cada día más peligrosa...
+3418|Buenos días. Somos de los Caballeros de Stengel.
+3419|Caballero de Armadura Azul
+3420|Creemos que unos bandidos han huido a esta zona,
+3421|así que avísennos de inmediato si ven a alguien sospechoso.
+3422|¿Eh? ¡Miren! ¡Una niña felina y un acuano!
+3423|Caballero Plateado de Stengel
+3424|Ay, otra vez no. Sí, sí, miren a la pobre niñita felina.
+3425|No vaya a ser que una NIÑA ande sola por ahí y se haga DAÑO, ¿no?
+3426|¡Pues MIREN! Soy highlander. ¿Ven? Tengo la prueba.
+3427|¡Atrápenlos!
+3428|Caballero Celeste de Stengel
+3429|¡¿Epa, qué se creen que hacen?!
+3430|¡Oigan, con calma!
+3431|¡Cállate, escoria de bandido!
+3432|¡¿B-b-bandido?!
+3433|¡No sean ridículos! ¡Soy solo una niña! ¡Una NIÑA!
+3434|Y yo soy... eh, bueno, ¡yo no! ¡Pero igual!
+3435|¡Teniente Leynart, los tenemos!
+3436|Mire, llevan [Anillos Dragón Ígneo].
+3437|¡Los llevamos porque somos niños... d-digo, porque somos highlanders!
+3438|Y ahí está el problema.
+3439|El solo hecho de llevar esos anillos los hace sospechosos.
+3440|¿Qué? ¿Cómo es posible?
+3441|¡Oye, @n0! ¡Deja de mirar y haz algo!
+3442|¿Son tus amigos, supongo? Por favor, quita la mano de la empuñadura.
+3443|¿Pero qué rayos hacen todos aquí?
+3444|Conductor de Darbabas
+3445|¡Kee Keema!
+3446|¡Buenas! No tardaron na' en meterse en más líos, ¿eh?
+3447|¿Son conocidos tuyos?
+3448|Bueno, yo diría que son algo más que eso.
+3449|¡Sí! ¡Díselo, Kee Keema!
+3450|¿Y a qué viene este alboroto?
+3451|Sospechamos que estos dos son los bandidos que aterrorizan la región.
+3452|¿Bandidos? ¡Buajajaja! ¡Esa sí que es buena!
+3453|¡Oigan, vengan a oír esto, Wataru! ¡Meena!
+3454|¿Qué pasa, Kee Keema?
+3455|Aaah... Con lo rica que estaba mi siesta.
+3456|...¡Recórcholis! ¡Mire, Teniente!
+3457|Caballeros
+3458|Je.
+3459|...?
+3460|¿Se acuerdan de lo que les conté de @n0 y sus amigos? ¡Pues son ellos!
+3461|¿De verdad? ¡Mucho gusto! Soy Wataru.
+3462|Kee Keema nos contó tanto. Tenía ganas de que nos cruzáramos.
+3463|Y a su lado...
+3464|¡esa debe de ser Yuno! ¿Cómo estás?
+3465|Ahora mismo, bastante mal. Pero mucho gusto.
+3466|¡Bueno! Señor, eh... Leynart, de los Caballeros de Stengel...
+3467|¿por qué no nos explica de qué se trata todo esto?
+3468|Últimamente ha habido muchos asaltos de bandidos por esta zona.
+3469|Y lo más indignante es que se hacen pasar por highlanders
+3470|para agarrar desprevenidas a sus víctimas.
+3471|También sabemos que son dos: una niña felina y un acuano.
+3472|¿Y... dio por hecho que eran Yuno y Sogreth?
+3473|¡Ja! Entonces, ¿por qué no arresta también a Meena y a Kee Keema?
+3474|¡Sí, ¿por qué no?!
+3475|En efecto... ¿por qué no?
+3476|Iiih... ¡Wataru! ¡No quiero que me arresten!
+3477|Tranquilos. Ustedes tres llevan [Brazales Dragón Ígneo].
+3478|Pero los bandidos llevan [Anillos Dragón Ígneo], como ellos tres.
+3479|Tiene buen ojo.
+3480|¿Entonces no somos sospechosos? ¡Oh, qué maravilla!
+3481|¡N-no, qué maravilla no!
+3482|¡Ninguna maravilla!
+3483|P-perdón.
+3484|Bueno, al menos ya sabemos toda la historia.
+3485|Y no es que la lógica del teniente no cuadre.
+3486|Bah...
+3487|Además, no creo que Leynart piense de verdad que fueron ustedes.
+3488|Tienes razón. No lo creo.
+3489|¿Y si baja las armas, por respeto a unos highlanders hechos y derechos?
+3490|No puedo.
+3491|Rayos.
+3492|¡Por qué no! ¡Si no cree que fuimos nosotros, suéltenos!
+3493|Puede que los crea inocentes, pero aun así tengo el deber de probarlo.
+3494|Hasta que se limpien sus nombres, debo retenerlos aquí.
+3495|¿O sea que solo hay que limpiar sus nombres?
+3496|¿Entonces por qué no vamos a atrapar a los verdaderos culpables?
+3497|Ahí lo tienen. @n0, ve tú con Wataru y Meena.
+3498|¿Qué, tú no vienes, Kee Keema?
+3499|No puedo dejar aquí solitos a Sogreth y a Yuno.
+3500|Alguien tiene que quedarse a responder por ellos.
+3501|No le molesta, ¿verdad?
+3502|En absoluto.
+3503|¡Muy bien, vamos, @n0!
+3504|¡A por ellos, @n0! ¡No me dejes colgada, y lo digo literalmente!
+3505|Gracias por resolver esto. No quería luchar contra él.
+3506|Da igual.
+3507|Ese muchacho...
+3508|Iba a enviar a mis hombres tras los bandidos, pero quizá no haga falta.
+3509|¡Claro que no! No con un Viajero en el caso.
+3510|Dos Viajeros.
+3511|Wataru también lo es, ¿no? Él y @n0.
+3512|¿Dos?
+3513|Es... asombroso.

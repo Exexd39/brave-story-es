@@ -1,0 +1,14 @@
+# Portadas de capítulo: número|título de arriba|título de abajo («/» = segunda línea)
+0|Prólogo|La Puerta del Destino
+1|Capítulo 1|Lau y la Cueva/de las Pruebas
+2|Capítulo 2|El Encanto/de Lanka
+3|Capítulo 3|Un Corazón Gentil/y el Espejo de la Verdad
+4|Capítulo 4|Hospital Triankha
+5|Capítulo 5|Los Falsos Highlanders
+6|Capítulo 6|Amenaza/en el Desierto
+7|Capítulo 7|Cataclismo en Visión
+8|Capítulo 8|Poder Rojo
+9|Capítulo 9|Lo Más Importante
+10|Capítulo 10|Rey de los Demonios
+11|Capítulo 11|Sobre la Verdad/y la Amistad
+12|Epílogo|Al Final del Viaje...

@@ -1,0 +1,318 @@
+5405|¡Dr. Baksan, he vuelto y/o reaparecido ante usted!
+5406|¡Ya lo sé! ¡Te vi llegar a lomos de ese dragón!
+5407|¿Y qué se siente al montar un legendario dragón ígneo?
+5408|Fue estimulante y/o emocionante y/o bastante conmovedor, señor.
+5409|¡Oh, excelente! ¡Tu entusiasmo es palpable, muchacho!
+5410|(No se le ve muy entusiasmado, ¿verdad, @n0?)
+5411|Dr. Baksan, déjeme explicarle a qué venimos...
+5412|¡No hace falta!
+5413|Quieren saber más sobre los seres que aterrorizan Visión.
+5414|A una gran mente como la suya no se la engaña, doctor.
+5415|Dos sombras enormes y siniestras han caído sobre tu constelación.
+5416|Es muy posible que tu viaje sea más peligroso que el de ese niño, Wataru...
+5417|Dos sombras... ¿Se refiere a dos amenazas?
+5418|Si una es ese muchacho hechicero, la otra...
+5419|Es otra cosa, sí.
+5420|Además, la estrella llamada el Niño Perdido baila vacilante entre esas sombras.
+5421|¿El Niño Perdido?
+5422|¡Tiene que ser @n0! ¿Se acuerdan? Se perdió en las ruinas.
+5423|...Querrás decir que tú lo perdiste.
+5424|El Niño Perdido parpadea triste en el cielo, como si llorara.
+5425|¿Llorara? Oh, @n0. Tendrías que habernos dicho que te sentías solo.
+5426|¿Quién no lloraría si lo dejas caer en un pozo lleno de monstruos?
+5427|¡Ejem! Si me permiten continuar.
+5428|No deben juzgar basándose solo en lo que CREEN saber.
+5429|La verdad no es tan simple ni tan tajante como quizá piensan.
+5430|Doctor, el hechicero que perseguimos es malvado y/o cruel y/o despiadado.
+5431|Hasta yo veo que el destino del hechicero y el de @n0 están entrelazados.
+5432|Sin duda las estrellas los llevarán a un enfrentamiento final.
+5433|¡Pues apúrese y léale su estrella a @n0!
+5434|¡No tan rápido! ¿Malvado? ¿Cruel? ¿Despiadado? ¿Y en qué se diferencian ustedes?
+5435|Qué aprendiz más insolente y necio...
+5436|Lo que describes puede hallarse en todos los corazones.
+5437|O sea... que, en otras palabras, ¿@n0 y yo somos como Rei?
+5438|Correcto.
+5439|Si odias al otro muchacho y le deseas el mal, te CONVERTIRÁS en él.
+5440|Pero...
+5441|Escúchame, jovencita.
+5442|En todo corazón hay cosas buenas, como la bondad y la compasión...
+5443|y también cosas malas, como la envidia, el odio y la ira.
+5444|Ningún corazón es solo bueno ni solo malo, y nadie puede cambiar eso.
+5445|En otras circunstancias, cualquiera de ustedes podría haber sido el villano.
+5446|Visión cambia para reflejar el corazón de un Viajero.
+5447|Que tú y ese hechicero puedan existir en la misma Visión demuestra...
+5448|que hay poca diferencia entre ustedes dos.
+5449|Todo lo que te rodea es parte de tu corazón o parte del suyo.
+5450|Recuérdalo y procura ir por el buen camino.
+5451|Cree en aquello que tú tienes y él no...
+5452|porque al final quizá sea lo único que pueda salvarte.
+5453|Vayan a Lyris. Hacia allá apuntan las estrellas. Y más no puedo decirles.
+5454|¡Ah, Ropple! Has vuelto.
+5455|Sí, señor.
+5456|Se te ve un pelín más crecido.
+5457|Bueno, cada día nos hacemos más listos y/o más sabios, doctor.
+5458|No me refería a ese tipo de crecimiento, muchacho.
+5459|¡Digo que tienes más determinación!
+5460|¿Determinación?
+5461|¡Lo que ha crecido es tu corazón! Lo más importante.
+5462|Palabras desconcertantes y/o curiosas, señor. No sé si las entiendo.
+5463|Pero desde el incidente de las Minas de Paulta,
+5464|admito y/o reconozco que mi forma de pensar ha cambiado un poco.
+5465|Comprendes mejor el corazón de los demás, eso seguro.
+5466|Quizá sí, quizá no.
+5467|Bueno, sea como sea, creo que estás listo para manejar este poder.
+5468|¡El poder de los pankins!
+5469|¡Ropple aprende el alma valiente [Varia]!
+5470|¿Qué es esto?
+5471|Se llama [Varia].
+5472|Los padres pankin suelen dárselo a los hijos que creen preparados.
+5473|¿Entonces por qué me lo da usted, doctor?
+5474|Porque tu padre me lo pidió,
+5475|para cuando yo sintiera que estabas listo.
+5476|Habría preferido esperar un poquitito más,
+5477|pero con los demonios sueltos, es ahora o nunca.
+5478|O sea que es un regalo de mi padre...
+5479|Usa el poder de los pankins para ayudar a @n0 en su viaje.
+5480|Sí, señor. Eso me propongo y/o prometo hacer.
+5482|¡Un [sello estelar]!
+5483|¿Qué hace uno aquí?
+5484|Aquí termina el viaje de todo Viajero.
+5485|Lápida
+5486|Alza al cielo el Azote Demoníaco e ilumina el camino a la verdad.
+5487|Así se abrirán las puertas del santuario.
+5488|Alzar la espada
+5489|No hacer nada
+5490|Entonces este es el camino a la Torre del Destino...
+5491|Una escalera hacia la verdad.
+5492|¿Listo para partir?
+5493|¡Por supuesto y/o sin lugar a dudas y/o ni falta hace decirlo!
+5494|¡Vamos, todos!
+5495|Ya veo... O sea que está empeorando.
+5496|Esa voz que oyes, ¿dijo que era Rei quien atormentaba a @n1?
+5497|Pero qué raro. A estas alturas Rei ya no debería contar...
+5498|Mmm... Si fue la Diosa quien trajo a @n0 a Visión,
+5499|la historia no cuadra. Para empezar, nada tiene sentido cronológico.
+5500|@n1 se desmayó antes de que @n0 y Rei se conocieran.
+5501|Si Rei solo quería librarse de sus malos recuerdos,
+5502|no tendría nada contra @n0, y menos un motivo para dañar a @n1.
+5503|Entonces la Diosa sí que se trae algo entre manos...
+5504|No saquemos conclusiones. Tendremos respuestas en la Torre del Destino.
+5505|Dama ankha.
+5506|¡S-sí, su señoría!
+5507|Descansa. No hacen falta formalidades.
+5508|Sí... ¡s-su grandeza!
+5509|Eres una gran líder de los highlanders, ¿no es así?
+5510|Gran líder no. Solo velo por la seguridad de un pueblito del desierto, Vahadina.
+5511|Así que hasta Meladee tiene sus momentos de humildad.
+5512|¡Pues claro!
+5513|Estoy ante el símbolo mismo de lo que representan los highlanders.
+5514|Jamás soñé que llegaría este día.
+5515|Je, je, ya quiero ver la cara de Kutz cuando se lo cuente...
+5516|¿Puedo continuar?
+5517|¡Sí, mi señor, por supuesto!
+5518|Tengo un favor que pedirte.
+5519|¿Un favor?
+5520|Mi señor, haría lo que me pidiera...
+5521|aunque no imagino de qué le serviría alguien tan insignificante.
+5522|Deseo que cuides de Visión.
+5523|No todo lo que vive y respira en Visión es bueno.
+5524|Todo ser vivo tiene en su corazón la posibilidad del mal.
+5525|Lo mismo vale para nosotros, los dragones.
+5526|¿Recuerdas que están usando el ojo de Volgh con fines malvados?
+5527|Sí. Pobre Volgh...
+5528|Pero mientras haya highlanders en Visión, el mal jamás vencerá.
+5529|Entiendo.
+5530|Sí.
+5531|Ayuda a los dragones. Da todo de ti para que Visión siga en paz.
+5532|Únete a nosotros y dales a las fuerzas del mal su merecido: ¡el fuego carmesí!
+5533|Lo haré. ¡Que las llamas templen mi alma, o que mi cuerpo se quiebre!
+5534|¡Meladee aprende el alma valiente [Justo Merecido]!
+5535|Guau. ¡Qué buena frase, Meladee!
+5536|Vamos.
+5537|¡Tenemos un deber con Visión, y @n0 un deseo que cumplir!
+5538|El sello estelar está justo detrás de mí. ¡Ve!
+5539|Un aura inquietante recorre Visión. Quizá nos aguarden otros peligros.
+5540|Así que la horda de demonios anda suelta...
+5541|A todos los ejércitos de Visión les costaría frenarlos... pero no teman.
+5542|Cinco de los Siete Pilares ya volaron a distintos rincones del país.
+5543|Con alas de acero pedimos la bendición de la Diosa y defendemos su Creación.
+5544|Así que tu poder superó al del rey de los demonios...
+5545|Pequeño Viajero, tu corazón es más fuerte que cualquiera que haya conocido.
+5546|Aunque pasamos los días en calma en nuestro rincón del continente,
+5547|no hemos olvidado nuestro deber de guardianes de Visión.
+5548|Cuando llegue la hora, haremos todo lo que haga falta,
+5549|y como espada y escudo de la Diosa fulminaremos a los enemigos de Visión.
+5550|Los dragones ígneos vivimos desde la creación de Visión.
+5551|Los dragones te ayudaremos a acabar con los demonios y a defender Visión.
+5552|Aunque siga abierta la puerta entre Visión y la Oscuridad,
+5553|nuestra fuerza debería bastar para contener lo que se filtra.
+5554|Déjanos los demonios a nosotros. Tú debes ir con la Diosa.
+5555|A este continente lo rodea una niebla espesa y fría, la Niebla de Agujas.
+5556|Ni los dragones pueden volar por donde es más densa.
+5557|Ten cuidado.
+5558|Ya luchamos antes contra los demonios, hace unos trescientos años.
+5559|Fue un choque espantoso, y entonces no eran ni de lejos tantos como ahora.
+5560|¡Derribar al Rey Demonio! ¡Bien hecho, muchacho! ¡Bien hecho, gran Viajero!
+5561|Creemos en pagar nuestras deudas con los que no tienen alas.
+5562|Ustedes ayudaron a Volgh, así que ahora nos toca ayudarlos.
+5563|Con sus alas, un dragón ígneo domina todo el continente.
+5564|Haría falta una horda de demonios muy grande para vencer a los dragones.
+5565|Dejen esta tarea en nuestras manos.
+5566|Los dragones nos quedamos cerca de la Isla de los Dragones, a la espera.
+5567|Cuando llega el momento, usamos el poder que debemos usar.
+5568|Nuestro poder supera por mucho al de los demás, así que no nos entrometemos.
+5569|Solo nos usarían como peones.
+5570|Hemos librado al país de los demonios.
+5571|Ahora Visión tiene una oportunidad de vivir en paz.
+5572|¡Al sello estelar!
+5573|Si te enfrentas a un enemigo poderoso, ¡invoca mi fuerza!
+5574|Te daré el poder de usar artes de bravura y de unión a voluntad.
+5575|¿Mi hermano habrá subido ya a los cielos? ¿Velará desde ahí por Visión?
+5576|Ahora, quizá, estoy a la altura de mi hermano.
+5577|Quizá esta sea la gloria que sintió en la gran guerra de hace ochocientos años.
+5578|¡Ve a ver a @n1! Pero después vuelve enseguida, ¿sí?
+5579|¡Ve al sello! Quién sabe qué hará ese chico.
+5580|¡Vuelve rápido a tu mundo! ¡Sabes que nada detendrá a Rei!
+5581|Lo más aconsejable y/o conveniente...
+5582|¡sería que usaras el poder de la gema y volvieras de inmediato a tu mundo!
+5583|Tienes que proteger a los que amas. ¡Ve, rápido!
+5586|Viajero, por ahí no se va al sello estelar.
+5587|¡Volgh!
+5588|¡Volgh!
+5589|¿Ese es... Volgh?
+5590|¡Sin duda alguna!
+5591|Ah, estos deben de ser dos de los legendarios Siete Pilares.
+5592|¿Los Pilares? ¿Los líderes de cada tribu de dragones?
+5593|Así que aún vive.
+5594|Creíamos que había muerto en la gran guerra de hace ochocientos años.
+5595|Bienvenido, Volgh.
+5596|Pero esas heridas...
+5597|¡Hermano mayor! ¿Eres tú?
+5598|Esa voz... La reconocería en cualquier parte. Vyne, me alegra que estés aquí.
+5599|Vyne... Me queda poco tiempo. Debes convocar al Consejo de Colmillo y Ala...
+5600|Dile... al Rey Dragón...
+5601|¡H-hermano!
+5602|Así que los malos augurios hablaban, en parte, de este "Hechicero Negro"...
+5603|Volgh hizo bien en advertirnos.
+5604|Y a ti, Viajero, te agradecemos que salvaras a Volgh de su encierro.
+5605|Sin tu ayuda, seguramente habría muerto a manos del hechicero.
+5606|El poder de la gema ha estado en la tribu de Volgh por generaciones...
+5607|dentro de sus ojos.
+5608|¡Ese hechicero se ganó la ira de todos los dragones al robarla!
+5609|¡Lo achicharraremos!
+5610|Cálmense.
+5611|Hace poco sentí que nuestros enemigos jurados, los demonios, se están moviendo.
+5612|Quizá no podamos darnos el lujo de volcar toda nuestra ira en un hechicero.
+5613|¡¿Qué?! ¿Es cierto?
+5614|Entonces Kazai y yo volaremos al sur a explorar el terreno.
+5615|¡Y Arga y yo exploraremos el norte!
+5616|Como espada y escudo de la Diosa, debemos proteger Visión.
+5617|Hay que estar listos para lo que sea que planeen los demonios.
+5618|Con su permiso, Rey Dragón, Hallam y yo iremos a avisar a los nuestros.
+5619|¡Rey Dragón, no podemos permitir que el hechicero robe la Mitad de mi hermano!
+5620|Déjeme ir con este pequeño Viajero y prestarle mi fuerza.
+5621|Volgh lo querría así.
+5622|@n0, alza tu espada. ¡Te daré mi gema!
+5623|Vivo desde la creación de Visión. Soy la Mitad del dragón ígneo [Vyne]...
+5624|Gema del Dragón Ígneo
+5625|Si buscas mi poder, Viajero, ¡alza en alto tu espada!
+5626|¡Te concederé el poder de los dragones ígneos, protectores de Visión!
+5628|Ya van cuatro. Solo queda una.
+5629|Ya empataste con Rei. ¡Ahora eres de temer!
+5630|¡Como si @n0 fuera a perder contra ese patán!
+5631|¡Vamos por la quinta gema y salvemos a @n1!
+5632|¿No pueden los Viajeros volver al mundo real una vez por cada gema?
+5633|Es cierto. O sea que debe de haber un sello estelar por aquí.
+5634|¿Y no se les ha olvidado a todos algo vital y/o de crucial importancia?
+5635|¡Cáspita! ¡@n0, tienes que volver a tu mundo!
+5636|Él también tiene una gema.
+5637|¡La vida de @n1 corre peligro!
+5638|¡T-tienes razón!
+5639|Viajero, el sello estelar está detrás de mi trono. ¡Date prisa!
+5640|¡Muévete, @n0!
+5641|Te separas de tus amigos.
+5642|Has vuelto, por lo que veo.
+5643|El hechicero Rei es cada vez más peligroso.
+5644|Pequeño Viajero, tu enemigo tiene un gran poder.
+5645|Para detenerlo necesitas algo más que la fuerza de tus amigos.
+5646|Necesitas una fuerza propia.
+5647|@n0, ¿deseas vencer con todo tu ser?
+5648|Aun sabiendo que tienes todo en contra,
+5649|¿sigues eligiendo luchar por los que amas?
+5650|Has demostrado valentía al enfrentar el peligro sin miedo.
+5651|¡Las llamas que arden en tu corazón son un orgullo para los dragones!
+5652|¡@n0 aprende el alma valiente [Espíritu Indomable]!
+5653|...Oh. ¿Se escapó?
+5654|Bueno, al menos @n1 está bien.
+5655|¡Buen trabajo, @n0!
+5656|Fuiste muy valiente al enfrentarte a ese hechicero sin ayuda.
+5657|Me asombra cuánto te has fortalecido en el poco tiempo que te conozco.
+5658|Se te ve tan mayor.
+5659|Pero ese hechicero loco sigue suelto...
+5660|Viajero.
+5661|Si deseas encontrar al hechicero, ve a ver al Dr. Baksan, en [Lourdes].
+5662|Él y sus astrónomos deberían poder rastrear a tu enemigo.
+5663|En efecto, alguien del calibre del Dr. Baksan...
+5664|tendría poca y/o ninguna dificultad para predecir adónde irá Rei.
+5665|Pequeño Valiente y compañía, yo los llevaré.
+5666|La gema que te di es tan poderosa como la Mitad que le robaron a mi hermano.
+5667|Invoca mi Mitad y seré tus alas.
+5668|¡Ya puedes usar el poder de la gema para invocar a un dragón ígneo!
+5669|Puedes invocar a Vyne tanto en combate como en el mapa del mundo.
+5670|En combate, elige [Invocar a Vyne] en el menú [Bravura] de @n0.
+5671|En el mapa del mundo, elige [Vyne] en el menú [Otros].
+5672|¡Esperen un momento!
+5673|¡Rey Dragón! ¿Y Volgh? ¡Tiene que salvarlo!
+5674|Primero pasa cientos de años encerrado y ahora esto... ¡No es justo!
+5675|Yuno.
+5676|Dulce niña...
+5677|Volgh murió hace un rato.
+5678|No...
+5679|Pero... libre de esa roca oscura, y cuidado por ustedes y por su familia...
+5680|estoy seguro de que Volgh murió feliz.
+5681|¡Vayan, amigos!
+5682|¡Vuelen y no miren atrás!
+5683|¡A [Lourdes]!
+5684|El Rey Dragón y Vyne
+5685|Disculpe, señor.
+5686|¿Eh? ¿Quéee?
+5687|¿Usted es el maestro artesano de Toni Fanlon?
+5688|¿Mmm? Hacía tiempo que no oía ese nombre. ¿Qué quieren?
+5689|El señor Fanlon nos habló de usted.
+5690|Dijo que era el único capaz de hacer un accesorio con estos materiales.
+5691|¡Ese tonto parlanchirrín!
+5692|¿Parlanchirrín?
+5693|¡Sí, parlanchirrín!
+5694|¡Soy un ermitaño! ¡Eso quiere decir que odio tratar con gente! ¡Ustedes son gente!
+5695|¡Cómo se atreven a invadir mi ermita y a darme órdenes!
+5696|Pero... solo vinimos porque nos dijeron lo increíble que es usted.
+5697|Escucha, renacuajo. ¡Si siempre dependes de mí, nunca me superarás!
+5698|Ese otro renacuajo que los mandó es igual. ¡Mucho talento, pero nada de empuje!
+5699|Sigue acudiendo a mí en vez de tratar de ser un maestro por su cuenta.
+5700|¡Por eso me hice ermitaño!
+5701|Y aun así el renacuajo sigue chapoteando en su charco de mediocridad. ¡Bah!
+5702|¡No diga eso!
+5703|El señor Fanlon tenía sus problemas.
+5704|¡Y los ha ido superando uno por uno!
+5705|¡Bah! ¿O sea que el renacuajo crece, dices?
+5706|Muy bien, ¿dónde están esos materiales que quieren que mire?
+5707|Aquí mismo. El [Alma del Rey Demonio].
+5708|Santo cielo...
+5709|¿Qué es esto? Nunca había visto algo así. ...¡Qué suerte tienen!
+5710|¡Si me hubieran traído algo a medio cocer, los echaba a patadas, renacuajos!
+5711|Pero esto... Me gustaría intentarlo.
+5712|¿Entonces nos hará un accesorio?
+5713|Sí, renacuaja, te lo haré.
+5714|¡Yupiii!
+5715|Entregas [Alma del Rey Demonio].
+5716|Quietos ahí, renacuajos. Mis herramientas siguen afiladas. Estará en un periquete.
+5717|Aquí tienen, renacuajos.
+5718|¡Guau! Es más que bonito. Es... es... ¡sublime!
+5720|Podrían buscar por toda Visión y no hallar muchos accesorios así.
+5721|¡Jar, jar! ¡Por algo me llaman el maestro artesano, renacuaja!
+5722|¡Ya veo que sí!
+5723|Ahora que me abrieron el apetito, me muero por hacer más accesorios.
+5724|Si encuentran otros materiales exóticos, tráiganlos aquí.
+5725|Les prepararé un accesorio.
+5726|¡Sí, señor! Estaremos con los ojos bien abiertos.
+5727|Me alegra oírlo, renacuaja. Me alegra oírlo.

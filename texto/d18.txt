@@ -1,0 +1,300 @@
+6036|¡Con el poder de la gema aprendes a usar magia!
+6037|¡Yujuuu! ¡Estamos afuera! ¡La tercera gema es muy útil!
+6038|¿Qué... qué está pasando?
+6039|...@n0 es un Viajero.
+6040|¡¿Un Viajero?!
+6041|Highlanders
+6042|¡Sip! Uno de verdad.
+6043|Eso explica dónde aprendió a pelear así...
+6044|¡Y ahora, a buscar ese [sello estelar]!
+6045|Mi amuleto sigue brillando... ¿pero dónde está? ¡Tenemos que encontrarlo!
+6046|¡Santo cielo! No hace falta. Miren...
+6047|¿Hacernos pedacitos? ¡Bah! ¡¿Y quién se cree que es para amenazar a @n1?!
+6048|¡Cobarde!
+6049|¿"No confíes en nadie"? ¡Qué insulto a los highlanders! ¿No crees, Warth?
+6050|¡S-sí, Jefa! ¡Por supuesto que sí!
+6051|Lloyd, Pramm. Digan el lema de nuestra delegación.
+6052|Ese sería... ¡todos para uno!
+6053|¡Y uno para todos!
+6054|Exacto. Las palabras de ese mocoso son una ofensa a toda la delegación.
+6055|¡Así que tendré que corregirle esa pésima actitud!
+6056|¡Warth! ¡Lloyd! ¡Pramm! He decidido acompañar a @n0 en su misión.
+6057|Ustedes cuidarán Vahadina en mi lugar. ¿Entendido?
+6058|¡Yupiii! ¿Oíste, @n0? ¡Meladee viene con nosotros!
+6059|(¡Oh, no, oh, no! Ya empezamos... ¡Deténla, Lloyd!)
+6060|(¿Estás loco? ¡No quiero morir soltero!)
+6061|(¿Una jefa que deja su puesto? ¡Eso no se ha visto nunca!)
+6062|Dije que si está ENTENDIDO.
+6063|¡SÍ, JEFA! ¡BUEN VIAJE, JEFA!
+6064|Entonces, a ver, muéstrenmelos.
+6065|Los brazales. Recogieron los que se les cayeron, ¿no?
+6066|S-sí, Jefa. Claro que sí, pero ¿para qué...?
+6067|¡@n0! ¡Yuno! ¡Sogreth! ¡A formar!
+6068|¡De rodillas!
+6069|Diosa creadora, somos los que reciben la voluntad del dragón ígneo...
+6070|protectores del código, cazadores de la verdad.
+6071|Los que hoy venimos ante ti nos inclinamos a tus pies, Diosa.
+6072|Te entregamos nuestras almas y hacemos un juramento solemne:
+6073|despreciar el mal, salvar al débil,
+6074|repeler el caos y mantenernos firmes como el acero hasta ser polvo...
+6075|caminaremos de la mano, siguiendo siempre la estrella de la rectitud.
+6076|¡Warth, los [Brazales Dragón Ígneo]!
+6077|Ahh, ahora entiendo.
+6078|No pueden ser novatos para siempre.
+6079|Pero... esos son nuestros brazales.
+6080|Ay...
+6081|Vaya, me siento un poco mal... Je, je...
+6082|@n0, extiende el brazo.
+6083|Los tres ya son verdaderos highlanders. ¡Benditos sean nuestros camaradas!
+6084|¡Cada uno obtiene un [Brazal Dragón Ígneo]!
+6085|Ya puedes cobrar [recompensas] en las delegaciones por los monstruos que venzas.
+6086|Cuídense, amigos. Busquen el modo de explicárselo a Cecilia.
+6087|Buen viaje, Jefa.
+6088|Perdón por llevarnos sus brazales.
+6089|No se preocupen. Pediremos otros al cuartel general.
+6090|Oigan, si no tienen otro destino, quizá les convenga ir a [Gasara].
+6091|Con tanto mercader de paso, quizá den con una pista de la próxima gema.
+6092|Cuida de Meladee por nosotros, pequeño Valiente.
+6093|Gasara, ¿eh? Muy agradecido. ¡Vamos, @n0!
+6094|¡Vamos, @n0! Hay que correr a Vahadina.
+6095|¿Por qué nos sacas del desierto?
+6096|Sí. De verdad deberíamos volver.
+6097|¡Hay que pedirle a Cecilia el carro de darbabas para buscar a Meladee!
+6098|Volvamos rápido a Vahadina.
+6099|Sí. ¡Hay que ayudar a Cecilia!
+6100|Puaj, ¿qué es este lugar? Me da escalofríos.
+6101|Mejor no entremos ahora, @n0... ¿sí?
+6102|Esta capilla ha visto días mejores... ¡Qué miedo! Vamos a otro lado, @n0.
+6103|Hace años que nadie usa esta caverna.
+6104|Por ahora, busquemos por la zona de Nacht.
+6105|Algo tiene que causar ese alboroto en el lago bajo la capilla en ruinas.
+6106|Así que vamos rápido a ver qué es, ¿eh?
+6107|Por ahora, vamos a la frontera.
+6108|Las minas de Paulta dan muchos recursos valiosos.
+6109|¿Mmm? ¿Y por qué estarán cerradas? No recuerdo que me avisaran...
+6110|Deja que Chakka investigue la mina. Tenemos que ir a Villalágrima.
+6111|¡Eh! ¡@n0! ¡Tenemos que ir ya a la [Ciénaga del Pesar]!
+6112|¡Hay que llevar este [Lamento Líquido] a [Paulta, Ciudad Peñasco]!
+6113|　Pueblo de Lanka →/← Cruce del Río Grandera　
+6114|↑ Pueblo de Sakawa　/　Cruce del Río Grandera →/↓ Lyris, Ciudad de las Artes　
+6115|↓ Frontera Bog-Sasaya ↓/Bestias de Fiera Naturaleza/acechan al sur. ¡CUIDADO!
+6116|↑ Frontera Bog-Sasaya　/　Observatorio de Lourdes →/↓ Vahadina, Puesto Desértico
+6117|　Gasara, Ciudad Mercante →
+6118|　Frontera Nacht-Arikita ↑/← Gasara, Ciudad Mercante　
+6119|← Paulta, Ciudad Peñasco/Villalágrima ↑
+6120|Un derrumbe nos corta el paso a Nacht. Habrá que ir por la [Caverna Fronteriza].
+6121|↑ [Caverna Fronteriza] ↑/¡Cuidado con los monstruos!
+6122|↑ Villalágrima ↑
+6123|Alguien garabateó al pie del letrero:/"¿Feliz? No te acerques".
+6124|El [pueblo de Lanka] está justo al sur del Bosque de Lanka.
+6125|Vamos a ver [Lanka]. ¡Te daré el gran recorrido!
+6126|Hay que ir a buscar la cosita que Miss Maree perdió en el [Bosque de Lanka].
+6127|Por el [Cruce del Río Grandera], al oeste de [Lanka], se llega a la otra orilla.
+6128|¡Vamos a cazar unos pájaros!
+6129|El mejor pescado de [Sakawa]... ¡Suena rico! ¿Por qué no pasamos por ahí?
+6130|Eh, ¿no íbamos camino a [Lyris]? ¿Por qué no vamos ya?
+6131|Highlanders, ¿eh? Lástima que nos falte uno. ¿Nos toparemos con alguien?
+6132|¡Vamos rápido a [Sakawa]!
+6133|Sogreth y Minos deben de estar en la [Cueva Costera], al oeste de [Sakawa].
+6134|Minos está sano y salvo. ¡Démosles la buena noticia a todos en [Sakawa]!
+6135|Ya somos un equipo de tres. Vamos a dar el examen de highlander en [Lyris].
+6136|¡Hay que conseguir esos tres [Bazos de Giraña] y callar al señor Pesado!
+6137|Sigamos al Jefe Kyte al [Hospital Triankha].
+6138|¿Listos para ir a [Vahadina]? No hagamos esperar a la Jefa Meladee.
+6139|Hay que hallar a los culpables. Empecemos por preguntar en [la frontera].
+6140|Los bandidos fueron hacia el este desde [la frontera]. ¡A por ellos!
+6141|Kee Keema y los demás nos esperan en [la frontera].
+6142|¡Ahora sí! Vamos a la delegación de [Vahadina] a ver a la Jefa Meladee.
+6143|La hermana de la Jefa Meladee está en el puesto de darbabas de [Vahadina].
+6144|¡Cuando estemos listos, a las [ruinas del desierto] a ayudar a la Jefa Meladee!
+6145|Las [ruinas del desierto] están al sureste de [Vahadina].
+6146|Busquemos a la Jefa Meladee. Debe de estar en las [ruinas del desierto].
+6147|Mis hombres deben de estar por aquí. Ayúdenme a encontrarlos.
+6148|Tenemos que salir de aquí. Y no me retrasen.
+6149|Lo pasado, pisado, je, je... ¡Hay que hallar a los hombres de la Jefa Meladee!
+6150|¡Acabemos con esa alimaña!
+6151|[Gasara] está más allá del borde este del desierto.
+6152|Les mostraré [Gasara]. ¿Hay algún lugar en especial que quieran ver?
+6153|Volvamos a la delegación a informar a Kutz.
+6154|Al [lago subterráneo] se llega por la [capilla en ruinas], al sureste de [Gasara].
+6155|¿Por qué no volvemos a [Gasara], ahora que ya no hay monstruos?
+6156|Es sabido y/o verificable que [Paulta] está pasando la frontera, al este de [Gasara].
+6157|Parece que no se puede llegar a [Paulta] sin pasar por la [Caverna Fronteriza].
+6158|En [Villalágrima], al noreste de [Paulta], hallaremos el [Lamento Líquido].
+6159|Hay que ver qué pasa en la [Ciénaga del Pesar], al sur de [Villalágrima].
+6160|¡Trabajemos juntos y matemos a ese monstruo!
+6161|¿Volvemos a [Villalágrima]? Quizá ya puedan hacer [Lamento Líquido].
+6162|Algo le preocupaba a Leynart. ¿Qué tendrá en la cabeza?
+6163|Usemos el [Lamento Líquido] para curar a la gente de [Paulta].
+6164|Creía que las [Minas de Paulta] estaban al norte de [Paulta], pero...
+6165|¡Qué emoción, volar en un dragón ígneo! ¿Para qué esperar un segundo más?
+6166|Entra en el sello estelar, Viajero.
+6167|Rey Dragón
+6168|Quizá sea sensato y/o útil ir a ver al Dr. Baksan a [Lourdes].
+6169|¿Qué habrá en [Lyris]? Vamos a averiguarlo.
+6170|Así que el Padre Diamon inició una rebelión... Vamos a la [Catedral de Cistina].
+6171|¿Quién diría que la [Catedral de Cistina] ocultaba un laberinto? Busquemos a Diamon.
+6172|Tenemos algo que hacer en el [Hospital Triankha]. Vayamos bien preparados.
+6173|Nunca pensé que el [Hospital] [Triankha] diera tanto miedo...
+6174|¡El Rey Demonio debe caer! A la Oscuridad se llega por la [Caverna Fronteriza].
+6175|¡Tenemos que vencer al Rey Demonio!
+6176|Ahora podremos descansar un poco. ¡De vuelta a Visión!
+6177|¡Vamos a [Dela Rubesi], en el centro del continente! ¡Hay que cumplir tu deseo!
+6178|Tienes que ver a la Diosa en la [Torre del Destino].
+6179|Se acabó el efecto de Sigilo.
+6180|¡Buaaaaah! ¡Papá!
+6181|¡S-Sogreth!
+6182|BUGA, BUGA, BUGA, BUU.
+6183|¡C-cuidado!
+6184|¡Aaah!
+6185|¡Y-Yuno! ¡Ahora sí que te la buscaste, cangrejo!
+6186|¿Kee... Keema?
+6187|¡Sogreth, estás vivo! ¡Vamos, ayúdanos a dejar a esta cosa sin caparazón!
+6188|¡Con mucho gusto!
+6189|¡Sogreth se une a tu grupo!
+6190|¡Grraaahhhhhh!
+6191|¡Le... le dimos!
+6192|Uf, uf... Parece que ya no molestará...
+6193|Ay, todavía duele...
+6194|Uh... unnh...
+6195|...¡Minos! ¡¿Está bien?!
+6196|¡Tranquilo! ¡Todos seguimos enteros!
+6197|¡Uf! Menos mal...
+6198|¡P-papá! ¡Lo siento mucho!
+6199|Me tenías muerto de preocupación.
+6200|¡Bueno! Parece que ya está todo bajo control.
+6201|¡Ah! ¡Oh, no! ¡Se me olvidó mi entrega!
+6202|Perdón, amigos, pero tengo que salir volando.
+6203|Kee Keema... Gracias.
+6204|Ah, nada de eso. Dale las gracias al pequeño Valiente y a la dama.
+6205|¡Nos vemos!
+6206|Kee Keema deja el grupo.
+6207|@n0 y... Yuno, ¿verdad?
+6208|No sé qué habría sido de nosotros sin ustedes dos. Muy agradecido.
+6209|¡Sí, gracias por salvarme!
+6210|Ay, ya basta. ¡Nos van a hacer sonrojar! ¿Verdad, @n0?
+6211|Papá... tengo hambre.
+6212|¡Ja, ja! Nada te quita el sueño, ¿eh, Minos?
+6213|Pequeño bribón...
+6214|¿Eh? ¿Qué rayos llevas en la panza?
+6215|Epa, ¿quién encendió la luz? ¿Los acuanos brillan cuando tienen hambre?
+6216|Encontré esta piedra mientras buscaba [Hierba Marina]...
+6217|¡La gema te da el poder de usar artes de bravura!
+6218|¡¿Eres... eres un Viajero?!
+6219|¡Es GENIAL!
+6220|Entonces esta es una de las gemas que buscan.
+6221|...Un Viajero de carne y hueso. ¡Santo cielo! ¿Y cómo es el otro mundo?
+6222|¡Ya charlaremos hasta quedarnos sin voz cuando lleguemos a casa!
+6223|Salgamos de aquí. ¡Minos me dio hambre!
+6224|...¡¿Qué acabas de decir?!
+6225|Voz de Anciana
+6226|¿Estás sorda? Dije que ya no recibo órdenes tuyas.
+6227|Voz de Muchacho
+6228|Ahora hago las cosas a mi modo. Solo.
+6229|Enmascarado
+6230|Pero... ¡¿por qué cambiaste de idea?!
+6231|Porque ya no te necesito, obvio.
+6232|Nosotros menos tú igual a yo. Haz la resta.
+6233|¡Pero tu deseo! ¿No quieres verlo cumplido?
+6234|Mira, ríndete. Lo sé todo sobre ti.
+6235|Olvídate de mí y prueba suerte con el otro. ¿O no tienes repuesto?
+6236|¿Cómo... cómo lo supiste?
+6237|...Me lo acabas de decir.
+6238|¿Ves por qué no confío en nadie? El mundo está lleno de víboras.
+6239|Uy. Mala comparación en tu caso, ¿eh?
+6240|Im-imposible... ¿Cómo pudo un mocoso como tú averiguar tanto?
+6241|...¡No! No me digas que Avi y tú...
+6242|Basta de charla. Ser tu recadero me puso de pésimo humor.
+6243|Arde.
+6244|¡Iiiiih!
+6245|Voz de Yuno
+6246|No le di a la vieja... Y aun así veo muertos.
+6247|¿Qué... te crees...?
+6248|Ah, sobrevivieron.
+6249|¡¿Cómo que "ah"?! ¡Pudiste matarnos, maniático!
+6250|¿Y?
+6251|¡...!
+6252|¡Así que tú eres el monstruo del que nos habló el Padre Diamon!
+6253|¿Monstruo? Yo no, lagarto. Lo que buscan está más adentro.
+6254|Aunque supongo que es culpa mía que ande suelto.
+6255|¡Qué! ¡¿Tú soltaste al monstruo?!
+6256|Oye, solo andaba curioseando por aquí para divertirme.
+6257|Yo no solté al monstruo. Solo rompí el espejo que lo encerraba.
+6258|...Es lo mismo. Nos debes una explicación.
+6259|@n0, Yuno... Saquen sus armas.
+6260|¿Qué, quieres que te achicharre? Y tengo nombre. Rei.
+6261|...Mmm, ya veo. Entonces eres tú.
+6262|Está bien, los dejaré ir.
+6263|Por cierto, enano. Si buscas a ese monstruo, está justo ahí adelante.
+6264|Ojalá esos a los que está despedazando no fueran amigos tuyos...
+6265|¡¿Qué?! ¡Kyte y sus hombres! ¡Rápido, @n0!
+6266|¡Ya verás, patán! ¡Yo nunca olvido una cara!
+6267|La próxima vez que veas la mía será la última... y échale la culpa al destino.
+6268|En cuanto a ti... Veremos si la voz de abajo te llama como me llamó a mí.
+6269|Esto es horrible...
+6270|¡Creo que encontramos a nuestro monstruo!
+6271|Una risa siniestra resuena desde el espejo roto...
+6272|aHH... ¿oTRO mÁS?/nO iMPORTA.../mUA, jA, jA... ¡jA, jA, jAAA!
+6273|...Está... muerto.
+6274|¡@n0! ¿Cómo está el Jefe Kyte?
+6275|Les dije... que su examen quedaba... en pausa... Tercos... necios.
+6276|¡E-está vivo! ¡Gracias a la Diosa, está vivo!
+6277|No... por mucho tiempo... me temo...
+6278|Snif... Pero... ¡no, no, Jefe Kyte!
+6279|¡Prometió que nos haría el examen! No puede morirse ahora...
+6280|El que puede... vencer... a una bestia así... no necesita más pruebas...
+6281|No gaste fuerzas.
+6282|Escuchen bien... Son pocas... palabras, pero... solo puedo... decirlas una vez...
+6283|@n0... A ti... te concedo la marca... de highlander novicio...
+6284|Por la paz de Visión... ¿juras, junto a tus compañeros...
+6285|hacer siempre lo correcto... en la alegría... y en la pena?
+6286|...Lo juro
+6287|¿Puede repetir la pregunta?
+6288|Entonces... ya son... orgullosos... high... landers... amigos...
+6289|Meladee espera... Vahadina... Vayan con ella...
+6290|¿Entonces... lo juras...?
+6291|Ya son... orgullosos... high... landers... amigos...
+6293|Ahora pueden cruzar las [fronteras] de los países.
+6294|No... Snif, snif...
+6295|Ah... ahh... ¡Buaaaaah!
+6296|Orgulloso guerrero... descansa en paz.
+6297|Je, je, hazte el highlander y la gente se vuelve tonta de remate.
+6298|Bandido Acuano Dusty
+6299|¡Qué sarta de bobos!
+6300|Pueden darme las gracias cuando quieran...
+6301|Bandida Felina Mari
+6302|Qué buena idea tuve, ¿eh? Birlarles los anillos a esos novatos de Lyris.
+6303|Je, tú lo has dicho. Pa' ir a Vahadina no tenían otra que pasar por nosotros.
+6304|¡Otra vez me saco el sombrero ante tu mente vil y malvada, jejá!
+6305|Así que esta es su guarida.
+6306|¿No se dan cuenta de los problemas que les causaron a Yuno y a los demás?
+6307|¡Ríndanse ahora mismo!
+6308|¡¿Q-quién rayos eres?!
+6309|No parecen perdidos... o sea que nos siguieron. ¡Bah!
+6310|Ahora que saben dónde está nuestra guarida, no podemos dejarlos vivos.
+6311|¡Hasta nunca, bobos!
+6312|¿Creen que nos asustan con diálogos trillados de la tele?
+6313|¡Vamos, @n0!
+6314|Ayayay...
+6315|Mocosos...
+6316|¡Bueno, ríndanse! Devuelvan lo robado y quizá seamos blandos con ustedes.
+6317|Ay, por favor, ¿pa' qué trajeron a esta pandilla de mocosos?
+6318|Bandido Acuano Lucky
+6319|¿A quién le van a vender unos enanos como estos?
+6320|Bandida Felina Cait
+6321|¡Ya te lo dije, Mari, y te lo repito! ¡En el Norte no se trafica con ankhas!
+6322|¿Qué está pasando? Veo doble...
+6323|¡T-tontos! ¡Déjense de charla y atrápenlos!
+6324|¡Estos mocosos vinieron a meternos entre rejas... o algo peor!
+6325|¡¿Quéeeee?!
+6326|¡Eso si nosotros los dejamos!
+6327|S-son duros...
+6328|Mocosos insolentes...
+6329|Dos parejas de gemelos.
+6330|Eso explica cómo hacían más de un robo a la vez.
+6331|Bueno. Ustedes se vienen con nosotros a ver a Leynart. Los cuatro.
+6332|Je, je, je...
+6333|Ji, ji. Eres como un niño.
+6334|¿Qué les hace tanta gracia?
+6335|¿Alguna vez oyeron hablar de un "as bajo la manga"?
+6336|¡Guardamos lo mejor pa'l final! ¡Ned, Ashlee, salgan!

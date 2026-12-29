@@ -1,0 +1,305 @@
+1548|Ahh, ustedes deben de ser los que exploraron las [ruinas del desierto].
+1549|¿Saben? Muchos astrónomos se pasan la vida estudiando ese lugar.
+1550|Créanme, lo sé bien.
+1551|Nadie sabe con certeza para qué se construyeron las ruinas,
+1552|pero en Lanka hay un antiguo pergamino que pasa de generación en generación.
+1553|Habla de unos bosques, pero, ahh...
+1554|Digamos que no es tan fácil de descifrar.
+1555|¿Encontraron por casualidad alguna pista en las ruinas?
+1556|Bueno, vimos una puerta con unas palabras:
+1557|"Cambia el té por ese"...
+1558|¡Claro! Qué ciego he estado... ¡Ahora el acertijo tiene todo el sentido!
+1559|¡Gracias! ¡Oh, si hasta te daría un beso!
+1560|Bueno, de nada... pero no, por favor. ¿Y qué rayos es ese "acertijo"?
+1561|¡Ah! Claro. ¿Dónde están mis modales?
+1562|Mientras intentaba descifrar el pergamino, di con una frase sin sentido.
+1563|¿Ajá?
+1564|Bueno, estaba llena de la letra T: "té", ¿ven?
+1565|Pero si cambiamos cada T por una S, o sea, "ese"...
+1566|entonces esto cambia a esto...
+1567|Y aquí pongo una S...
+1568|Y esta parte se vuelve esto...
+1569|¡Ajá! ¡Eureka!
+1570|¡Esta frase debe de abrir la puerta!
+1571|Oye, los astrónomos son bastante listos.
+1572|¡Miren, lo dice aquí mismo, en el pergamino!
+1573|Ajá.
+1574|Me basta y me sobra con haber resuelto el acertijo. Quédense con la clave.
+1575|Está bien. Gracias.
+1577|Y ahora... ¡a buscar un nuevo acertijo!
+1578|Oye, @n0... ¿vamos a ver qué hay tras esa puerta de las [ruinas del desierto]?
+1579|En las ciudades grandes, los astrónomos como yo abundan.
+1580|¡Y con razón! ¡Es una vocación muy noble!
+1581|Usamos nuestros vastos conocimientos para aconsejar y ayudar a la gente.
+1582|Mi especialidad son las [ruinas del desierto].
+1583|Si descubren algo que sirva a mi investigación, espero que me avisen.
+1584|Creo que hay otros astrónomos que estudian las [ruinas del desierto]...
+1585|en Lyris y en Vahadina.
+1586|Ningún texto que haya leído menciona al Rey Demonio.
+1587|Supongo que ningún astrónomo ha estudiado el tema todavía.
+1588|Soy Togoto, de los karulas, las alas más veloces de mi pueblo.
+1589|Vuelo por toda Visión. Quizá nos crucemos de nuevo en otra ciudad.
+1590|Últimamente la caza de pájaros se ha vuelto muy popular.
+1591|Por desgracia, esa fiebre ha contagiado hasta a mis hermanos karulas.
+1592|Los cielos nos pertenecen a mí y a mis hermanos karulas.
+1593|¡No pensamos cedérselos a unos demonios!
+1594|La puerta llamada [Porta Nectere] solo se abre cada diez años, por 90 días.
+1595|Todos los Viajeros la cruzan para llegar a Visión.
+1596|De hecho, hace no mucho pasó por ahí otro muchacho...
+1597|más o menos de tu altura y vestido de forma parecida.
+1598|Estás en [Bog], la más pequeña de las cuatro naciones.
+1599|Aun así, a un [ankha] como tú le costaría lo suyo cruzarla a pie,
+1600|a menos que te salieran unas alas de karula como las mías. ¡Jar!
+1601|Hace poco vinieron los dragones ígneos a luchar contra los demonios.
+1602|Pero en cuanto mataron a los demonios que se acercaban al pueblo,
+1603|los dragones volvieron a irse quién sabe adónde. Una lástima...
+1604|Los karulas vuelan por toda Visión, sobre todo haciendo entregas.
+1605|Togoto y Gigah son los que más vienen por aquí,
+1606|pero suelen partir al siguiente pueblo antes de que puedas pestañear.
+1607|Menos mal que no me deben dinero, ¡o cobrarles sería una pesadilla!
+1612|¡Hola, señorita Maree! ¿Qué haces ahí parada fuera de la posada?
+1613|¡Oh! Yuno. Hola...
+1614|¡Epa! ¡¿Qué pasó?! Si tú siempre estás sonriendo.
+1615|¿Algo te preocupa? Cuéntame. Sé escuchar.
+1616|Bueno... hay una cosa...
+1617|Está bien, supongo que no me hará mal desahogarme.
+1618|...Ohh.
+1619|O sea que mientras paseabas por el [Bosque de Lanka]
+1620|se te cayó un [accesorio] que te dio tu novio. Mmm...
+1621|Sí.
+1622|Él es [artesano de accesorios]. El regalo era un anillo que me hizo él mismo.
+1623|Y lo perdí. Soy tan tonta...
+1624|...Oye, ¿sabes qué? Déjamelo a mí.
+1625|¿Eh?
+1626|Prácticamente vivo en el [Bosque de Lanka]. Yo te busco el anillo.
+1627|@n0 vendrá conmigo. ¿Verdad, @n0?
+1628|Pero... Yuno, ¿estás segura?
+1629|¡Claro que sí! ¡Dalo por hecho!
+1630|Gracias a los dos. Solo prométanme que tendrán cuidado.
+1631|Lo tendremos. ¡¡@n0!! ¡Nos vamos al bosque!
+1632|¡Oh! ¡Yuno! Qué gusto verte otra vez.
+1633|Hola, señorita Maree.
+1634|Todos dormimos más tranquilos ahora que no se ven demonios.
+1635|¡Sip! Por ahora deberían estar a salvo.
+1636|¿Ah, sí? ¿Y esa carita de satisfacción, mmm?
+1637|¿Una chica no puede estar orgullosa?
+1638|Ahora que me acuerdo, señorita Maree... ¿Has seguido con tu artesanía?
+1639|Eh... digamos que cada día es una dura lección...
+1640|¿Y tú, @n0? Apuesto a que ya manejas muy bien esa espada.
+1641|...Esa sonrisa lo dice todo. Pues me alegro por ti.
+1642|A mí creo que se me acabó la inspiración.
+1643|Dicen que en estos casos ayuda volver a lo básico.
+1644|Lo básico, lo básico... Oh.
+1645|¿Alguna vez les conté por qué decidí volverme artesana?
+1646|No. ¿Por qué?
+1647|¿Seguro que quieren saberlo? Les va a sonar a cuento...
+1648|Claro que sí.
+1649|Pues miren... de pequeña encontré un accesorio caído del cielo.
+1650|Era tan lindo. ¡Me enamoré de él en cuanto lo vi!
+1651|Y dices que cayó... del cielo...
+1652|Ves, te dije que iba a sonar raro...
+1653|¡No, no! ¡Te creo!
+1654|No importa. Todos a los que se lo conté reaccionaron igual.
+1655|Pero la cosa es que todavía lo tengo. El accesorio.
+1656|¡¿QUÉ?! ¡No es cierto!
+1657|¡Ajá! Sabía que no me creías.
+1658|Perdón...
+1659|No pasa nada. Yo tampoco me habría creído.
+1660|¿Y qué clase de accesorio es?
+1661|Este.
+1662|¡Guau! ¡Miren cómo brilla! Nunca había visto nada igual.
+1663|Yo tampoco. Y eso que he visto muchos accesorios.
+1664|Por él quiero ser artesana. Para poder hacer otro igualito.
+1665|Pero creo que me queda grande...
+1666|Tienes mucho talento, señorita Maree. Sé que hallarás la forma.
+1667|Gracias, Yuno.
+1668|...Tienes razón. ¡Voy a hacer un accesorio tan bueno como este!
+1669|Oye, Yuno, ¿no estás luchando con los highlanders contra los demonios?
+1670|Sí, así es.
+1671|Entonces, ¿aceptarías este accesorio como regalo mío?
+1672|¿Qué? Oh, señorita Maree... No puedo aceptarlo. Es muy especial para ti.
+1673|Lo es... pero los accesorios están hechos para usarse.
+1674|Y si lo tengo cerca, me quedo mirándolo todo el rato.
+1675|Me hace sentir que no doy la talla y me desanimo.
+1676|Tal vez sea mejor no guardarlo.
+1677|Pensé en dárselo a algún highlander de la delegación,
+1678|pero creo que tú te lo mereces más. Siempre has sido muy buena conmigo.
+1679|Por favor, ¿lo aceptas? ¿Por mí?
+1680|Está bien, señorita Maree. Si estás segura de verdad. Gracias.
+1682|Oye, este... antes de partir de viaje, tengo que preguntarte algo, @n0.
+1683|¿Cuál es el deseo que quieres que se cumpla?
+1684|...Ah. O sea que quieres curar a tu amiga @n1. Está enferma, ¿no?
+1685|Entonces hay que hallar rápido esas cinco [gemas], o si no... Oh.
+1686|Este... perdón por sacar el tema. Pero tenía que saberlo.
+1687|Si no, no sentiría que de verdad estamos juntos en esto... ¿me entiendes?
+1688|...¡En fin! Haré lo que sea para ayudarte a hallar las gemas.
+1689|Espera, espera, ¿puedo preguntarte UNA cosa más?
+1690|¿Cómo es @n1?
+1691|¿Eh? ¿Se parece mucho a mí? ¿Qué quieres decir?
+1692|Las dos son mandonas
+1693|Las dos son algo lindas
+1694|¡¿M-M-MANDONA?! ¡Yo NO soy mandona!
+1695|¡Vuelve aquí! ¡Exijo una explicación!
+1696|¿D-de verdad? ¡Ay, no juegues, @n0!
+1697|...¡Ay! ¡Perdón! ¡No te me mueras antes de que empiece la aventura!
+1698|Para depuración
+1699|¡Ya llegamos a [Lanka]!
+1700|Esa de ahí es mi casa.
+1701|¿Ves el letrero con la cama? Es el emblema de las posadas.
+1702|¡Ven, vamos!
+1703|Esto es una armería. Equípate con lo mejor y tendrás un buen final.
+1704|Esto es una armería. ¿Qué mejor momento para comprar espada y escudo?
+1705|Esta es la armería de Lanka. ¿Viste la espada y el escudo del letrero?
+1706|Como ya te imaginarás, aquí venden armas y armaduras.
+1707|Los Viajeros necesitan ese tipo de cosas, ¿no?
+1708|¿Vemos qué tienen a la venta?
+1709|...¿Eh? ¿No tienes dinero? ¿Y no sabes cómo ganarlo?
+1710|Ohh... Bueno, yo soy cazadora.
+1711|Les vendo carne y botín de batalla a los tenderos.
+1712|Quizá tú podrías hacer algo por el estilo:
+1713|matar monstruos y vender el botín a los tenderos.
+1714|Bienvenidos a mi tienda. Echen un vistazo.
+1715|¡Hola! ¿Cómo van esos accesorios?
+1716|Si tienes dudas sobre el oficio, quizá pueda ayudarte.
+1717|¿Necesitas algún consejo?
+1718|Sí, por favor
+1719|No, estamos bien
+1720|Cómo hacer accesorios
+1721|Cómo desarmarlos
+1722|Los materiales
+1723|Olvídalo
+1724|Muy bien. Repasemos cómo [hacer accesorios].
+1725|Antes de empezar, necesitas un [plano].
+1726|Luego tienes que juntar todos los [materiales] que pide el plano.
+1727|Cuando tengas todo, puedes hacer el accesorio. Fácil, ¿no?
+1728|Una última cosa:
+1729|todo tu esfuerzo será inútil si no equipas los accesorios que haces.
+1730|Es la única forma de liberar su poder.
+1731|Hay brazaletes que te dan fuerza o sabiduría, y anillos que evitan estados.
+1732|Así que no olvides equiparlos. ¿Sí?
+1733|Muy bien. Repasemos cómo [desarmar].
+1734|Si desarmas un accesorio, recuperas los [materiales] de los que está hecho.
+1735|Con esos materiales puedes hacer otros accesorios, ¿me sigues?
+1736|O sea, ¿viste que algunos materiales raros cuestan mucho de conseguir?
+1737|Puedes sacarlos de accesorios viejos que ya no usas y hacer otros nuevos.
+1738|Muy bien. Hablemos de los [materiales].
+1739|Después de todo, sin ellos no hay accesorios.
+1740|Los materiales suelen salir de los monstruos que derrotas.
+1741|Pero también puede haber en los cofres de las mazmorras.
+1742|¡Así que caza a esas bestias, junta materiales y haz una obra maestra!
+1743|Vuelve si tienes alguna duda.
+1744|¿Necesitas otro consejo?
+1745|Vaya, hola. ¿Puedo ayudarles?
+1746|...Ahh, así que quieren saber más sobre los [accesorios].
+1747|¡Sí, señor! Si tienes tiempo.
+1748|Claro. Pero ténganme paciencia. Cuando hablo del oficio me enrollo mucho.
+1749|Seguro que ya saben algo de [hacer accesorios] por lo que les contó Maree.
+1750|Así que, ¿empezamos por cómo [desarmarlos]?
+1751|Si desarman un accesorio, recuperan los [materiales] de los que está hecho.
+1752|Oh... ¡qué bien!
+1753|Sip. Todo depende de los [materiales].
+1754|Y hablando de eso, quizá se pregunten de dónde sacarlos.
+1755|Por lo general, los materiales salen de los monstruos derrotados.
+1756|O sea, les pateamos el trasero a los monstruos y juntamos materiales.
+1757|¡Exacto!
+1758|Les voy a dar un pequeño kit para empezar, ya que son tan buenos alumnos.
+1761|¡Guau, gracias! Ojalá papá me regalara cosas por oír SUS sermones.
+1762|¡Ja, ja! ¿Listos para la próxima lección?
+1763|Les voy a contar algo sobre las ventajas de los accesorios.
+1764|Para empezar, no basta con hacerlos.
+1765|Tienen que equipar los accesorios que hagan, o no servirán de nada.
+1766|Pero una vez equipados, hacen toda clase de maravillas.
+1767|Los accesorios pueden darles una gran ventaja en combate.
+1768|¿Ven lo importantes que son?
+1769|¡Claro que sí! ¡Qué ganas de hacer uno!
+1770|¡Así se habla! Seguro que harán algo fantástico.
+1771|Bueno, los dejo trabajar. Avísenme si necesitan consejos.
+1772|¡Gracias! Quizá te tomemos la palabra.
+1773|Se añadió [Artesanía] al menú [Otros].
+1774|Elige el comando [Artesanía] para [hacer] y [desarmar accesorios].
+1775|El negocio de los accesorios nunca ha sido tan grande en Visión.
+1776|Con tanta demanda de artesanos, mi oficio se ha vuelto muy popular.
+1777|Para depuración
+1778|La cena todavía no está lista. ¡La paciencia es una virtud!
+1779|Lanka prospera como capital de Bog.
+1780|¡Por todos los bigotes! ¡Son highlanders! ¡Cómo ha crecido mi hija!
+1781|Por favor, Yuno, solo promete que no te pondrás en peligro.
+1782|¡Guau, guau!
+1783|Yuno, cielo, la cena aún no está. ¿Por qué no le muestras el pueblo a @n0?
+1784|¿O prefieren descansar?
+1785|Descansar
+1786|¿Quieres guardar también la partida?
+1787|Yuno, atiende bien a @n0 hasta que tu madre termine la cena.
+1788|¿Quieren pasar la noche? Claro que a ustedes no les cobraríamos.
+1789|Vengan a descansar cuando estén cansados. La puerta siempre está abierta.
+1790|Pasar la noche
+1791|Vengan a dormir si están agotados. La puerta siempre está abierta.
+1792|¡Guau, guau! ¡Arf!
+1793|¡Je, je! Yo también te extrañé, Sotark.
+1794|¡Yuno! ¡Estás bien!
+1795|¡Estábamos preocupadísimos!
+1796|Perdón, mamá, papá. Tuve que adentrarme en el bosque para hallar presas...
+1797|y mientras estaba ahí, una jauría de lobos barrena me quiso atacar.
+1798|¡Creí que estaba perdida! ¡Pero llegó @n0 y me salvó el pellejo!
+1799|¡Vaya! Parece que te debemos las gracias, jovencito.
+1800|En cuanto a ti, señorita: la próxima vez lleva a Sotark, como te pedimos.
+1801|¡Tienes suerte de que @n0 estuviera ahí! Gracias a la Diosa...
+1802|Está bien, papá. Ya te oí. Pero ¡¿adivina qué?!
+1803|...¿Qué, cielo? ¿Por qué tanto alboroto?
+1804|Agárrense bien... ¡@n0... es un Viajero!
+1805|¿Un V-V-Viajero? ¡Bromeas!
+1806|Un Viajero... ¡Espera, entonces vas camino a la torre de la Diosa!
+1807|¿Cuál es tu deseo? ¡Oh, qué cosa más espléndida! ¡Yujuuu, un VIAJERO!
+1808|¡Cariño, cálmate! ¡Lo estás asustando! ¡Me estás asustando a MÍ!
+1809|Y deja de acribillarlo a preguntas.
+1810|Mamá, ¿@n0 puede dormir aquí? Para darle las gracias.
+1811|¡Pues claro que sí! ¡Le salvó la vida a mi hija!
+1812|Muy bien. Esta noche tendré que preparar algo muy especial.
+1813|Yuno, sé buena y muéstrale el pueblo a @n0 mientras hago la cena.
+1814|Sí, mamá.
+1815|¡Bueno, @n0, sígueme! Te daré el gran recorrido.
+1816|...¡Vaya, vaya! ¡Es asombroso!
+1817|¡Sí! ¿Pueden creerlo? ¡Un niño flacucho contra una jauría entera de lobos!
+1818|¡Ji, ji! Me parece que a mi hija le gustas un poquito, @n0.
+1819|¡M-M-M-Mamá! ¡Shh, qué vergüenza! Yo solo... Él solo...
+1820|Ohh, miren cómo se sonroja.
+1821|¡Ja, ja! ¿Te acuerdas, cariño? Así éramos nosotros de jóvenes.
+1822|¡Arrrgh! Perdón, @n0. Mis padres son un peligro social.
+1823|¡Ejem! @n0...
+1824|Como acabas de llegar a Visión, supongo que todavía no tienes planes, ¿no?
+1825|¿Puedo sugerirte que vayas a [Lyris]? No queda lejos.
+1826|Pasa tanta gente que quizá alguien sepa cómo llegar a la torre de la Diosa.
+1827|Lyris, ¿eh? Siempre quise ir ahí.
+1828|Bueno... es mi oportunidad. ¡Me voy de viaje con @n0!
+1829|¡Un momento, señorita! ¡Nada de eso!
+1830|Ya lo decidí y no pueden detenerme. ¡Me voy con él!
+1831|¡No, no te vas! Cariño, díselo a tu hija.
+1832|...Ve, si quieres.
+1833|...¿De verdad? ¿Me dejas?
+1834|¡N-no me refería a que le dijeras ESO!
+1835|Ayn, ¿quiénes somos para cuestionar al destino?
+1836|¿Sabías, Yuno, que hace mucho tu abuelo viajó con un Viajero?
+1837|Fue antes de que naciera mi padre, pero el abuelo siempre le decía:
+1838|"Si algún día encuentras a un Viajero, déjalo todo si hace falta y ve con él,
+1839|porque lo que ganarás con eso no te lo podrá dar nadie más".
+1840|Así que ve, Yuno. Haz ese viaje y deja que te cambie la vida.
+1841|¡Gracias, papá!
+1842|...Bueno... contra eso no puedo competir... así que ve, Yuno. Tienes mi bendición.
+1843|Claro que todo depende de lo que diga @n0.
+1844|¿Qué dices, muchacho? ¿Puede nuestra hija viajar contigo?
+1845|¡Por supuesto!
+1846|¿Por qué yo...?
+1847|¡Yupi! ¡Gracias, gracias, muchísimas gracias, @n0!
+1848|¿"Por qué yo"? ¡Ohh! Ya entiendo: "¡Por qué tendré yo tanta suerte!"
+1849|Menos mal que sé leer a la gente.
+1850|¡Ji, ji! Ay, Yuno.
+1851|Ja, ja, ja. Bueno, duerman bien esta noche. ¡Mañana parten!
+1852|Hasta pronto, mamá. ¡Adiós, papá!
+1853|Espera, Yuno. Antes de que te vayas, tengo que darte algo.
+1854|Es una reliquia familiar: un [amuleto de la suerte] que tu abuelo usó en sus viajes.
+1855|Llévalo siempre contigo.
+1856|...Lo haré.
+1858|Cuídate mucho.
+1859|Cuida a mi hija, @n0.
+1860|Crucen el [Río Grandera] y vayan al oeste para llegar a [Lyris].
+1861|¡Rezaremos para que tu deseo se cumpla!

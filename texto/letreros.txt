@@ -1,0 +1,24 @@
+# Letreros dibujados de combate: inglés|español|x0 y0 x1 y1 (zona de la imagen de 256x256 que ocupa)
+Up!|¡Sube!|29 0 73 23
+Down!|¡Baja!|80 0 137 23
+Atk|ATQ|30 23 80 48
+Agl|Agi|30 48 74 72
+Wis|Sab|85 48 130 72
+Bound|Atado|80 75 137 95
+Poisoned|Veneno|34 97 130 119
+Paralyzed|Parálisis|39 121 121 144
+Confused|Confusión|34 144 126 167
+Oblivious|Olvido|34 168 126 191
+Isolated|Aislado|38 192 130 214
+Bravery|Valentía|25 236 106 256
+BLESSING|BENDICIÓN|147 1 233 22
+REFLECT!|¡REFLEJO!|147 27 242 47
+TRIBAL|¡EFICAZ!|155 48 236 71
+WEAKNESS|DEBILIDAD|143 73 242 96
+CRITICAL!!|¡¡CRÍTICO!!|140 96 244 119
+Cancel|Cancelar|158 122 219 143
+Reset|Reinicio|162 145 220 167
+CRAZED!|¡FURIA!|147 168 240 192
+Blocked|Bloqueo|152 192 236 215
+EX Damage!|¡Daño EX!|140 216 246 240
+Boost|Extra|166 240 219 256

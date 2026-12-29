@@ -1,0 +1,304 @@
+6337|¡Rayos! ¡Nos frustraron otra vez!
+6338|Bandido Acuano Ned
+6339|Creo que me doblé la cola...
+6340|Bandida Felina Ashlee
+6341|¡Por favor! ¿Es que ninguno de ustedes sabe hacer na' bien?
+6342|¡Ustedes dos son unos inútiles!
+6343|¡¿Nosotros dos?!
+6344|¡Ustedes dos perdieron antes!
+6345|¡Ay, cállense! ¡Miren quiénes hablan!
+6346|¡Sí! Para que lo sepan...
+6347|T-trillizos...
+6348|Wataru... me estoy mareando...
+6349|¡Quietos todos!
+6350|Mis hombres les apuntan con sus ballestas desde el risco.
+6351|Les sugiero que no hagan ninguna tontería.
+6352|¡Los C-Caballeros de Stengel!
+6353|Bandidos
+6354|Je, je... Creo que se acabó la fiesta.
+6355|Un trabajo espléndido, todos.
+6356|Pueden volver a la frontera. Nosotros nos ocuparemos del resto.
+6357|Yuno y los demás los esperan con mucha impaciencia.
+6358|Llévenselos.
+6359|¡Señor!
+6360|Caballeros de Stengel
+6361|¡Oigo algo!
+6362|¡CHIIIIIII!
+6363|Hormigas Monstruo
+6364|Uf... uf...
+6365|¡Ya vamos!
+6366|¿Vienen... de Lyris?
+6367|¡Sí, señora! ¿Ve este anillo?
+6368|Un anillo de dragón ígneo... Ya era hora.
+6369|Me imagino las que les hizo pasar Kyte para aprobar el examen.
+6370|Ohh...
+6371|¿Saben? No llegó ni un solo recluta de Lyris.
+6372|Le dije a Kyte que yo podía entrenar a los novatos en el trabajo,
+6373|pero es demasiado estricto y no aprueba a nadie hasta quedar satisfecho.
+6374|En parte por eso estaba aquí sin refuerzos y a punto de morir.
+6375|Ese lento me debe una ronda en la taberna.
+6376|¿Qué pasa?
+6377|El Jefe Kyte murió en combate...
+6378|¿Qué?
+6379|Oh... Así que fue eso.
+6380|Si hubiéramos llegado un poquito antes...
+6381|Deberían estar orgullosos de haberlo vengado.
+6382|Pero...
+6383|Hicieron todo lo que pudieron. No tienen que torturarse.
+6384|Pero... ¿no está enojada?
+6385|Quien se queda en el pasado cava su propia tumba.
+6386|Mira siempre al futuro, sin importar qué te depare el destino.
+6387|Y a los muertos, mantén vivo su recuerdo en tu corazón.
+6388|No hay mejor forma de hacerles justicia.
+6389|...¿Cómo te llamabas?
+6390|¡Y-Yuno! Me llamo Yuno.
+6391|¿Entendido, Yuno?
+6392|¡S-sí, señora!
+6393|Yo soy Sogreth. Y este es @n0.
+6394|Cecilia está muerta de preocupación. ¿No debería ir a verla?
+6395|Lo siento, pero aún tengo trabajo. ¿Me ayudarán?
+6396|¡Señora, sí, señora!
+6397|A mis hombres se los tragó la arena. Iba a rescatarlos...
+6398|pero ya vieron cómo me fue. Me vendría bien una mano.
+6399|¿Estás escuchando, Yuno?
+6400|¡Señora, sí, señora, sí!
+6401|¡Eeeh... señora, sí, señora, sí, señora, y así hasta el infinito!
+6402|Es decir... claro.
+6403|Parece que estas ruinas se conectan con la colonia emmet.
+6404|Esas alimañas guardan presas vivas en su nido para darles a sus larvas.
+6405|Mis hombres quizá estén ahí... y espero que sin digerir.
+6406|¡Meladee se une a tu grupo! Ya puedes cambiar de miembros en combate.
+6407|¡Warth, Lloyd, Pramm!
+6408|¡Qué heridas más espantosas!
+6409|Unnh... ¿Jefa?
+6410|Perdón por no llegar antes. Me necesitaban y les fallé...
+6411|No diga... tonterías... Solo estábamos... durmiendo la siesta.
+6412|Mrmm...
+6413|Agh... Perdón, Jefa. Esta vez sí que la embarramos.
+6414|No te preocupes. Los voy a sacar de aquí.
+6415|...No va a ser tan fácil.
+6416|¡¿Q-qué?!
+6417|¡SCRIIIJAAAA!
+6418|Chillido Desconocido
+6419|...Ya está aquí.
+6420|Oiga, Jefa Meladee... ¿Qué es ese ruido?
+6421|Emmestina. La reina de los emmets.
+6422|¡Highlanders novicios @n0, Yuno y Sogreth!
+6423|Como jefa, les ordeno que saquen de aquí a Warth, Lloyd y Pramm.
+6424|Yo cubriré la retaguardia.
+6425|Je. En ese caso, renuncio a ser highlander.
+6426|Ya no necesito mi brazal. No cuenten conmigo.
+6427|Conmigo tampoco.
+6428|Conmigo menos.
+6429|¡Ya somos seis que renuncian!
+6430|Tercos necios.
+6431|Perdón, señora. No nos vamos mientras quede trabajo por hacer.
+6432|"Mira siempre al futuro", ¿recuerda? ¡Nada de sacrificios heroicos!
+6433|Además, ahora mismo usted no es la jefa.
+6434|¡Tarán! Mire lo que recogimos en el desierto.
+6435|Je... Mi brazal. Ahí me atraparon.
+6436|¡Muy bien! Olviden quién es la jefa y quién el novato.
+6437|¡Tomen sus armas y ábranse paso a través de esa cosa!
+6438|Emmestina
+6439|¡Vamos, cara de hormiga! ¡Ven acá!
+6440|¡Guau! ¿Desde cuándo es tan ruda? ¡Qué genial!
+6441|...Je.
+6442|Jo, jo...
+6443|¡Ji, ji, ji!
+6444|¡Bua, ja, ja, ja, ja, ja!
+6445|Todos
+6446|Ja, ja, ja... ahh.
+6447|Nunca pensé que de verdad podríamos con esa bestia.
+6448|Esa emmet era dura de pelar.
+6449|No tanto como la Jefa Meladee.
+6450|¡Ella es la más dura de todas!
+6451|Olviden lo de "Jefa", díganme Meladee. Y ustedes tampoco están nada mal.
+6452|¿Qué es esa luz?
+6453|¡@n0, una gema!
+6454|Has hecho bien en liberarme, Viajero.
+6455|Gema del Sabio
+6456|Soy el espíritu de la autonomía, señor del tiempo y el espacio.
+6457|¡Alza en alto tu espada, Viajero!
+6458|Cof, cof... ¿Qué son estos vapores?
+6459|No podría asegurarlo sin un análisis químico,
+6460|pero sin duda este gas es la causa y/o el origen de la furia de los monstruos.
+6461|Es un estimulante. Los magos lo usamos en nuestras pruebas.
+6462|Vean, como prueba... ¡yah!
+6463|hasta yo empiezo a... ¡uah!
+6464|enfurecerme y/o alterarme... ¡zahhh!
+6465|¿Quieres dejarte de payasadas?
+6466|¡Ayúdenme a destruir estas estatuas o... o los destruyo a USTEDES! ¡¿Eso quieren?!
+6467|¡M-Meladee! Cálmate...
+6468|Ay, cielos. Este gas, ¡yah!, es sumamente soluble en agua, ¡joh!
+6469|¡Y esos dos demonios habrán recibido una buena dosis también! ¡Ra, ra, ra!
+6470|Meladee... retiro lo dicho. ¡Descálmate! ¡Descálmate! Des... ¡GRAAARRR!
+6471|¡MÁTENLOOOOOS!
+6472|¡PULVERÍCENLOOOOS!
+6473|¿Están todos bien?
+6474|¡FSSSSSSS!
+6475|¡¿Q-qué?!
+6476|¡KUUUUUUTZ!
+6477|Voz de Meladee
+6478|¡MEEE-LAAA-DIII!
+6479|Voz de Kutz
+6480|¡RA, RA, RA!
+6481|Voz de Ropple
+6482|¡GRAAARRR!
+6483|Voz de Sogreth
+6484|¡F-f-fantasmas! ¡Rápido! ¡Rompan todas las estatuas de bronce!
+6485|Unnh, ¿de quién...
+6486|...fue la idea... uf...
+6487|...de... uf...
+6488|...esas... cosas?
+6489|Solo un mago erudito y/o de alto rango pudo invocar un gas así.
+6490|Que dejaran aquí las estatuas a propósito merece una investigación.
+6491|Lo que me recuerda, @n0, que eres un Viajero y/o persona del llamado...
+6492|"mundo real", ¿correcto? No vale la pena ocultarlo. Lo sé.
+6493|Ustedes los magos... uf... Se creen tan listos...
+6494|¡Qué mejor objeto de estudio que un auténtico Viajero!
+6495|Por suerte para ti, he decidido unirme a tu misión... al menos hasta que me aburra.
+6496|¡Epa, amiguito! ¿Quién te crees que eres pa' dar órdenes...?
+6497|Sí. Para eso ya tenemos a Yuno.
+6498|¡¿Qué?! ¡No me comparen con este enano mandón!
+6499|Oh, ¿y qué más da?
+6500|Es claro que es un mago con talento. Nos vendría bien de nuestro lado.
+6501|Sí, desde luego que sí.
+6502|Bueno, volvamos a Gasara. No sacaremos nada bueno de quedarnos aquí abajo.
+6503|Epa, ¿qué es ese ruido?
+6504|Parece que construyeron esto... para que algo no entrara. O no saliera.
+6505|Una barrera mágica... Interesante, muy interesante.
+6506|¡Debemos romperla en nombre del conocimiento!
+6507|Sogreth.
+6508|...Voy.
+6509|¡Ah! ¿Qué haces...? Oh, pero... pero... ¡el conocimiento!
+6510|¡Exijo que me sueltes de inmediato y/o AAAAAH!
+6511|¿Eh? ¿Nos vamos?
+6512|Ay. Pero yo también quería ver qué hay ahí detrás...
+6513|¡CHAAARRRGAAAHHH!
+6514|Tal como esperaba y/o preveía, la barrera tapaba un portal a la Oscuridad.
+6515|Pero antes de entrar habrá que acabar con todas las alimañas del camino...
+6516|No lo querría de otro modo. ¡Todos en guardia!
+6517|¡Ahí viene el segundo asalto!
+6518|¡Sigan adelante!
+6519|Parece que los demonios llevaban algo...
+6521|Tras este portal...
+6522|...está la Oscuridad.
+6523|¿Qué habrá sido de Rei?
+6524|¿Ese triste y/o lamentable infeliz?
+6525|El Rey Demonio se aprovechó de sus debilidades.
+6526|Quizá el Dr. Baksan tenía razón. La diferencia entre él y nosotros era simple.
+6527|Él no tenía nada en qué creer...
+6528|Pero nosotros teníamos a nuestros amigos.
+6529|...¡Sip!
+6530|¡Tenemos cuentas pendientes!
+6531|¡A la Oscuridad!
+6532|¿Saben? Debo admitir que me siento mejor.
+6533|Basura como esta merece morir... con dolor.
+6534|Y me doy cuenta de lo feliz que me hace... y da un poco de miedo.
+6535|Pero te entiendo.
+6536|Quiero que mueran peor que el Jefe Kyte o que la gente de Paulta...
+6537|No puedo evitarlo.
+6538|Quizá el Dr. Baksan tenía razón. No éramos tan distintos de Rei.
+6539|Salvo que él no tenía nada en qué creer...
+6540|Nosotros teníamos a nuestros amigos.
+6541|La soledad es terrible. Sin Sasha, yo podría haber acabado como él...
+6542|como un asesino.
+6543|Vayamos a purificar nuestros corazones, entonces.
+6544|...¡Sí!
+6545|...¡Y qué si estoy muerta de miedo, je, je!
+6546|¡Vamos, @n0! ¡Es hora de enfrentar la Oscuridad, y la que llevamos dentro!
+6547|Veo que tú y tus amigos han vuelto sanos y salvos, @n0.
+6548|¿Completaste el Azote Demoníaco?
+6549|Véalo usted mismo. Gracias a él pudimos vencer al Rey Demonio.
+6550|Pero hay algo que nos inquieta.
+6551|Ah, sí. Me lo imagino.
+6552|¿Se te abrió el camino a la Torre del Destino?
+6553|No, señor. Los indicios de tal suceso son cero y/o nulos.
+6554|Tal como temía.
+6555|@n0... puede que ni siquiera seas un Viajero.
+6556|¡¿Q-q-QUÉ?!
+6557|¿Qué diablos significa eso de que "no es un Viajero"?
+6558|Es cierto que las palabras del Rey Demonio nos inquietaban, ¡pero aun así!
+6559|¡Qué revelación más reprensible y/o imprudente a estas alturas, señor Guía!
+6560|Por lo general...
+6561|cuando un Viajero reúne las cinco gemas, se abre el camino a la Torre del Destino
+6562|y puede ir a ver a la Diosa sin contratiempos.
+6563|Pero, aun con las gemas en la mano, ni a ti ni a Rei se les mostró el camino.
+6564|¿Y por qué? Solo hay una respuesta posible.
+6565|¡Que ustedes no son Viajeros!
+6566|Entonces... entonces el deseo de @n0...
+6567|¿No se cumplirá?
+6568|...Correcto.
+6569|Pero... pero... ¡entonces @n0 pasó por todo esto para nada!
+6570|¡Si fue la Diosa quien lo trajo a Visión!
+6571|¡¿Es una mentirosa?! ¡¿Solo usó a @n0 para vencer al Rey Demonio?!
+6572|Cálmate, Yuno...
+6573|Señor Guía, ¿conoce algún modo de averiguar la verdad?
+6574|Si los demonios descubren que @n0 no es un Viajero,
+6575|sin duda redoblarán sus fuerzas...
+6576|y entonces será el fin de Visión.
+6577|Hay un modo.
+6578|Otro camino a la Torre del Destino.
+6579|Debes viajar hasta la Diosa y preguntárselo en persona.
+6580|Bueno, ¿y dónde está ese camino?
+6581|En Dela Rubesi.
+6582|¡Dela Rubesi está en una meseta helada en medio del continente!
+6583|Ese camino es más duro que todos los que hemos recorrido.
+6584|¿Y qué? No me digan que se van a echar atrás ahora.
+6585|Déjenme preguntarles algo.
+6586|Si la Diosa solo hubiera estado usando a @n0... ¿qué harían?
+6587|Matarla.
+6588|Si esa fuera la verdad.
+6589|¡Cáspita!
+6590|Primero el Rey Demonio...
+6591|¿y ahora alzarían sus armas contra la mismísima Diosa?
+6592|Todo por un amigo... ¿Se dan cuenta de lo que dicen?
+6593|Claro que sí.
+6594|Cuando nuestros amigos sufren, nosotros también.
+6595|Si nos creó la Diosa del Destino, quizá sea para luchar contra el dolor.
+6596|@n0 arriesgó su vida para salvar Visión.
+6597|No hay nada que yo no haría a cambio.
+6598|@n0... Has hecho unos amigos de verdad maravillosos...
+6599|amigos que por ti se enfrentarían a una Diosa sin temor.
+6600|Pase lo que pase, sigue el camino y recuerda en qué palabras puedes confiar...
+6601|¡Alto, amigos! Percibo una cierta y/o certificable oleada de magia...
+6602|Tienes razón...
+6603|Sip, algo se siente fuera de lo común...
+6604|¿De qué hablan? ¡Yo no siento nada!
+6605|¿Esas orejas son solo de adorno?
+6606|Ah, sí... Se me olvidó que las tenía.
+6607|Mmm... Ajá... Mmm... ¡Ajajá!
+6608|¡Oigo un murmullo! Como si alguien recitara un hechizo.
+6609|No necesito un análisis para reconocer el magihumo. Eso contamina la lluvia.
+6610|Y además, quien lanza el hechizo es un mago de cierto calibre. ¿Pero quién?
+6611|¡Déjenmelo a mí!
+6612|¡Espera, Yuno!
+6613|¡Quieto! ¡Quieto o disparo!
+6614|Este... ¡queda arrestado por contaminar la lluvia! Tiene derecho a guardar...
+6615|¡Ahh!
+6616|tE aDVERTÍ qUE nO tE mETIERAS...
+6617|aHORA cUMPLIRÉ mI aMENAZA.
+6618|Unngh... ¡ack!
+6619|¡Hablas... hablas igual que Rei!
+6620|Entonces lo del lago subterráneo, Paulta, la lluvia... ¡todo fue obra tuya!
+6621|...Esta aparición debe de ser el "familiar" de Rei.
+6622|O sea que el hechicero debe de estar ocupado en otra parte.
+6623|Suelta a Yuno.
+6624|¡a vER sI mE mOLESTAS cUANDO lES cORTE lA cABEZA a tUS mASCOTAS!
+6625|Dije que la SUELTES. ...¿Estás sordo, mocoso?
+6626|lA vOY a sOLTAR... ¡dESPUÉS dE aRRANCARLE lA cABEZA!
+6627|Agh... urg...
+6628|¡¿qUÉ?!
+6629|Cof, cof...
+6630|¡Ahora!
+6631|¿Están bien?
+6632|...¡¿Leynart?!
+6633|¿Teniente? Pero ¿qué hace...?
+6634|Lo explicaré después. Ahora debemos acabar con este monstruo.
+6635|¿oTRA mASCOTA? ¿dÓNDE lAS gUARDAS? nO pUEDO mATAR aMIGOS tUYOS tODO eL dÍA.
+6636|¡Mocoso insolente! Te enseñaré modales a golpes.
+6637|¡Prepárate a morir, monstruo!
+6638|Veo que tenemos un enemigo común.
+6639|Permítanme unir mis fuerzas a las suyas.
+6640|¡Muy agradecido!
+6641|Recuerda elegir tu formación de combate.

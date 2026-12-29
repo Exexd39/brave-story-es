@@ -1,0 +1,36 @@
+93|Parece una rana. ¡Cómo me gustan sus burbujas!
+156|Un véspido más fuerte. Adora el néctar.
+166|¿Hormiga soldado? Me da escalofríos. Usa lanza.
+191|Una hormiga león. Le encanta comer emmets.
+283|Una bestia de muchas cabezas. Fue la que mató a Kyte.
+297|Parece mandrágora. Es peligrosa si se enoja.
+317|¡Estatua viva! Hay una galaxia en su cara.
+332|Espíritu vengativo. ¿Qué hay tras la máscara? *brr*
+391|Plano de EXP 1
+542|Plano de EXP 2
+729|Lo usan los astrónomos de Lourdes.
+846|Llama a guardianes. Sube el ataque de cada aliado.
+1190|Cura del todo al grupo (HP/BP/K.O.). Solo en mapa.
+1188|Cura del todo al grupo (HP/K.O.). Solo en mapa.
+1192|Cura en parte al grupo (HP/K.O.). Solo en mapa.
+1208|Arte de bateador. Alcance medio a ambos lados.
+1224|Hechiza a uno, que lo olvida todo. Causa olvido.
+1232|Onda de choque. Alcance medio a ambos lados.
+1234|Desata un vendaval. Alcance corto a la izquierda.
+1244|Hace temblar todo. Alcance largo a ambos lados.
+1218|Alcance largo a ambos lados.
+1250|Una onda cortante. Alcance corto a la derecha.
+1258|Estocada veloz. Atacas primero. Ideal en espectros.
+1262|Desata un tornado. Alcance corto a la izquierda.
+1268|Arte mortal. Alcance largo a ambos lados.
+1284|Estallido de luz. Alcance medio a ambos lados.
+1302|Corte de vacío. Alcance corto a la derecha.
+1304|Latigazo veloz. Alcance largo a ambos lados.
+1324|Daño de fuego. Alcance medio a la derecha.
+1330|Daño de agua. Alcance medio a ambos lados.
+1336|Daño de viento. Alcance medio a la izquierda.
+1342|Daño de rayo. Alcance medio a ambos lados.
+1376|Mirada paralizante. Alcance largo a ambos lados.
+1611|El amuleto que usaba el abuelo de Yuno en sus viajes.
+1739|Un arco largo cuyas flechas atraviesan todo.
+1767|Lo usan los astrónomos de Lourdes.

@@ -1,0 +1,637 @@
+339|¡Ajá! ¡Huelo a golguero! ¡Exijo una avipelea de inmediato!
+340|Perdí... Ten, toma esto como prueba de tu victoria.
+341|¡La próxima vez, Tumtum y sus tumtitos ganarán seguro!
+342|Uuh... Perdí. Serás fuerte, @n0, ¡pero juro que la próxima vez gano yo!
+343|¡Gané! Vuelve a retarme algún día.
+344|¿No quieres pelear conmigo? Tumtum y sus tumtitos se ponen tristes...
+345|Si no tienes golgueros, no juego contigo. ¡Pero vuelve cuando tengas!
+350|La puerta no cede. Un enredo de lianas la cubre y la mantiene cerrada.
+354|Un denso enredo de lianas bloquea la escalera.
+355|Este... Este lugar da un poco de miedo, je, je, je...
+356|¿Qué pasa? ¿Te arrepientes de ir adelante?
+357|@n0, ve tú primero. Alguien tiene que cubrirte la espalda, je, je...
+358|Bueno, aquí estamos. Pero ¿dónde está Rei?
+359|Debe de andar escondido por alguna parte.
+360|Quizá su charla con el Padre Diamon tenía una pista. Pensémoslo por el camino.
+361|Ves un botón.
+362|¿Pulsarlo?
+363|¿Dejarlo como estaba?
+368|No puedes llevar más [Piedras de Viento].
+373|Una extraña fuerza envuelve a @n0.
+374|¡Tu [Red Mejorada] se transforma en la [Red Feérica Muramasa]!
+375|Aquí hay una especie de botón.
+376|...¿Oyeron? Parece que algo se movió por ahí.
+387|¿Qué es esto? ¡Tienes un golguero! ¡Eso casi nos hace hermanos!
+388|¡Toma esto, hermano, como prueba de tu conquista!
+389|La próxima te tocará perder a ti. ¡De día o de noche, estaré listo!
+390|¡Ganas! ¡Pero ya verás mi verdadero poder! ¡De día o de noche, estaré listo!
+391|¡Ja! ¡No estoy nada oxidado! ¡Ven de día o de noche, estaré listo!
+392|¡¿Qué?! ¡Vaya hermano que eres!
+393|¡¿No tienes golgueros?! ¡Entonces no eres mi hermano! ¡Vete, sin-pájaros!
+402|¡Sientes un aura tremenda!
+403|¡Mi... mi amuleto de la suerte!
+404|Hay un gran espejo aquí. En su reflejo, esta sala gris se ve aún más gris.
+407|Oye, niño... Lindos pájaros tienes ahí. ¡Rétame!
+408|Argh... ¡qué fuerte! Creo que te has ganado el derecho a llevar esto.
+409|...Pero la próxima vez no perderé. Que lo sepas.
+410|¡Otra vez perdí! Vuelve pronto. La próxima vas a caer...
+411|Una victoria predecible. Vuelve cuando quieras.
+412|Jugaré contigo hasta que te canses.
+413|Oh... ¿huyes? Eres más cobarde de lo que pensaba.
+414|Oh, oh... No tienes ningún golguero. Ve a atrapar unos cuantos.
+418|¿Buscar en el montón de hojas?
+419|Encuentras algo escondido entre las hojas.
+421|No ves nada más.
+422|¡Rablin a la vista!
+423|¡Quizá sea uno de los que robaron la [Olla de la Suerte]! ¡A por él!
+424|No la tenía...
+425|El viejito dijo que eran tres rablins.
+426|Sigamos buscando.
+427|¡Ajá! ¡Ahí hay otro!
+428|¡Esta vez son VARIOS rablins! ¡Quizá tengan la [Olla de la Suerte]!
+429|¡Démosles una paliza!
+430|Aaah, nada de la olla todavía. ¿Dónde estará?
+431|Esta guarida es grande.
+432|¡Uh, uh, uh! ¡Miren, tres rablins!
+433|TIENEN que ser los culpables.
+434|Seguro.
+435|Bueno, la tercera es la vencida. ¡Les pegamos y vemos si la tienen!
+436|Muy bien.
+437|¡La tengo!
+438|Mira, @n0. Aquí está la [Olla de la Suerte].
+440|Oye, cuidado, no saltes con eso en las...
+441|¡Uy!
+442|¡Aaaaaah!
+443|Yuno...
+444|¡La [Olla de la Suerte] se rompió!
+445|Qué poca suerte...
+446|Ay... ¿Y ahora qué hacemos? Con lo que nos costó recuperarla...
+447|¡Ya... ya sé! ¡Diremos que la rompieron los rablins!
+448|¡Yuno!
+449|Ya sé... Pediré perdón...
+450|Yo solo quería ayudar. No lo puedo creer...
+457|¿Y dónde está ese [Imán de la Suerte]?
+458|¿Lo habrán vendido los bandidos antes de que los arrestáramos?
+459|Esperen, veo algo que brilla. ¿Será eso?
+460|Mmm, parece del tamaño justo.
+462|No veo más cristales... Vamos a preguntarle a Trison.
+464|Tu [Jaula] empieza a brillar...
+465|¡Reúne almas de pájaro! ¡Y así triunfarás en las peleas!
+466|¡Tu [Jaula] se transforma en la [Jaula Mejorada]!
+467|Ahora puedes llevar hasta 7 pájaros.
+474|La puerta debería abrirse ahora que tenemos la [Clave del Bosque].
+475|¡Ajá! Entremos.
+476|En la puerta hay un dibujo y las palabras: "Para entrar al bosque, cambia el té por ese".
+477|Con la [Clave de la Arena] deberíamos poder abrir esto.
+478|¡Ábrete, sésamo!
+479|¡Listo, a ver qué hay adentro!
+480|En la puerta hay un dibujo y las palabras: "Quita la arena de tus zuecos".
+481|La [Clave de la Nube] debería abrirnos esta puerta.
+482|¡Ves, se abrió! Vamos.
+483|En la puerta hay un dibujo y las palabras: "Despeja todas las nubes".
+484|¿Y esto qué es? ¿Algo escrito?
+485|Apenas alcanzo a leerlo:
+486|"Para entrar al bosque, cambia el té por ese".
+487|¿Y eso qué rayos quiere decir?
+488|A lo mejor es una clave. Hay que recordarla.
+489|¿Una puerta?
+490|Una puerta.
+491|¿Cerrada?
+492|Cerrada.
+493|¡Sogreth, deja de repetir todo lo que digo!
+494|¡Perdona por responderte!
+495|...Oh, miren esto. Hay algo escrito.
+496|¡Oye, es verdad! A ver...
+497|"Quita la arena de tus zuecos".
+498|Qué palabras tan misteriosas.
+499|Lástima que no tengamos a un experto en ruinas para que nos lo traduzca.
+500|La puerta no cede. Sigamos por ahora.
+501|Esta puerta nos cierra el paso... ¿Alguna idea?
+502|¡Oh! Miren, hay algo escrito.
+503|"Despeja todas las nubes". ¿Qué querrá decir?
+504|¿Será una clave? ¡Quizá haya que investigar más para poder entrar!
+505|Para un astrónomo esto es pan comido. ¿Dónde habrá un especialista?
+506|¡El cofre ataca y te toma por sorpresa!
+507|Avi... pelea...
+508|Yo... perdí... Toma. Prueba... de que ganaste...
+509|Ven a verme... otra vez... No perderé... dos veces...
+510|Yo... perdí... Pero no volveré... a perder...
+511|Yo... gané... Ven a verme... otra vez...
+512|Oh...
+513|Atrapa... unos golgueros...
+521|Fin del camino.
+522|Hay un agujero en el techo...
+523|y un emblema justo debajo del agujero.
+524|¡Y ADEMÁS una piedra muy sospechosa que sale de esa pared!
+525|Je, je...
+526|¿Mmm?
+527|¡Misterio resuelto!
+528|¡Pulsamos la piedra y la placa donde está @n0 nos saca de aquí!
+529|E-espera, Yuno. No tienes ninguna base para...
+530|¡Hiyah!
+531|¡Aaaaaah! ¡@n0!
+532|¡Maldición! Iba para el otro lado...
+533|¡Di mejor "metí la pata"! Santo cielo...
+534|No, no, tranquilos.
+535|Le escribí en la manga su nombre y su delegación por si se perdía.
+536|Claro, porque seguro que alguien lo encuentra ahí abajo y lo trae a casa.
+537|...
+538|¡¡¡@n0!!!
+539|Uuh... mmm...
+540|¡Santo cielo! ¡@n0, Yuno! ¿Están bien?
+541|¡Puaj! Siento que me comí un arenero, pero fuera de eso, bien.
+542|¿Y dónde estamos?
+543|En unas ruinas... parece.
+544|¿Entonces este es el lugar que Meladee investigaba?
+545|¿Quién sabe?
+546|Mi amuleto de la suerte no deja de brillar.
+547|Bueno, más vale que busquemos una salida.
+548|Por fin afuera.
+549|Aquí nos separamos.
+550|Lo siento, pero no puedo perder más tiempo contigo...
+551|No es que no lo agradezca.
+552|Si quieres que se cumpla ese deseo tuyo, sigue adelante y no lo pierdas de vista.
+553|Si no, acabarás como alguien que conozco.
+554|Mitsuru deja el grupo.
+555|¡¿@n0?! ¡Estás... estás vivo!
+556|¡Perdón, perdón, perdón!
+557|¡El que puso ahí esa piedra me usó! ¡Sabía que me moriría por pulsarla!
+558|Pero no estás enojado, ¿verdad? Claro que no.
+559|(Increíble. De verdad le escribió el nombre en la manga...)
+560|...Me alegra que volvieras entero, pero ya perdimos mucho tiempo. De prisa.
+561|¡Te reúnes con tus amigos!
+562|¿Mmm? ¿El desierto también te tragó a ti?
+563|Llegué aquí tras perder a mi caravana. ¿Necesitas algo?
+564|Desde que me tragó la arena, le he tomado cariño a este lugar...
+565|Creo que me voy a mudar aquí... ¡Oh! Hola. ¿Necesitas algo?
+566|Está bien. Cuídate.
+567|Muchas gracias.
+575|Pon la mano en ese pedestal.
+576|Ahora leemos juntos el conjuro que tiene escrito.
+577|"Agara bela nem. Rompe la piedra que nos cierra el paso y déjanos libres".
+578|¿Entendido?
+579|Agara bela mem...
+580|Agara bela nem...
+581|Agara bela mucho...
+582|Agara bela nam...
+583|¡Guaaah!
+584|¡Ungaah!
+585|Perfecto. Subamos.
+586|¡Una fuerza poderosa emana de la roca y te empuja hacia atrás!
+587|¿Estás despierto?
+588|Voz de Niño
+589|Quédate con la espada.
+590|Parece que igual no puedo usar tus gemas para juntar mis cinco.
+591|No sé por qué hay otro Viajero aparte de mí y de Wataru...
+592|Niño
+593|pero no me gusta.
+594|Soy Mitsuru. Y tú eres @n0, ¿no?
+595|¿Qué clase de bobo se escribe el nombre en la manga?
+596|En fin, saltémonos la parte en que preguntas qué hago aquí abajo.
+597|Lo que importa es que tú caíste en una trampa y yo solo... iba de paso.
+598|Sobra decir que estamos atrapados.
+599|Normalmente usaría magia para salir de aquí,
+600|pero alguien hechizó todo este piso para bloquear la magia de salto.
+601|Hay que trabajar en equipo para salir. ...Quisiera conocer al genio.
+602|¿Qué te parece esto? Te ayudaré a salir de aquí.
+603|Como yo no tengo opción, tú tampoco.
+604|¿Sin objeciones? Bien.
+605|¡Mitsuru se une a tu grupo como invitado!
+611|¡Puaj, puaj, puaj!
+612|¡¿Eres tonto?! ¡Dijiste mal el conjuro!
+613|¿Cómo pudiste equivocarte en algo tan fácil?
+614|Lo hiciste a propósito, ¿verdad?
+615|¡Oye! ¡¿No estabas prestando atención?!
+616|Ahora tenemos que volver a hacerlo...
+617|¡Hazlo bien la próxima vez!
+618|Oye, ¿te animas a una avipelea?
+619|¡No puedo creer que perdí! Acepta esto como prueba de que ganaste.
+620|No volveré a perder. ¡La próxima vez pienso ponerte en tu lugar!
+621|¡Perdí! Increíble. ¡A ver si peleamos otra vez pronto!
+622|Esta vez gané yo. Pero no te desanimes. A veces se gana y a veces se pierde.
+623|Aaah, con las ganas que tenía de pelear contigo.
+624|No podemos pelear si no tienes golgueros. Lo siento, niño.
+633|Guardaba esto para una emergencia. ¡Tómalo y jura que protegerás al jefe!
+634|Devuelves [Lomo].
+635|Agh... Siento no poder ayudarte yo mismo. ¡No me falles!
+636|Toma esto, niño.
+639|Devuelves [Ácido de Fuerza].
+640|Lo siento, no me quedan fuerzas para pelear... ¡Aplasta a esa bestia por mí!
+641|Usa esto. Es una medicina que te hará más ágil.
+644|Devuelves [Tónico de Rapidez].
+645|Buena suerte, pequeño Valiente.
+646|GRRRRRRRRR...
+647|¿Qué es ese ruido?
+648|Viene de más adentro. ¡De prisa!
+649|¡Es enorme!
+650|¿Esta cosa es Helldegard?
+651|¿Esta cosa es ELLA?
+652|Bueno, ya sabemos lo que hay que hacer...
+653|así que acabemos de una vez. No me gusta cómo ella... eso... me mira.
+654|¡Cuando quieran!
+655|Uf, con eso debería bastar. Volvamos a informar.
+656|¡Os reto a una avipelea sin dilación!
+657|¡Espléndido, a fe mía! ¡Preparaos a conocer a vuestro creador! ¡En guardia!
+658|He perdido. Aceptad esto, símbolo de vuestra noble victoria.
+659|Os ruego que volváis a lidiar conmigo. Buen viaje.
+660|¡Ay, maldigo mi propia desdicha! Os ruego que volváis a lidiar conmigo.
+661|Unas se ganan y otras se pierden. Ojalá os sonría la fortuna.
+662|Volved pronto a retarme.
+663|Ay, sin golgueros la avipelea no es más que un sueño que se desvanece.
+668|Una runarroca cierra el paso. Tiene dibujada una garra.
+669|La [Runarroca de Garra] empieza a brillar.
+670|¡Se abrió un nuevo camino!
+671|Una runarroca cierra el paso. Tiene dibujado un bandido.
+672|La [Runarroca de Bandido] empieza a brillar.
+673|Una runarroca cierra el paso. Tiene dibujado un emmet.
+674|La [Runarroca de Emmet] empieza a brillar.
+675|Qué roca tan extraña. Debe de ser una de las que nos contó Meladee.
+676|Mmm... Sí que tiene pinta de estar "hechizada".
+677|Ahh... por fin, gente que de verdad desea la paz de Visión...
+678|Voz Misteriosa
+679|La [runarroca] que llevan es la prueba de ello.
+680|¡¿Eh?! ¡¿Una voz?! ¡Alguien habla dentro de mi cabeza!
+681|Los tesoros que escondí en vida yacen ocultos en este bosque.
+682|Mucho he esperado a que viniera alguien digno de ellos.
+683|Romperé el hechizo.
+684|Y ahora, adelante, valientes...
+685|Parece que aprobamos. Sigamos, mientras estemos de buenas con él.
+686|¡Uh! ¡Qué emoción! ¡A ver qué encontramos, @n0!
+687|Mmm... Hasta a mí me da curiosidad. Sigamos adelante.
+688|¡¿Eh?! ¡¿Una voz?! ¡Alguien habla dentro de mi cabeza!
+689|Vaya, ¿qué rayos? ¿Quién cambió el paisaje?
+690|¿Cómo llegamos a este bosque?
+691|Esta es la [Foresta Morgana].
+692|Aparece en el desierto como un espejismo,
+693|e invita a entrar a los que pasan.
+694|Dicen los mercaderes que en sus senderos hay rocas hechizadas.
+695|Por más que uno intente moverlas, no ceden.
+696|¡Guau! ¿Cuándo se acabarán las maravillas?
+697|Mmm... Que @n0 decida si exploramos aquí o seguimos de largo.
+729|Una runarroca cierra el paso. Tiene dibujado un tentáculo.
+730|La [Runarroca Tentáculo] empieza a brillar.
+731|Una runarroca cierra el paso. Tiene dibujada una guadaña.
+732|La [Runarroca de Guadaña] empieza a brillar.
+733|Una runarroca cierra el paso. Tiene dibujado un mago.
+734|La [Runarroca de Mago] empieza a brillar.
+735|Una runarroca cierra el paso. Tiene dibujado un demonio.
+736|La [Runarroca Demoníaca] empieza a brillar.
+737|Tu [Jaula Mejorada] empieza a brillar...
+738|Si las peleas quieres dominar, ¡más amigos con plumas has de juntar!
+739|¡Tu [Jaula Mejorada] se transforma en la [Jaula Mágica]!
+740|Ahora puedes llevar hasta [diez pájaros].
+741|Oyes una voz que no sabes de dónde viene: "Primero, la [Jaula Mejorada]...".
+742|Una runarroca cierra el paso. Tiene dibujado un dragón.
+743|La [Runarroca de Dragón] empieza a brillar.
+744|Una runarroca cierra el paso. Tiene dibujado un cristal.
+745|La [Runarroca de Cristal] empieza a brillar.
+746|¿Tú eres el "[príncipe del reino de los insectos]"?
+747|El mismo. ¿Qué asuntos los traen ante el [Príncipe Insecto]?
+748|Aléjate de Lady Cecilia.
+749|¡Oh, cielos! Qué directo, qué franco, qué varonil...
+750|¡Pero me niego!
+751|¡¿Qué dijiste?! Oye, Lady Cecilia no te quiere cerca.
+752|¡Como highlander, no puedo permitir que la sigas acosando!
+753|Valientes palabras. Pero ella debería pensarlo mejor.
+754|Sin Emmestina ni Helldegard, ¡todo el reino de los insectos es mío!
+755|¡Debería sentirse honrada de que la elegí como mi novia!
+756|Eres un bicho. Le das asco. Capta la indirecta.
+757|¡¿Qué?! ¡¿Qué dijiste?! Mmm, tú también hablas de frente y sin rodeos.
+758|Qué rebeldía, qué audacia, qué agallas. ¡Me ENCANTA!
+759|¿Quieres ser mi novia?
+760|¡Primero muerta!
+761|¡Guaaaah! ¡Qué brutal sinceridad! ¡Me encanta!
+762|Ríndete de una vez.
+763|¡Oh! Hola, preciosa.
+764|¿Eh? Ay, yo no diría que soy "preciosa"...
+765|Eres un poco mayor para mí, pero servirás. ¡Cásate conmigo!
+766|Te voy a dar matrimonio...
+767|¡Te voy a dar mil pedazos de matrimonio, esperpento entomológico!
+768|¡A aplastar bichos, todos!
+769|¡¿Qué?! ¡¿Qué dijiste?!
+770|¡Bien! ¡Los destruiré a todos, entrometidos!
+771|Uf, uf... ¡Mocoso! ¡¿Tuviste suficiente?!
+772|Meladee sí que da miedo...
+773|¡A ver si así aprendes a hablarle a una dama!
+774|¿No nos fuimos del tema?
+775|¡Iiik! ¡Las chicas ankha dan miedo!
+776|¡Mejor busco novia solo en el reino de los insectos!
+777|Bueno, eso fue... raro.
+778|Al menos dejará de acosar a Cecilia.
+779|Bien, volvamos a informar.
+785|¡Ejem! ¿Te gustaría una avipelea?
+786|¡Ejem! ¡Toma esto! Prueba de que ganaste.
+787|¡Ejem! Espero que estés contento.
+788|¡Ejem! Perdí... Qué fastidio.
+789|¡Ejem! Sin piedad.
+790|¡Ejem! ¿No te interesa?
+791|¡Ejem! No tienes golgueros.
+792|Una lástima... si me ganaras en una avipelea, te daría algo bueno...
+799|SÍ pasa algo extraño. Los monstruos de aquí nunca fueron tan feroces.
+800|Una observación natural y/o justificada. Tal como predijo mi investigación.
+801|Más vale que averigüemos pronto la causa.
+811|¡...! ¡¿Qué es esta presencia?!
+812|¡WUSHAAAAAAA!
+813|¡Ahí viene! ¡Prepárense!
+814|Asunto arreglado.
+815|Quieres una avipelea, ¿a que sí?
+816|¡Arg, perdí! Ten, llévate esto. Es la prueba de que me ganaste.
+817|¡No puedo creer que perdí contra TI! ¡La próxima vez gano yo!
+818|Aaah... rayos. ¿No jugamos otro poco?
+819|Ohh... ¡gané! Qué abuuurrido.
+820|Aaah, qué aburrido eres. ¿Qué, tienes miedo?
+821|No vamos a llegar muy lejos si ni siquiera tienes golgueros.
+828|No despiertes al perro que duerme. Vamos, @n0. Yuno.
+843|Veo que tienes golgueros. ¡Avipeleemos hasta hartarnos!
+844|¡Haz lo peor que puedas!
+845|Ay... ¿cómo cayeron mis pajaritos? Ohh... Ten, esto prueba que ganaste.
+846|¡No creas que esto se acaba aquí! Volveremos a pelear.
+847|¡Otra vez vencidos mis pajaritos! Todo se oscurece... Cof... Vuelve, ¿sí?
+848|Fue una buena pelea. ¡Cómo ansío otra igual! Vuelve pronto.
+849|Una pena.
+850|¿Sin golgueros? ¡Pobre! Sin ellos no conocerás la dicha de la avipelea.
+851|Bueno... ¡ve a atrapar unos!
+861|¡Miren, ahí está!
+862|¡Llevémosla rápido de vuelta a Villalágrima!
+868|¡@n0, acabemos con él!
+869|¡...! ¡Esta presencia!
+874|¡Te estaba esperando! ¡Sin más preámbulos, tengamos una avipelea!
+875|¡No me voy a contener!
+876|¡Perdí! ¡Por completo! Ten, toma esto como prueba de tu victoria.
+877|¡Vuelve a retarme pronto!
+878|¡Ay! Perdí otra vez. Pero todavía me queda cuerda. ¡Revancha!
+879|¡Gané! ¡Pero que eso no te impida volver a retarme!
+880|Con el tiempo que llevo sin pelear... Qué lástima.
+881|¡¿Q-qué?! ¡¿No tienes golgueros?! ¡Qué vergüenza! ¡Ve a atrapar unos ya!
+882|Solo hay huesos.
+883|...Sientes fluir unos vapores siniestros, ¡y los huesos se empiezan a mover!
+894|Lo calcinaron con crueldad y a sangre fría...
+902|¿Y TÚ qué quieres?
+903|¿Eres tú el que estorba a la minería de aquí?
+904|Ese soy yo.
+905|Este lugar de trabajo es vital para la gente de Paulta. ¡Vete de inmediato!
+906|No. Resulta que me gusta aquí. ¡Me vengo a vivir!
+907|Entonces no nos queda más que SACARTE a la fuerza.
+908|¡El Dr. Ropple (doctorado en trámite y/o seguro) no tolera a los de tu clase!
+909|Ji, ji, ji. Niñito tonto.
+910|¡A ver si sigues dándole a la lengua después de ver esto!
+911|¡División ninja! ¡Hiyaaah!
+912|¡Recáspita! ¡Se dividió en dos!
+913|¿Y bien? ¿Sorprendidos? Aún pueden darse la vuelta y volver a casita...
+914|Mmm... Esto es sin duda desconcertante y/o peculiar...
+915|¡El Dr. Ropple (doctorado en trámite y/o seguro) no se explica el fenómeno!
+916|¡Buajajaja! ¡Su pobre ciencia no puede explicar las artes ninja!
+917|¿Artes ninja? ¿Qué es un ninja?
+918|Por favor. Son gemelos, ¿no?
+919|¡Ack! ¿Cómo... cómo lo supiste?
+920|Adiviné. Ya pasamos antes por todo el asunto de los "gemelos".
+921|¡M-m-maldición! Mocosos listillos...
+922|C-claro que yo lo supe desde el principio.
+923|Solo fingía no saberlo para que bajaran la guardia.
+924|¡Tramposos!
+925|¡Ahora que saben el secreto de nuestra división ninja, no pueden vivir!
+926|¡Mueran!
+927|Ninjas derrotados.
+928|¿Listo?
+929|¡Un segundo!
+930|¡Sí!
+931|No podré resistir para siempre... ¡Dense prisa!
+932|Súbanse a mi espalda y agárrense de mi melena...
+933|Separémonos para buscar. Yo voy por la derecha. Tú, por la izquierda.
+934|Al primero que atrapen le toca ser el señuelo y distraerlos.
+935|¿Te parece bien, Kutz?
+936|Parece que alguien se muere por una pelea.
+937|Bah, no me compares contigo. No todos somos unos locos sanguinarios.
+938|¡Oye, sin problema!
+939|¡Los guardias caerán rendidos con una dosis de mis encantos femeninos!
+940|¿E-encantos femeninos?
+941|Creo que quiere decir "apetito masculino".
+942|¡No debemos tolerar semejante distorsión de los hechos!
+943|¿QUIEREN REPETIRLO?
+944|Agh... Mira, solo no te mueras, Kutz.
+945|¿Yo? Mejor procura no morirte TÚ. Andando.
+954|¡Ji, ji! Disculpen, gentiles caballeros... ¡ji, ji!
+955|Parece que me he perdido, ¡ji, ji! ¿Pueden CREEERLO? ¡Ji!
+956|Esas son abejas, Yuno.
+957|Al menos ellas no notan lo mal que actúas.
+958|En realidad, para ser precisos, son véspidos.
+959|¡¿A-a-abejas?! ¡¿Cómo voy a usar mis encantos femeninos con abejas?!
+960|Muy poco querrán que baje nadie, si dejan monstruos sueltos.
+961|Adiós al sigilo... ¡Nueva estrategia!
+962|¡¿Qué, quééé?! ¿Quiénes son ustedes?
+963|¡Tú! ¡Eres la hechicera malvada que se llevó a los hombres del pueblo!
+964|¡Devuélveles sus maridos a las mujeres, desalmada robahombres!
+965|¿"Malvada"? ¿"Desalmada"? ¡Qué grosera! Esos hombres vinieron porque quisieron.
+966|¡Ja! ¡Tus excusas ya no te salvan!
+967|¡Uh, qué miedo! Con esa actitud venenosa jamás tendrás novio.
+968|¡Fffffffff! ¡Nadie te preguntó, aliento de bruja!
+969|...¡Esperen! Percibo una magia sospechosa.
+970|Según mi análisis, está usando una especie de magia seductora.
+971|(Rayos. Me descubrieron...)
+972|Ajááá. Sabía que tenía que ser algo así.
+973|Jamás serías más encantadora que yo... *Snif* ¡Salvo haciendo trampa!
+974|Ahora mismo, un lobo barrena muerto sería más encantador que tú, Yuno.
+975|¡Hagámosle una cara nueva a esta vil seductora!
+976|Quizá no me oyó...
+977|¡Prepárate a freírte!
+978|Bah. ¡Por favor! ¡Yo le haré a tu carácter el arreglo que necesita!
+979|Bruja derrotada.
+980|Vaya, qué bien se siente ayudar a los demás.
+981|¿"A los demás"? Si eso no fue venganza personal, no sé qué lo es.
+982|¡Ahh! ¡Qué linda es la vida!
+983|¿Traes tus golgueritos? ¡Pues tengamos una peleíta-leíta!, ¿eh?
+984|¡Yupi! ¡Es hora de la peleíta-leíta!
+985|¡Ay, naricitas! ¡Perdí, perdí! Supongo que te tengo que dar esto.
+986|¡Tengamos otra peleíta-leíta pronto! ¡No volveré a perdercito!
+987|¡¿Perdí?! ¡Ay, qué nerviecitos! ¡No te me vayas sin la revanchita!
+988|¡Ganecito! ¡Qué felicito estoy! ¡A volar, bobitos!
+989|¡Bah! ¿Te asusta una peleíta? ¡Anda, corre! ¡Co, co, cooo!
+990|¡Ay, ay, ay! ¡No tienes golgueritos! ¡Ve a cazarlos, ve a cazarlos!
+1003|Oyes que una puerta se abre en alguna parte.
+1004|Esta puerta fue sellada con magia,
+1005|por lo que los métodos normales para abrirla podrían ser poco eficaces.
+1006|Sin embargo...
+1007|¿Sin embargo?
+1008|Apuesto a que algún artilugio de por aquí rompería el sello.
+1009|¡Guau! ¿Cómo sabes eso?
+1010|Bueno, verán, los sellos como este son bastante típicos y...
+1011|Muy bien. Vamos a buscar ese artilugio.
+1012|...así que, como ven, por lógica pude deducir lo más probable...
+1013|Buena idea. ¡Tiene que estar por aquí!
+1014|...hasta una simple conclusión. ¿Pudieron seguirme todos?
+1015|¿Dijiste algo, Ropple?
+1019|¡La banda de cofres ataca y te toma por sorpresa!
+1020|Al empujar la estatua, el suelo tiembla y se oye abrirse una puerta.
+1027|Así que ha llegado el vencedor de Avira. ¡Viajero! Te doy las gracias.
+1028|¡Ahora yo, el General Gorbichop, puedo conquistar la Oscuridad en paz!
+1029|¡¿Y bien?! ¿Es que el miedo no te deja hablar? Ja, ja, j...
+1030|El asombro no nos deja hablar. O sea, solo eres... ROJO.
+1031|¡¿Qué?!
+1032|Cuando oímos hablar de un "general demonio", esperábamos algo... más grande.
+1033|Pero eres igual a un gorbioth. Un gorbioth rojo. Qué aburrido.
+1034|Miserable...
+1035|Qué decepción.
+1036|Grr... rrr...
+1037|Tengo la leve impresión de que está un poco molesto.
+1038|¡P-PAGARÁN POR SU INSOLENCIA! ¡¿QUÉ TIENE DE MALO EL COLOR ROJO?!
+1039|¡LES MOSTRARÉ LO QUE PUEDE HACER EL PODER ROJO AL 300 %!
+1040|Guaaaah... ¿Por qué...?
+1041|Lo siento, pero cualquiera habría adivinado cómo iba a acabar esto.
+1042|Ningún necio criado a la sombra del Rey Demonio podría vencernos.
+1043|O sea, esto simple y/u obviamente te queda grande.
+1044|¡Ahh! Si tan solo... fuera un poquito... más alto...
+1045|Debió preocuparse menos de su estatura y más de su fuerza... o su ingenio.
+1046|Qué desperdicio de vida...
+1047|Es... verdad...
+1048|Ves una placa en el suelo. ¿Pisarla?
+1049|...¡Aparecen monstruos!
+1054|Adentro no hay nada más.
+1059|Ves un altar con una rana grabada.
+1060|¿Poner la [Rana de Cristal] en el altar?
+1061|La [Rana de Cristal] descansa sobre el altar.
+1062|Ves un altar con un pájaro grabado.
+1063|¿Poner el [Pájaro de Cristal] en el altar?
+1064|El [Pájaro de Cristal] descansa sobre el altar.
+1065|El comando "Plantel" se ha añadido al menú "Otros".
+1066|Guarda ahora los datos y podrás usar a los invitados cuando quieras.
+1067|Guardar datos finales
+1068|Terminar
+1069|Hay una placa sobre el pedestal. Parece que se puede pulsar...
+1070|¿Pulsar el saliente?
+1071|La placa del pedestal ya está pulsada. Despide un brillo pálido e inquietante.
+1082|¡Guau! ¿Cómo me encontraste? Atiendo la zona secreta de caza de pájaros.
+1083|Mmm, parece que aún no tienes un [Pasaporte Golguero].
+1084|Vuelve cuando consigas uno.
+1085|¡Oh! Veo que tienes un [Pasaporte Golguero].
+1086|¿Te gustaría ir a la [Garganta Golguera]?
+1087|¡Pues andando!
+1088|Solo son huesos medio enterrados.
+1089|...Sientes un escalofrío y oyes un canto siniestro...
+1090|¡Sientes que se acercan monstruos!
+1094|Un poder extraño te empuja. No puedes acercarte más al cofre.
+1095|¡Oigan! Siento magia en los huesos que hay tirados por aquí.
+1096|Por lo tanto, lo que sea que nos empuja debe de estar cerca.
+1097|Hay huesos esparcidos por todas partes.
+1098|Oyes recitar un hechizo que revuelve el estómago, no sabes de dónde...
+1099|Forzando la vista, logras leer unas letras borrosas en el pedestal.
+1100|Si deseas avanzar, vence a los guardianes...
+1105|¡Una voz resuena en tu cabeza!
+1106|Muéstrame tu valor, o el camino seguirá cerrado para siempre...
+1107|Voz Enigmática
+1108|¡Te mostraré mi valor!
+1109|Salir corriendo
+1110|Ahora se pondrá a prueba tu valor...
+1111|Adelante... valiente...
+1112|Entonces abandona este lugar...
+1113|¡Sientes que algo se mueve bajo tierra en respuesta al fuerte temblor!
+1114|El saliente del suelo ya está hundido.
+1115|¡Sientes que algo cercano desaparece en respuesta al fuerte temblor!
+1116|Ah, hola. ¿O sea, vienes a una avipelea?
+1117|Ah, ¿o sea que perdí?
+1118|Ganaste esta ronda, pero la próxima, o sea, ¡te aseguro que gano yo!
+1119|¿Q-qué-qué? ¿Perdí otra vez? La próxima, o sea, ¡pienso ganar!
+1120|Jeje, ¿eso es todo? O sea, ¡elegiste la pelea equivocada!
+1121|O sea... guau.
+1122|O sea, ¿no deberías atrapar unos golgueros? Así podríamos, o sea, ¿pelear?
+1123|Tú. Si desafías lo que hay más adelante, sin duda morirás.
+1124|No es vergüenza dar media vuelta...
+1125|Bien pensado
+1126|¡No pienso volver!
+1127|Muy bien.
+1128|Te probaré para ver si eres digno de desafiar lo que te espera.
+1129|¡Pero quedas advertido! Soy ridículamente fuerte.
+1130|¿Seguro que estás listo?
+1131|¡Pues allá voy!
+1132|Entonces vuelve cuando estés listo.
+1133|¡Ayayay! Mi espalda...
+1134|Me estaré haciendo viejo...
+1135|Muy bien, adelante...
+1136|Pero lo que hay más allá tiene un poder que hace ver ridículo al mío.
+1137|Quedas advertido...
+1139|...Qué buenos tiempos.
+1149|Demuestra tu saber, o el camino seguirá cerrado para siempre...
+1150|¿Cómo se llama la mascota de Yuno?
+1151|Sotark
+1152|Kratos
+1153|Aries
+1154|¿Cómo se llama el hijo de Sogreth?
+1155|Minor
+1156|Minos
+1157|Mynose
+1158|¿Cómo se llama la esposa de Leynart?
+1159|Sakura
+1160|Sassy
+1161|Sasha
+1162|¿Quién es el maestro de Ropple?
+1163|El Dr. Baksan
+1164|El Dr. Azuma
+1165|El Dr. Nanpa
+1166|¿Cómo se llamaba el dragón encerrado en las Minas de Paulta?
+1167|Volt
+1168|Volgh
+1169|Paul
+1170|¿Cuál es la marca del highlander?
+1171|Un brazalete
+1172|Una tobillera
+1173|Una gargantilla
+1174|La gema era del dragón...
+1175|El ojo derecho
+1176|El ojo del medio
+1177|El ojo izquierdo
+1178|¿Qué arma usa Kutz?
+1179|Hojas gemelas
+1180|Explosivos
+1181|Un látigo
+1182|Nombra a uno de los hombres de Meladee.
+1183|Pramm
+1184|Palam
+1185|Praneria
+1186|¿Cómo se llama el rey de los demonios?
+1187|Andy
+1188|Avira
+1189|Avis
+1190|Adelante, oh, sabio.
+1191|Vuelve cuando sepas más.
+1192|¡Sientes que algo cercano se mueve en respuesta al fuerte temblor!
+1193|Aquí estoy, cerrándote el paso... Muéstrame tu valor.
+1194|Metatrón
+1195|¡Olvídalo!
+1196|Este mundo podrá ser una ilusión, pero tu poder es real.
+1197|¿Nos... teletransportamos?
+1198|Este lugar...
+1199|Bienvenidos al borde del Infierno.
+1200|Voz de Rei
+1201|¡Rei!
+1202|También llamado inframundo, averno, pandemónium...
+1203|¿Acaso importa el nombre?
+1204|¡Se llama "la Oscuridad"!
+1205|Voz Espantosa
+1206|¡Yiiik!
+1207|Más vale que sea una broma...
+1208|Por alguna razón, lo dudo.
+1209|...¡Un demonio!
+1210|Bien. Que sea "la Oscuridad". Y ahora deja de gritar.
+1211|¿Hiciste un pacto con los demonios?
+1212|No... Percibo algo mucho más siniestro...
+1213|¡Rei! ¡Date prisa y quita esta maldita gema!
+1214|¡Mira, @n0! ¡En el espejo! ¡Una gema!
+1215|¡N-no! ¡No deben quitarla!
+1216|¡Pero... es una gema! ¡Sin ella no se cumplirá el deseo de @n0!
+1217|El Dr. Baksan me habló de esto una vez...
+1218|Hace mucho, los demonios asediaron Visión y casi la destruyeron.
+1219|Al final, su gente evitó el desastre encerrando a los demonios en un espejo...
+1220|¡Debe de ser ese! ¡Y la gema es lo que contiene a los demonios!
+1221|Correcto. Te mereces un diez.
+1222|Entonces... eso significa...
+1223|¡¿@n0 tendrá que destruir toda Visión para cumplir su deseo?!
+1224|Error. ¡Tienes un uno! Vuelve a la escuela de lagartos.
+1225|¿Porque piensas cumplir tu deseo antes?
+1226|Mmm, te pongo un cinco, porque sí, pienso salir ganando.
+1227|Pero la verdad es que el deseo de @n0 igual nunca se habría cumplido.
+1228|¿Q-qué quieres decir?
+1229|¡REI! ¡La gema! ¡Date prisa y quítala!
+1230|Espero que no pienses traicionarme. O te vuelvo a encerrar ahí mismo.
+1231|¡El Rey Demonio cumple! ¡Te libraremos de tus tortuosos recuerdos!
+1232|¡¿Dijo "rey"?!
+1233|¡Tenemos que detener a Rei YA!
+1234|¡Bah! ¡Inténtenlo! ¡Acabaré con ustedes de una vez por todas!

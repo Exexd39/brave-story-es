@@ -1,0 +1,304 @@
+1235|...¡No, maldita sea! Voy a ser libre, y ustedes no pueden detenerme...
+1236|Quiero... quiero poder volver a confiar en la gente...
+1237|¡No... no quiero seguir estando solo!
+1238|¡Oh, no!
+1239|¡Rey de los Demonios! ¡He abierto la puerta!
+1240|¡Ahora sal y borra estos oscuros y horribles recuerdos!
+1241|¡Haz que... SE VAYAAAN!
+1242|¡Si no devolvemos la gema a su lugar, los demonios invadirán Visión!
+1243|¡Detenlo, @n0!
+1244|¡Ahh...! Uf, uf...
+1245|¡Se acabó, Rei! ¡Vuelve a poner la gema!
+1246|¡Buajajajajajajajajaja/jajajajajajajajajajajaaa!
+1247|¡Creemos que no! ¡Sin esa gema en medio, no tenemos nada que temer!
+1248|¡L-la gema!
+1249|¡Bien hecho, patético niñito solitario!
+1250|Como prometimos, borraremos tus recuerdos... ¡junto con todo lo demás de ti!
+1251|¡GRIIIAAAAARGH!
+1252|Demonios
+1253|¿Q-q-qué hacemos? ¡@n0!
+1254|¡Si nos quedamos aquí, estamos acabados!
+1255|¡Hay que salvar a Rei!
+1256|¡Corran todos!
+1257|Espíritus fieros y/o formidables... ¡denme fuerza! ¡Tomen ESTO... y/o ESO!
+1258|¡GUAAAAAAAAAGH!
+1259|¿Qué... qué creen... que están haciendo...?
+1260|¡Tonto! ¡@n0 no es como tú! ¡Él nunca abandona a nadie!
+1261|¡Grrraaah! ¡Él... es así!
+1262|¡Yah! Además... Por mucho que te hayas desviado...
+1263|¡Fuah! ¡Aún mereces... una oportunidad de enmendarte!
+1264|¡Bah!
+1265|¡Amigos, son demasiado buenos!
+1266|Supongo que... eso significa...
+1267|¡que estoy en buena compañía!
+1268|Idiotas... La gente siempre acaba apuñalándote por la espalda...
+1269|No sean tan... confiados... Solo saldrán heridos...
+1270|A mí me hirieron... desde el momento en que nací...
+1271|Mi madre me tiró en el baño de un parque al parirme... Como a un mojón...
+1272|Siempre conté solo conmigo para sobrevivir... Estudié cuanto pude...
+1273|y el director de ese hospital y su esposa se fijaron en mí... Me adoptaron.
+1274|Je... ja, ja... imagínenlo. Un mojón elegido para heredar un gran hospital...
+1275|Tenía el futuro asegurado. Era lo único que me importaba...
+1276|Hice de buen hijo... pensaba quitarles todo lo que tenían...
+1277|Pero... me querían... Ellos... ¡ME QUERÍAN!
+1278|Lo odiaba. ¡No lo quería! Porque no confiaba en ellos como para quererlos...
+1279|Demasiados malos recuerdos... No podía... ahh...
+1280|Basta. Váyanse de aquí.
+1281|Nuestros deseos no se cumplirán, pero tu lugar está junto a esa chica.
+1282|Me siento... mejor. Hasta siempre... mocoso...
+1283|¡GRRRAAAAAAAR! ¡¿Osas desafiarnos, Rei?!
+1284|¿Correr? ¡¿Correr adónde?!
+1285|¡Para qué sirven las gemas!
+1286|¡@n0, tu espada!
+1287|¡GRRRAAAAAAAR! ¡No escaparán!
+1288|¡A por ellos, @n0!
+1289|¡Buenos días! ¿Cómo va esa [caza de pájaros]?
+1290|¡Seguro que estás lleno de preguntas sobre el deporte! Pues adelante.
+1291|¿Qué te gustaría saber?
+1292|La caza de pájaros
+1293|Las avipeleas
+1294|Temas avanzados
+1295|Nada, gracias
+1296|Entonces hablemos de la [caza de pájaros], ¿te parece?
+1297|Botón ◎: mover la red/Botón ○: echar alpiste/Botón ◇: salir
+1298|La [Caza de Pájaros]
+1299|Atrapa todos los golgueros que puedas antes de que se acabe el tiempo.
+1300|Los pájaros crecen al comer. ¡Pero que no crezcan más que tu red!
+1301|¡Al acabar la cacería, los pájaros que atrapes se "fusionarán" en uno solo!
+1302|Los tamaños y colores que reúnas deciden las habilidades del resultado.
+1303|Cuando tu jaula esté llena, no podrás atrapar más,
+1304|así que suelta a los pájaros que no necesites.
+1305|¡Listo! Eso es lo básico. Es fácil, ¿no?
+1306|¿Repasamos algo más?
+1307|Entonces hablemos de las [avipeleas], ¿te parece?
+1308|Habla con los avipeleadores de las mazmorras y di las palabras mágicas:
+1309|Las [Avipeleas]
+1310|"¡[Que vengan los pájaros]!"
+1311|Cuando los dos sueltan a todos sus golgueros, ¡empieza la batalla campal!
+1312|Si un pájaro se queda sin HP, debe abandonar el campo de batalla.
+1313|La barra sobre la cabeza de cada pájaro muestra los HP que le quedan.
+1314|El que acabe primero con los pájaros de su rival... ¡gana!
+1315|Si se acaba el tiempo sin un ganador claro, el retador pierde.
+1316|Listo, con eso cubrimos ese tema.
+1317|¿Algo en particular?
+1318|Cómo funciona la fusión
+1319|El Enlace Golguero
+1320|Lo que puedas contarnos
+1321|Entonces veamos los detalles de la [fusión], ¿te parece?
+1322|Los colores de los pájaros que juntes deciden cuál saldrá de la fusión.
+1323|La [Fusión]
+1324|Los rojos suben la fuerza; azules, velocidad; morados, defensa; amarillos, HP.
+1325|¡Los blancos suben todo! Los negros, en cambio, lo bajan todo.
+1326|El tamaño del pájaro decide cuánto sube cada valor.
+1327|Si quieres uno veloz, haz crecer a los azules con alpiste y atrápalos.
+1328|A veces el pájaro que sale de la fusión [muta] a un tipo más raro.
+1329|Con blancos quizá salga un raro pájaro blanco; con negros, uno negro.
+1330|Entonces hablemos del [Enlace Golguero], ¿te parece?
+1331|¡Puedes compartir la dicha de cazar pájaros con amigos enviando el juego!
+1332|El [Enlace Golguero]
+1333|Elige [Enlace Golguero] en la pantalla de título y luego [Enviar Juego].
+1334|¡En la versión enviada es mucho más fácil atrapar buenos pájaros!
+1335|Puedes recibir los pájaros de tus amigos, ¡así que comparte y colecciona!
+1336|También puedes intercambiar golgueros con otros jugadores por conexión wifi.
+1337|Muy bien. Supongo que hay otras cositas que no vendría mal saber.
+1338|Primero: hay [hábitats de golgueros] por toda Visión.
+1339|[Otros] datos
+1340|En cuanto a dónde... bueno, tendrás que buscarlos con tus dos piernas.
+1341|Si te sobran pájaros, tráemelos a mí o a otros aficionados de [SNOB].
+1342|Con gusto te daremos objetos y armas a cambio, según el tipo de pájaro.
+1343|Eso sí, solo los miembros de [SNOB] de las ciudades hacen canjes.
+1344|A mí me toca el bosque, así que lamento no poder ayudarte.
+1345|Por último, puedes mirar a tus pájaros cuando quieras...
+1346|eligiendo [Jaula] en el menú [Otros].
+1347|¿Sabías que puedes ponerles nombre a esas preciosuras? ¡Prueba!
+1348|Ya veo... ¡Entonces, andando! ¡Feliz cacería!
+1349|¿Mmm? Todavía no atrapas ni un solo pájaro. ¡Muévete, jovencito!
+1350|¡Lo lograste, @n0! ¡Atrapaste uno!
+1351|¿Ves? Los pájaros de cada ronda se vuelven uno especial y único.
+1352|Puedes mirar a tus pájaros cuando quieras...
+1353|Cuando atrapes más, tráemelos a mí o a otros aficionados de [SNOB].
+1354|Bueno, ¿volvemos?
+1355|¡Cazador, cazador, atrápame un ruiseñor!
+1356|Dales de comer, dales de comer.
+1357|¡Cosas grandes pasan cuando los haces crecer!
+1358|¿Mejoraste tu red? ¿Agrandaste tu jaula?
+1359|¡Feliz búsqueda!
+1360|¡A ver, a ver! ¡NO puedes salir de esta zona!
+1361|¿Qué lugar es este, señor?
+1362|Le decimos la [Arboleda Golguera].
+1363|Hay [hábitats de golgueros] por toda Visión.
+1364|¡Tendrás que encontrar uno si quieres atrapar a esas preciosuras!
+1365|Ya veo... ¿Entonces vamos a [cazar pájaros] en este bosque?
+1366|Correcto. Hogar, dulce hogar de muchos [golgueros].
+1367|[Golgueros]... ¿Así se llama ese pajarito lindo que tiene al lado?
+1368|Exacto.
+1369|Bien, antes de que empiecen a [cazar pájaros],
+1370|déjenme repasar lo básico con ustedes.
+1371|...Y eso vendría a ser lo esencial.
+1372|Si quieren saber más, búsquenme a mí o a otro miembro de [SNOB]...
+1373|de los que cuidan los [hábitats de golgueros] por toda Visión.
+1374|Bueno, basta de charla. ¡Es hora de atrapar!
+1375|Anda, camina un poco. ¡En cualquier momento sale una bandada! ¡Suerte!
+1376|¡Muy bien! ¡A por ellos, @n0!
+1377|Ahora repasemos la [caza de pájaros], ¿les parece?
+1378|...¿Qué? ¿Ya has probado la [caza de pájaros]?
+1379|¡¿Eh?! ¿De verdad? ¡Guau, @n0... eres una caja de sorpresas!
+1380|Ya veo... Un momento, déjame revisar el correo de la central de SNOB.
+1381|Deberían haberme enviado un registro de tu captura.
+1382|...Sí, aquí está. SNOB envió un aviso.
+1383|Déjame darte el pájaro que atrapaste.
+1384|¡Obtienes tu [pájaro]!
+1385|Como ya pasaste por todo esto, ¿qué tal un repaso rápido y volvemos?
+1386|Bien, ¿volvemos al transbordador?
+1387|¡Buenos días! ¿Has estado cazando pájaros a lo loco?
+1388|Entonces hablemos de las [avipeleas], ¿te parece?
+1389|Aquí trabajo de supervisor, así que lamento no poder ayudarte.
+1390|¡Más alpiste has de echar, más grandes se han de criar!
+1391|¡Vaya, hola! ¿Ya canjeaste tus pájaros por objetos raros?
+1392|Bueno, no importa. ¡Seguro que tienes muchas preguntas! Pues adelante.
+1393|Si blanco o negro es tu fusión, serás la envidia de la región.
+1394|¡Salen unos pájaros fuertísimos!
+1395|Lo difícil es cazar. Sin blancos ni negros, raro no te va a tocar.
+1396|¡Ey! Este lugar está llenito de pájaros azules. Genial, ¿no?
+1397|¿Tienes dudas sobre la caza de pájaros? Pues pregunta.
+1398|Sin buenos pájaros en tu haber, en las peleas has de caer.
+1399|¡Caza con astucia y fusiona a los más duros de la zona!
+1400|Este hábitat está repleto de pájaros amarillos. ¡Mucha suerte!
+1401|Ah, ¿tienes dudas sobre la caza de pájaros? Resulta que enseño muy bien.
+1402|Entonces hablemos de las avipeleas, ¿te parece?
+1403|El blanco todo lo subirá, el negro todo lo bajará.
+1404|Blanco es ir a lo seguro, negro es un apuro; ¡tú decides el conjuro!
+1405|Vaya, vaya, qué bien que encontraras este rinconcito.
+1406|Aquí viven los golgueros cafés. ¡Son bastante raros, no creas!
+1407|Es más, aquí los pájaros mutan con más facilidad.
+1408|En fin, ¿tendrás alguna duda sobre la caza de pájaros, mmm?
+1409|Entonces hablemos de las [avipeleas], ¿te parece?
+1410|Los cafés son los forzudos, ¡eso dicen los barbudos!
+1411|¡En picotazo y velocidad, ninguna otra raza les va a ganar!
+1412|Ah, ¿ya te vas?
+1413|¡Un extraño! ¡Un extraño!
+1414|¿Lo sabe el Guía?
+1415|¡Extraño, extraño, prepárate!
+1416|Ayuda en la mano has de llevar antes de la prueba enfrentar.
+1417|¡Un mapa en la mano has de tener antes de en la cueva te meter!
+1418|Ayuda en los bolsillos, para pasar la prueba.
+1419|¡Ayuda en la vasija, para llenar los bolsillos!
+1423|La vasija está vacía.
+1424|De vasijas y planes tu viaje penderá.
+1425|¡Cuando hurgues en la vasija, el camino te espera ya!
+1426|¿Qué tal dormiste?
+1427|¡Debes de estar muerto de hambre! Ten, ¿por qué no te llevas esto?
+1428|Un almuerzo, para que comas en el camino... y un regalo de despedida.
+1431|...Ay, casi se me olvida.
+1432|Tengo un último consejo que darte, jovencito.
+1433|Por cada gema que halles, podrás volver a tu mundo una vez, y solo una.
+1434|Aprovecha esa ocasión para visitar a la persona que más extrañes.
+1435|El [Espejo de la Verdad] y los [sellos estelares] te abrirán el camino a casa.
+1436|...Supongo que mis palabras te parecerán vagas a propósito.
+1437|No importa. Con el tiempo entenderás qué significan.
+1438|¡Y bien! ¿Estás listo?
+1439|Tu primer destino será el [pueblo de Lanka].
+1440|¡En marcha, jovencito!
+1441|¡Empieza tu viaje!
+1442|Vaya, vaya. Otro más... ¿Qué significará todo esto?
+1443|Habla con el Guía Lau
+1445|Puedes desplegar el mapa para verlo de cerca con el [botón L].
+1446|El Mapa de Visión
+1447|Muestra dónde estás y dónde has estado, ¡así que míralo si te pierdes!
+1448|¡Oh, jo! Veo que volviste de una pieza. Muy bien.
+1449|Acércate, @n0.
+1450|¡Ejem! Y ahora, déjame ponerte al día.
+1451|Este mundo, al que nos gusta llamar [Visión]...
+1452|fue creado nada menos que por la gran [Diosa del Destino].
+1453|Y tú, jovencito, eres un [Viajero] que vino para que se cumpla su deseo.
+1454|La prueba de la cueva midió tus habilidades: un trámite que superaste bien.
+1455|¿Hasta aquí me sigues?
+1456|Bien. Ahora debes afrontar muchos peligros y llegar a la [Torre del Destino].
+1457|A cada Viajero que llega allí con vida, la Diosa le concede un único deseo.
+1458|Pero no puedes presentarte ante ella y exigírselo así nomás, ¡no, señor!
+1459|A ver, echémosle un vistazo a la espada que te di antes.
+1460|Resulta que esta [Espada del Viajero] es reflejo de tu propia fuerza.
+1461|A medida que tú crezcas, crecerá la espada.
+1462|¿Ves los cinco huecos de la guarda? Debes llenarlos con cinco [gemas].
+1463|Si lo haces, tu espada evolucionará y se volverá el [Azote Demoníaco].
+1464|Solo el Azote Demoníaco abre el camino a la Torre del Destino y a la Diosa.
+1465|En cuanto a las [gemas]: ellas solas hallarán el camino hacia ti,
+1466|si es que logras superar ciertas pruebas.
+1467|¿Cuándo y dónde? No sabría decirte.
+1468|Algunos sucesos te parecerán inútiles y molestos,
+1469|pero recuerda que toda Visión es una prueba. ¡Usa tu ingenio! ¡Prueba de todo!
+1470|Listo. Ahora que te agoté con mis sermones, puedes irte a dormir.
+1471|Duerme en mi cabaña, si quieres. Mañana te espera un viaje duro.
+1472|¡Pero bueno! Pareces muy falto de... ejem... [pájaros].
+1473|Tendrás que volver con más pájaros.
+1474|...¿Yo? ¡Pues soy un amante de los pájaros!
+1475|¿De la Sociedad Nacional de Ornitófilos Bondadosos? ¿[SNOB]? Te sonará.
+1476|Nos afanamos para que toda Visión conozca la dicha de cazar pájaros.
+1477|Si te topas con algún pájaro, sé un caballero y avísame.
+1478|¡Ajá! Veo que tienes un pájaro. ¿Te gustaría canjearlo?
+1479|¿Canjearlo?
+1480|Claro, canjeémoslo
+1481|No todos los que quieren avipelear tienen un pájaro. Los niños, por ejemplo.
+1482|Harían lo que fuera por uno, ¡hasta meterse de cabeza al bosque!
+1483|Juntamos los pájaros que a la gente le sobran y los compartimos,
+1484|así todos disfrutan del deporte sin complicaciones.
+1485|Claro que pagamos cada pájaro con bienes de valor similar.
+1486|Sé lo que piensas: "¡Mis pájaros valen más que tus porquerías!".
+1487|¡Pues sí! Lo malo, hijo, es que no todos tratan tan bien a sus pájaros.
+1488|Teníamos que hacer ALGO para que no anduvieran... tirándolos por ahí.
+1489|Así que te lo pregunto otra vez. ¿Quieres canjear un pájaro?
+1490|Vuelve si te dan ganas de canjear unos pájaros.
+1491|Vuelve si encuentras un pájaro.
+1492|Ay, cielos. Parece que no tienes ningún pájaro.
+1493|Si algún día te sobran los pájaros, avísame. Doy objetos a cambio.
+1494|¿Canjes?
+1495|Pasaré si encuentro alguno
+1496|Estoy casi segura de que se me cayó en el norte del [Bosque de Lanka]...
+1497|Yuno, @n0... Tengan cuidado, ¿sí?
+1498|¡Lo encontramos, señorita Maree! Es este el que se te cayó, ¿no?
+1499|Entregas [Anillo de Maree].
+1500|¡Ahh! ¡Es... es ese! ¡No lo puedo creer!
+1501|Muchísimas gracias... ¿Cómo podré pagarles?
+1502|¡Ji, ji! Nos alegra que lo hayas recuperado, señorita Maree.
+1503|¡Ya sé! Les voy a dar esto.
+1505|En ese libro pueden guardar [planos] para hacer sus propios accesorios.
+1506|Espero que les sirva...
+1507|¡Es genial, señorita Maree! ¡Gracias!
+1508|Pero... nunca he hecho un [accesorio]...
+1509|Bueno, qué mejor momento para aprender, ¿no?
+1510|Mmm... ¿Sabes?... ¡Tienes razón!
+1511|Ji, ji. Entonces llévense también esto.
+1513|¿Qué son todas estas herramientas? No conozco ni la mitad...
+1514|Sirven para hacer [accesorios].
+1515|Oh... Se ve difícil...
+1516|Bueno, no te rindas. Si yo pude aprender, tú también.
+1517|Bueno... ¡e-en fin, @n0! Por ahora guárdalo tú.
+1518|Y, este... ¿qué cosas hacen falta para hacer [accesorios]?
+1519|Bueno... yo también estoy empezando, pero les cuento lo que sé.
+1520|Todo accesorio parte de un [plano] que explica cómo hacerlo.
+1521|Cuando juntan los [materiales] que pide el [plano], ya está.
+1522|Entendido. ¡Entonces primero hay que encontrar [planos]!
+1523|Exacto.
+1524|Y luego buscar los [materiales] que les falten. Es fácil, ¿no?
+1525|Tomen. Llévense este [plano]. ¡Una imagen vale más que mil palabras!
+1527|¡Guau! ¡Esto es genial!
+1528|Ji, ji.
+1529|Ah, también pueden [desarmar] accesorios.
+1530|¿O sea, desmontarlos?
+1531|Ajá. Pero mi novio seguro que lo explica mejor.
+1532|Trabaja en la tienda. ¿Por qué no van a verlo?
+1533|Busquen el letrero con la bolsita.
+1534|¡Bueno! Ahora que me picó el bichito de los accesorios, ¡voy con todo!
+1535|¡Vamos, @n0! ¡A la tienda! ¡En marcha!
+1536|¡Ah, y gracias otra vez, señorita Maree!
+1537|La que debe dar las gracias soy yo. ¡Encontraron mi anillo!
+1538|Suerte con los accesorios.
+1539|Se añadió [Libros] al menú [Otros].
+1540|No muy lejos, pasado el [Río Grandera], está la ciudad de [Lyris].
+1541|La llaman "Ciudad de las Artes" porque atrae a muchos artesanos y artistas.
+1542|Si te interesa la artesanía, pregúntale a mi novio en la [tienda].
+1543|Ese anillo... ¡No me digas que es un [Anillo Dragón Ígneo]! ¡Increíble!
+1544|Hola, Yuno. @n0 y tú nunca descansan, ¿verdad?
+1545|¡Yo debería ponerme las pilas, o nunca seré una verdadera artesana!
+1546|¿Ya estamos a salvo? ¡Qué bien! ¡Ahora podré concentrarme en lo mío!
+1547|¿Qué? ¿Todavía? ¿El agujero a la Oscuridad sigue abierto? ¡Pues hagan ALGO!

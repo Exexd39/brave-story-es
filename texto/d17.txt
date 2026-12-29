@@ -1,0 +1,300 @@
+5728|¿Y bien, renacuaja? ¿Encontraron algún material para mí?
+5729|Pensamos que esto podría interesarle.
+5730|Mmm, a ver...
+5731|¡Oh! Esta [Alma Caótica] es magnífica. ¡Siento que me llega la inspiración!
+5732|Entonces...
+5733|¡Sí! Les haré un accesorio.
+5734|¡Yujuuu!
+5735|Entregas [Alma Caótica].
+5736|Esperen ahí.
+5738|Otra vez, sublime... Siento que me absorbe.
+5739|Eso es por los materiales exóticos, renacuaja.
+5740|Ahora tengan cuidado al usarlo.
+5741|¡Oh! Esta [Alma Cautiva] es magnífica. ¡Siento que me llega la inspiración!
+5742|Entregas [Alma Cautiva].
+5744|Apuesto a que Visión está repleta de materiales nunca vistos.
+5745|Si encuentran algo exótico, tráiganlo aquí.
+5746|¡Sí, señor! ¡Así lo haremos!
+5747|Supongo que ya vi todos los materiales exóticos que Visión puede ofrecer...
+5748|Mi carrera de artesano ha terminado...
+5749|Ohh... ¡no diga eso!
+5750|No te preocupes por mí, renacuaja. No voy a dejar la artesanía del todo.
+5751|Desde ahora me dedicaré a enseñar a nuevos aprendices.
+5752|Alguien tiene que formar a más tontos parlanchirrines como ese Toni Fanlon.
+5753|¡Je, je, suena bien! Buena suerte, señor.
+5754|El mundo de la artesanía es inmenso, renacuajos.
+5755|Por ejemplo, ¿han intentado reunir todos los accesorios?
+5756|Por favor... necesito [Carne Lobo Barrena]... ¡ahh!
+5757|Cinco porciones de [Carne Lobo Barrena]...
+5758|¡Oh, cielos! ¡Llevan un poco ahora mismo! ¡La huelo!
+5759|¿Me la dan, por favor?
+5760|Ni hablar
+5761|Cinco porciones de [Carne Lobo Barrena]... ¡Por favor! Me queda poco en este mundo...
+5762|Lo suficiente para ponerse exigente, si me preguntas.
+5763|Vamos, @n0. Dejémoslo.
+5764|Ay, nada de eso, Yuno.
+5765|¡Uf, gracias a la Diosa!
+5766|Guau... ¿o sea que no estaba fingiendo?
+5767|¡A los karulas nos gustará el teatro, pero no somos mentirosos!
+5768|Me llamo Tofu.
+5769|A pesar de este penoso momento de debilidad,
+5770|¡resulta que soy el más rápido (o quizá el segundo) de los Rakka!
+5771|Entrenaba para destronar a Togoto, de los Kakkuu, pero...
+5772|por desgracia, en mi afán por ganar me olvidé de comer...
+5773|Pasé volando por esta cabaña e hice un aterrizaje de emergencia,
+5774|pero ¡ay! No había ni un alma.
+5775|Ya sin fuerzas, ¡me desplomé trágicamente en el suelo!
+5776|Si no hubieran venido, habría muerto. ¡Pero vinieron! ¡Y se los agradezco!
+5777|Lo encontré mientras entrenaba.
+5778|Como me encanta todo lo que brilla y reluce, lo recogí, por supuesto.
+5779|Una piedra brillante... ¿Será una gema?
+5780|Una piedra brillante... ¡¿Será la gema número seis?!
+5781|Mmm... La espada de @n0 no parpadea ni nada, así que lo dudo.
+5782|Ahora que comí como es debido, supongo que volveré a entrenar.
+5783|¡Recuerden el nombre de Tofu! Algún día seré famoso en toda Visión.
+5784|Aunque quizá nunca nos volvamos a ver, ¡les deseo mucha suerte en su viaje!
+5785|¡Adiós! ¡No lloren por mí! ¡Cruac!
+5786|Tenía que quedarse con la última palabra.
+5787|Ya lo creo. Qué pájaro más raro... eh, digo, hombre.
+5790|...me...
+5791|¿Eh? ¿Dijiste algo, @n0?
+5792|...ayúden... me...
+5793|¡Viene de por allá!
+5794|Ahh... gente... ¿Son un espejismo?
+5795|¡Epa, aguante, amigo!
+5796|Ahh... qué hambre... Me muero...
+5797|Denme... comida...
+5798|¿Qué le damos? ¿Tenemos algo que nos sobre, @n0?
+5799|Cinco porciones de [Carne Lobo Barrena]... Es todo lo que pido...
+5800|¿Cinco... qué? Oigan, ¿y si hacemos como que no lo vimos?
+5801|Ay, Yuno. Eso no está bien.
+5802|A los karulas les encanta la carne de lobo barrena.
+5803|¿Quiénes somos para negarle su único placer culpable?
+5804|Mucho pide para alguien que supuestamente se muere de hambre.
+5805|Cinco porciones de [Carne Lobo Barrena]... ¡Por favor! Me queda poco en este mundo...
+5806|Ay, Yuno...
+5807|Hola. Me llamo Xin Sunxi. Díganme Xin.
+5808|Estudio en el Centro de Investigación del Observatorio Nacional de Sasaya.
+5809|Llevo más de un año aquí solo,
+5810|y solo hablo un poco con los conductores de los darbabas.
+5811|Digamos que me muero de ganas de charlar.
+5812|Hace poco conocí a un niño que se parece a ti. ¿Cómo estará?
+5813|Nunca había visto a los demonios.
+5814|¡Debo observarlos a fondo y reunir todos los datos posibles!
+5815|¡Buaaaaaaaaaah! ¡No puede SEEEEEEEEER!
+5816|¡Oí que alguien gritaba en el segundo piso!
+5817|¡Buaaaaaaaah! ¡No puede SEEEEEEER! ¡Mi TELESCOOOOOOPIO!
+5818|¡Buaaaaaaaaaah! ¡Erguaaaaaaaagh!
+5819|¿Ha estado así todo este tiempo?
+5820|Snif, snif... ¡Blaaaaaaaaah!
+5821|¿Saben? Es hasta gracioso. Voto por que lo dejemos seguir un rato.
+5822|¡Uh, yo apoyo ese voto!
+5823|¡Por las cacas de todos los darbabas, QUE ALGUIEN ARREGLE MI TELESCOPIOOOO!
+5824|¡Ja! Yo también vo...
+5825|¿Quieren dejarse de tonterías y arreglar esa cosa? Díselo, Leynart.
+5826|Claro. Yo también vo... Digo, eh, sí, tienes razón.
+5827|Entregas [Fragmentos de Metal].
+5828|¡Oh, gracias al cielo! De verdad me salvaron el pellejo.
+5829|Creí que mi vida se había acabado.
+5830|Y yo creí que me iba a quedar sorda.
+5831|En fin. Me alegra que tu telescopio esté arreglado.
+5832|Grrroaaar.
+5833|¡Ay! ¿Y ahora qué? ¡No me digas que se rompió otra cosa!
+5834|No, no, fue mi estómago.
+5835|¡Estaba tan ocupado compadeciéndome que olvidé comer! Ja, ja, ja.
+5836|¡Ja, ja, ja, ja! Eres un bicho raro, Xin.
+5837|Y nosotros que te creíamos un erudito de los serios.
+5838|Qué vergüenza, ¿no?
+5839|Casi nunca tengo problemas, así que no conocía esta faceta mía.
+5840|¿No es increíble la gente? Podemos vivir sin llegar a conocernos del todo.
+5841|Qué gracioso que quiera cerrar con una moraleja reveladora... y repugnante.
+5842|Uf... Bueno, será mejor que sigamos nuestro viaje.
+5843|No puedo ofrecerles mucho, pero ¿por qué no se quedan con esto?
+5845|Hagan este accesorio y ojalá nunca se vean tan confundidos como yo.
+5847|¡Epa! ¿Xin? ¿Qué pasa?
+5848|¡Noooooooooooo! ¡Estoy ACABADOOOOOOO!
+5849|Mmm... Algo pasa, pero hasta que se calme no sabremos qué.
+5850|¡BUAAAAAAAAH!
+5851|¿No será esto lo que lo tiene así?
+5852|La lente del telescopio está rajada. ¿Y qué? Es solo un telescopio.
+5853|Un astrónomo valora su telescopio tanto como un highlander su brazal.
+5854|Es natural, necesario incluso, que exprese su dolor...
+5855|gritando "¡Aaah!" a todo pulmón.
+5856|Creo que ya te entiendo. ¿Podemos arreglárselo?
+5857|Mmm... Si tuviéramos algunos [Fragmentos de Metal]...
+5858|de los que sueltan los [karacoles de metal] del norte de Arikita...
+5859|Sí, a simple vista, diría que nos harían falta unos cinco.
+5860|¿Entonces los buscamos por el camino?
+5861|Desde aquí debes seguir solo. Yo esperaré aquí.
+5862|Sabía que vendrías, @n0.
+5863|La Diosa
+5864|Acércate. No seas tímido.
+5865|Supongo que ahora mismo piensas que me parezco mucho a alguien.
+5866|No te alarmes. Solo tomo prestada la forma de una persona que amas.
+5867|El mundo de Visión es un espejo que refleja el tuyo.
+5868|Lo bueno y lo malo...
+5869|Nada puede tomar forma sin parecerse a algo que llevas dentro.
+5870|@n0, has reunido las cinco gemas y has hecho un viaje admirable.
+5871|Pero me temo que no puedo ayudarte.
+5872|Eres un falso Viajero, atraído hasta aquí por Onba.
+5873|Yo solo puedo cumplir los deseos de los verdaderos Viajeros.
+5874|Sin embargo, al vencer a Onba, tú mismo cumpliste tu deseo.
+5875|La niña que amas se pondrá bien, sin duda alguna.
+5876|Y en cuanto a Visión, el hogar de tus amigos...
+5877|He observado en cada paso tus esfuerzos por salvar nuestro mundo.
+5878|El valor de tu corazón para proteger a los que amas es formidable.
+5879|Con ese [Azote Demoníaco] y tu valentía corriendo por él,
+5880|puedo volver a encerrar a los demonios y devolver la paz a Visión.
+5881|¿Me devolverías el [Azote Demoníaco]?
+5882|Gracias, Viajero de buen corazón.
+5883|Desde aquí, en la Torre del Destino, uniré a Visión tus anhelos más hondos.
+5884|Ya está. Tus amigos podrán volver a vivir en paz.
+5885|Nunca olvides cuánto los quieres.
+5886|Ahora, @n0, ha llegado la hora de volver a tu mundo.
+5887|Ve. Baja las escaleras. El Guía Lau te espera al pie.
+5888|¿Vamos?
+5889|Hiciste un buen viaje. Y ahora el viaje ha terminado.
+5890|Con el tiempo olvidarás Visión. Olvidarás este viaje.
+5891|Pero la verdad y las amistades que hiciste seguirán dentro de ti.
+5892|A veces la verdad se ve más clara cuando ya quedó atrás.
+5893|Vuelve a casa, Viajero. Que tengas una vida larga y feliz en el mundo real.
+5894|¡Guau! Qué día más lindo. Me encanta este clima.
+5895|¿Ves qué bien se está al aire libre de vez en cuando?
+5896|¿Hola? Tierra llamando a @n0.
+5897|¡Increíble! ¡¿No haces otra cosa que jugar videojuegos?!
+5898|¡Me prometiste que me ayudarías a pasear a Kratos!
+5899|¿Yo?
+5900|Un nivel más...
+5901|¡No lo puedo creer! ¡Si fuiste tú quien lo propuso, @n0!
+5902|Ya casi nunca hablas conmigo...
+5903|¡Pues vas a cumplir tu palabra! ¡Sé hombre!
+5904|¡SIEMPRE dices eso!
+5905|Mira, quizá en tu jueguito seas un caballero de brillante armadura,
+5906|pero en la vida real, seguro que no. ¡Uf!
+5907|¡Sé hombre! ¡Saca a correr a Kratos y haz algo de ejercicio!
+5908|...Y Yuka corría por toda la sala, aferrada a eso como si le fuera la vida.
+5909|¿Puedes creerlo? ¡Y está en quinto! Ya es hora de que madure. En fin, ella...
+5910|¡Eh! Kratos, ¿adónde vas?
+5911|¡Guau, guau!
+5912|¡Guau, guau, guau!
+5913|Auuuu...
+5914|Días después, en el hospital al que llevaron a @n1...
+5915|¿"Causas desconocidas"? ¡¿Qué está diciendo, doctor?!
+5916|Voz del Padre de @n1
+5917|¡Estamos hablando de nuestra hija!
+5918|Lo siento...
+5919|Le hicimos todas las pruebas posibles, pero no hay señales de daño cerebral...
+5920|Pero... @n1... Despertará, ¿verdad?
+5921|Voz de la Madre de @n1
+5922|Despertará y dirá: "Buenos días, mami. Buenos días, papi"...
+5923|...No lo sé.
+5924|Nooo... ¡@n1! Por favor, @n1, despierta...
+5925|Duele perder a alguien querido, ¿verdad?
+5926|Pobre y dulce @n1... Si nadie interviene, no volverá a despertar.
+5927|@n0. Seguro que quisieras cambiar un destino tan absurdo, ¿no?
+5928|Si lo deseas... puedes hacerlo.
+5929|Pero para cambiar el destino tendrás que hacer un viaje largo y duro...
+5930|Un viaje que pondrá a prueba los límites de tu valentía.
+5931|Si te importa esa niña, levántate.
+5932|Pero... tengo miedo
+5933|Levantarse
+5934|¡Sé valiente, @n0!
+5935|Es cierto que podrías APAGAR esa máquina que tienes en la mano y olvidarlo todo.
+5936|Pero si lo haces, la niña dormirá para siempre. ¿De verdad es lo que quieres?
+5937|¿Sabes, @n0?
+5938|Tuve el sueño más largo y espantoso del mundo...
+5939|¡Una rana gigante quería tragarme entera!
+5940|Pero entonces llegaste tú con una gata linda, un lagarto y una cabra o algo así...
+5941|¡y me rescataste!
+5942|Quizá sea una tontería darte las gracias por lo que hiciste en un sueño...
+5943|pero gracias, @n0.
+5944|Aunque la próxima vez trata de llegar un poquito antes, ¿sí?
+5945|Saca a pasear a Muffy, ¿quieres?
+5946|Voz del Director
+5947|Claro, papá. ¡Vuelvo luego, mamá!
+5948|Voz Conocida
+5949|GUAU, GUAU.
+5950|Dóberman
+5951|¿Puedes creerlo, querido? Es como si fuera otra persona.
+5952|Bueno, dicen que lo vivido nos cambia. Quizá algún día nos cuente lo suyo.
+5953|Uhh... unnh... Ayúda... me... @n0...
+5954|¡Rápido, @n0! Su vida se acorta con cada momento que te demoras.
+5955|Misteriosa Voz de Mujer
+5956|Encuentra las cinco gemas. ¡Rápido!
+5957|Uhh... unnh... @n0... No me dejes así...
+5958|¡......ei! ¿Dónde diablos te habías metido?
+5959|Oyes que el director del hospital habla con alguien en el pasillo.
+5960|¡Llevas días sin volver a casa! ¡Tu madre no ha dormido de la preocupación!
+5961|No tiene de qué preocuparse. Te prometo... te prometo que pronto acabará todo.
+5962|Solo... cuídala, ¿sí?
+5963|...Tengo que irme.
+5964|¡¿Adónde?! ¡Vuelve aquí!
+5965|@n0... ¿Te digo el nombre de quien le hizo esto a @n1?
+5966|...¡Se llama Rei! Un Viajero de Visión, como tú... pero de corazón negro.
+5967|Hasta su alma está bañada en oscuridad.
+5968|¡@n0!
+5969|¡Encuentra las gemas y libera a @n1 del hechizo de Rei!
+5970|Rápido... Promételo...
+5971|Ahh... ¡ahhhhhh! @n0...
+5972|Escribí tu nombre... en tu manga... por si te pierdes...
+5973|@n1 debe de soñar con cuando jugaban juntos de pequeños.
+5974|...Ji. Caíste... justo en el hoyo que cavé...
+5975|Ayer... cavé una trampa...
+5976|Je... ¿Así que en ella vas a malgastar tu deseo?
+5977|¿Cómo va la colección de gemas?
+5978|Yo no haría eso, a menos que quieras que los vuele a ti Y a tu novia.
+5979|En fin, ya que andaba por aquí, pensé en darte una lección de vida:
+5980|No. Confíes. En nadie.
+5981|O confía, a mí qué. Pero te vas a arrepentir.
+5982|Uy, parece que se me acabó el tiempo aquí.
+5983|Que lo sepas: si te metes en mi camino, haré cenizas a tu amiguita.
+5984|Y haré pedacitos a tus amigos la gatita y el lagarto.
+5985|Nos vemos.
+5986|Oyes voces que vienen de debajo de la ventana.
+5987|¡Querido! ¡Querido! ¡Volvió a casa! ¡Mira, mira, volvió!
+5988|¡Nos hizo la cena!
+5989|¡Querido! ¡¿Querido?!
+5990|Ahh... @n0...
+5991|Maldición, por qué dudo...
+5992|Estoy tan, tan cerca de librarme de estos recuerdos horribles...
+5993|Juré que haría lo que fuera...
+5994|Hazlo. ¡Hazlo! ¡Hazlo ya!
+5995|¡Tú! ¿Encontraste una gema?
+5996|Je. Te metiste en mi camino por última vez. Te mataré aquí y ahora.
+5997|¡Sin tus mascotas no eres más que un niñito estúpido!
+5998|¡¿Se me acabó el tiempo?! ¡Si ya casi lo tenía!
+5999|No puedo creer que un mocoso como tú me separe de mi destino.
+6000|Acabaremos esto al otro lado.
+6001|Eres tú o yo. ¡Solo uno de los dos puede tener la última gema!
+6002|Uf... uf... @n0... @n0...
+6003|¡Ahh...! ¡@n0...!
+6004|Cambiar a fundido
+6005|Cambiar a zoom
+6006|Patrón A/Ángulo 25 grados/Near3
+6007|Patrón B/Ángulo 30 grados/Near3
+6008|Patrón C/Ángulo 30 grados/Near100
+6009|Patrón D/Ángulo 35 grados/Near100
+6010|Patrón E/Ángulo 35 grados/Near300
+6011|Patrón F/Ángulo 25 grados/Near1000
+6012|Patrón G/Ángulo 20 grados/Near3000
+6013|¿Este es todo el oro que llevas?
+6014|¡S-sí! Por favor, no me maten...
+6015|¡Bah! ¡Estás en la ruina!
+6016|Grr... ¡Anda, lárgate!
+6017|¡Esos son los verdaderos bandidos! ¡Vamos a atraparlos!
+6018|Espera, Meena... Creo que tengo una idea mejor.
+6019|Bandidos así seguro que tienen una guarida. ¡Deberíamos seguirlos!
+6020|Parece que los bandidos van hacia el este.
+6021|Eh, miren... ¡Mi amuleto de la suerte no deja de brillar!
+6022|...Eso significa que hay un [sello estelar] por estos lados.
+6023|O sea...
+6024|¡Que también hay una gema!
+6025|¡Miren, allá, allá! ¡Algo brilla!
+6026|¡¿Una gema?!
+6027|Es un [Brazal Dragón Ígneo]...
+6028|Ay, buu. Qué aburrido.
+6029|...¡¿Epa, qué?!
+6030|Mmm... No hay duda: algo les pasó a Meladee y a sus hombres.
+6032|¡¿Y ahora qué?!
+6033|¡A-a-arenas movedizas!
+6034|¡Aaaaaaah! ¡@n0!

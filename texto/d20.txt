@@ -1,0 +1,376 @@
+6642|¡lOS mATARÉ a tODOS! ¡pREPÁRENSE a mORIR!
+6643|Su enemigo, Rei, ¿no? Debe de ser muy poderoso para invocar algo así.
+6644|Más le vale, porque la próxima no me contendré. Ese chico está frito. Ya verán.
+6645|...Pero nunca imaginé que usted fuera el caballero del que habló el alcalde.
+6646|¿O sea que pasó por Villalágrima a comprar lamento líquido, como nosotros?
+6647|Así es.
+6648|Y cuando oí hablar de una figura oscura... Me alegra que nos encontráramos.
+6649|¡Ya lo creo! Gracias. De verdad nos salvó el pellejo.
+6650|Meladee, este es Sir Leynart, el Caballero de Stengel del que te hablé.
+6651|Nada de "Sir". Me temo que me he entregado a la errancia.
+6652|¿Que se entregó a qué?
+6653|Quiere decir que renunció a su puesto.
+6654|Es un honor conocerlo. Me llamo...
+6655|Esas espadas gemelas... Usted es Meladee, de Vahadina. Su fama la precede.
+6656|Yo soy Ropple de Lourdes, el mejor discípulo del Dr. Baksan.
+6657|Puede llamarme Dr. Ropple, porque me darán el doctorado en cualquier momento.
+6658|¿Y por qué dejó de ser caballero?
+6659|Por motivos personales.
+6660|...¿Quizá tenga que ver con el [Lamento Líquido]?
+6661|Bueno, no hace falta curiosear.
+6662|El magihumo se disipó. Volvamos a Villalágrima.
+6663|Unnh...
+6664|...¿La Ciénaga del Pesar?
+6665|Ahh. Volviste en ti, ¿eh?
+6666|¿Quién es el abuelo, @n0? ¿Amigo tuyo?
+6667|¡Tsk! Que sepas, jovencita, que no soy ningún vejestorio. ¡Soy el Guía Lau!
+6668|¿El legendario (y/o ilusorio) Guía Lau?
+6669|Parece más "anticuado" que "legendario"...
+6670|El señor Guía es el primer y principal guía de todo Viajero.
+6671|Cuando un Viajero nuevo llega a Visión, le plantea un temible acertijo...
+6672|¡y se come a todos los que no lo resuelven!
+6673|¡Vaya! Qué exageración... Ejem. En fin...
+6674|Sin duda sabes para qué me he colado en tu fiesta, @n0.
+6675|¡Visión se enfrenta a una crisis!
+6676|Y si nadie interviene, ¡será el patio de juegos de los demonios!
+6677|Es verdad... ¡Salieron a montones de ese espejo!
+6678|¿Sabe cómo podemos detener su invasión, señor Guía?
+6679|Deben encontrar la gema que se llevaron a la Oscuridad
+6680|y después vencer al Rey Demonio.
+6681|Si lo logran, quizá la invasión se frene por un tiempo...
+6682|el suficiente para pensar en cómo cerrar las puertas entre Visión y la Oscuridad.
+6683|Atacar la cadena de mando... Táctica de guerra convencional, sin duda...
+6684|pero en la guerra convencional no hay que matar al señor de los demonios...
+6685|¿Tenemos alternativa?
+6686|Prefiero caer luchando contra el rey a esperar aquí una muerte peor.
+6687|Pero ¿cómo llegamos a la, este, "Oscuridad"?
+6688|Al romperse el sello de la gema, también cedieron las barreras entre los mundos.
+6689|Seguro que tienen alguna idea de qué lugar hablo, ¿no?
+6690|Vayan allí y de ahí a la Oscuridad, y maten al Rey Demonio. ¿Está claro?
+6691|¡¿Pero dónde diablos es "allí"?!
+6692|¡Vaya, si es elemental y/o bastante básico!
+6693|¿Ya olvidaron cierto portal del que me sacaron A RASTRAS...
+6694|justo cuando iba a hacer una investigación crucial?
+6695|Increíble... ¡Estoy tan pasmado que ni puedo nombrarlo!
+6696|Ohh, ya sé cuál dices.
+6697|Interesante... O sea que esas marcas, como para que algo no pasara...
+6698|eran en realidad una especie de sello mágico.
+6699|Mmm... No conozco el lugar del que habla Ropple...
+6700|pero si ustedes sí, no perdamos aquí ni un minuto más.
+6701|Esperen, epa, ¡que alguien me explique! ¡Yo no tengo idea!
+6702|Qué vamos a hacer contigo, Yuno...
+6703|¡No es culpa mía que tú hables en sabelotodo y yo no!
+6704|Eh... eh, oigan todos... ¿Qué es ESO?
+6705|¡¿Eh?! No estoy seguro.
+6706|Creo que está claro que tiene que ver con la invasión de los demonios.
+6707|¿Saben? Esto me recuerda algo que me contó el Dr. Baksan.
+6708|Hace mucho, cuando los demonios invadieron Visión y cayeron ante los dragones,
+6709|escondieron unas terribles "[Armas Oscuras]" antes de ser expulsados...
+6710|para la próxima vez que decidieran invadir.
+6711|Con esta nueva invasión, deben de haberse abierto los caminos hacia ellas.
+6712|¡Ajá! En otras palabras, ¡hay un montón de tesoros listos para llevar!
+6713|¡Parece que tendremos que recorrer Visión y encontrarlos!
+6714|¿Y no es peligroso? Más si esos "tesoros" son de los demonios.
+6715|Y tenemos una tarea más importante que cumplir.
+6716|Bueno, dejemos que @n0 decida si vamos a buscarlas o no.
+6717|Pero ESTA chica quiere un [Arma Oscura] para ella, ¿eh? Solo para que lo sepas.
+6718|¡Brr, qué frío! ♪/¡Frío, pero refrescante! ♪
+6719|Para un pelo sedoso, brillante y sano, nada mejor...
+6720|¡que el extracto de huhulune y el agua lodosa de la Ciénaga del Pesar!
+6721|¡Ya sé! ¿Y si le froto un poco de baba para más brillo? ¡Jjjjc, ptui!
+6722|...¿Escupirse en el pelo? Eso es un poco... asqueroso.
+6723|¡Sí, la saliva es para lavarse la cara y las orejas!
+6724|Eh... si eres felina... quizá.
+6725|¡Quiénes son! ¡Cómo se atreven a molestar a una dama que se cuida el pelo!
+6726|¿Que se "cuida"? Más bien, pare antes de que se le ensucie más.
+6727|¡Silencio! ¡El pelo es la medida del valor de una dama!
+6728|¡Insulten mi pelo y será lo último que hagan!
+6729|Te equivocas, hermana. ESTO de aquí es la medida del valor de una dama.
+6730|¡Iiiiiiiih! ¡¿Adónde diablos estás señalando?! ¡Cómo te atreves!
+6731|¡Solo porque los tuyos son más grandes!
+6732|¡Sí, el tamaño no importa! ¡Importa la forma!
+6733|¡Además, todos saben que a una dama se la mide por la COLA!
+6734|¡No, el tamaño sí importa! Cuanto más grande es el corazón de una mujer, más...
+6735|Esperen, ¿de qué creían todos que hablaba?
+6736|¡Iiiiiiiih!
+6737|¡Aaaaaaah!
+6738|Bueno, se acabó. Solo espero que se haya aclarado el malentendido.
+6739|¿Saben? Por una vez...
+6740|Creo que es justo decir...
+6741|Que esta vez los malos fuimos nosotros.
+6742|Le arruinamos el lavado, la acomplejamos Y ADEMÁS le dimos una paliza.
+6743|Pero bueno. La justicia es relativa, ¿no? La vida sigue.
+6744|Lección aprendida: no hay furia como la de unas grandes... digo...
+6745|¿Ya podemos irnos?
+6746|¡Díselo, @n0! ¡Lo que vale en una dama es la cola! ¡O los bigotes!
+6747|Parece que el terreno cambia de aquí en adelante.
+6748|Al parecer alguien forzó y/o perforó esta pared de roca.
+6749|Ningún minero haría algo tan arriesgado.
+6750|O sea que a los hombres les quitaron el alma y los obligaron a trabajar aquí...
+6751|Hasta terminar el trabajo. Y después los masacraron...
+6752|Les digo, una cosa es la crueldad... y otra es esto.
+6753|¡Esperen, este minero está vivo!
+6754|A... agua...
+6755|Minero
+6756|¿Agua? ¡Claro! ¡Enseguida!
+6757|Espera.
+6758|¿Qué? ¿Por qué?
+6759|Tiene el cuerpo completamente helado.
+6760|Si le bajas más la temperatura, lo matarás.
+6761|¿Entonces hay que calentarlo?
+6762|¡Pero si pide agua!
+6763|¡Se va a morir! ¡Hagas lo que hagas!
+6764|Las quemaduras se le infectaron...
+6765|¡Es un milagro que siga vivo! ¡¿Y qué quieres hacer?!
+6766|¡Ya nada de lo que hagamos puede cambiar nada!
+6767|Nada de lo que sé puede salvarlo... ¿Qué se supone que haga, Dr. Baksan...?
+6768|...Dale de beber.
+6769|Toma, hazlo tú.
+6770|...Deberías hacerlo tú.
+6771|Se quemó... Sufrió...
+6772|Y ahora está muerto, sin haber bebido ni un trago de agua.
+6773|No me importa si fue un dragón ígneo de las leyendas o ese tal Rei...
+6774|Quien lo hizo merece sentir el mismo dolor y la misma impotencia.
+6775|Recuerden su ira, amigos. Pero mantengan la cabeza fría.
+6776|¡Ahora, a vengar a los hombres de Paulta!
+6777|Supongo que valió la pena esperar a que esa escoria cavara.
+6778|Admito que hasta yo me sorprendí al oír que la cuarta gema era el ojo de ese dragón.
+6779|Qué lástima que lo perdiera tan pronto, recién salido de su prisión.
+6780|Pero bueno, así es la vida, ¿no?
+6781|¡Así que fuiste tú quien mató a todos esos hombres!
+6782|¿Hombres? Ja, son animales. ¡Y espejismos! ¿Qué me importa que mueran?
+6783|No valen nada comparados con mi deseo.
+6784|Eres todavía más arrogante de lo que me habían contado.
+6785|¿Crees que solo importas tú y que todo lo demás es basura?
+6786|Te equivocas, cabra. Me importan otras cosas. Tú no, y ya.
+6787|Ay, ahórratelo. Les has robado a otros lo que más les importaba...
+6788|¿Te das cuenta de que podríamos hacerte lo mismo?
+6789|¿Ustedes? ¿Y qué creen que me podrían quitar?
+6790|¡Ja, ja! ¡Ja, ja, ja, ja, ja! ¡Ja, ja, ja, ja, ja, ja, jaaa!
+6791|Permíteme dejar algo abundante y/o inmediatamente claro.
+6792|Los que saldremos vivos de aquí somos nosotros. No tú.
+6793|¡Cállate, enano! ¡Cállense todos, mocosos!
+6794|¿Creen que pueden quitarme algo? ¿Qué? ¡¿Qué me queda que puedan quitarme?!
+6795|¡No saben nada de mí!
+6796|No, los que van a morir aquí son ustedes.
+6797|Y ni siquiera tengo que esforzarme. Matarlos es fácil.
+6798|¿Me llamó, amo Rei?
+6799|Subordinado
+6800|¡Claro que te llamé, si no, no estarías aquí!
+6801|¡Deja de hacerme perder el tiempo o te frío!
+6802|Piedad, amo.
+6803|Me voy. Lleva las cabezas de estos bobos al lugar.
+6804|Sí, amo.
+6805|Anda, cobarde. Huye. Te seguiremos hasta el fin de Visión y te derribaremos.
+6806|¡Hazlos callar! ¡Ya!
+6807|Nos protegió...
+6808|Perdón por dudar de usted.
+6809|Valiente dragón ígneo, antiguo siervo de la Diosa... díganos su nombre.
+6810|Soy Volgh... Pequeño Viajero y amigos, suban, rápido...
+6811|¡¿Eh?!
+6812|Los llevaré a la aldea donde nací...
+6813|Mi raza será de gran ayuda contra el Hechicero Negro...
+6814|¿Nos llevará a la Isla de los Dragones? Pero... está herido...
+6815|No importa. Con ese ojo me robaron mi mejor Mitad...
+6816|Ya me queda poco en este mundo.
+6817|Cuando muera, mi cadáver será esclavo de ese hechicero... Rápido, suban...
+6818|¡Muy agradecido, poderoso Volgh!
+6819|¡A la Isla de los Dragones, entonces!
+6820|Mostrémosle a ese mocoso que un deseo que deja cadáveres no merece cumplirse.
+6821|¡Bien! Salvo unos imprevistos, nuestro plan marcha sin contratiempos.
+6822|Excelente trabajo, Rei.
+6823|Como si me importaran usted y sus planes de jubilación, vejete.
+6824|Yo cumplí mi parte. Ahora le toca cumplir la suya.
+6825|Deme la [Llave Espejo] que encontró en Triankha.
+6826|Más te vale cuidar cómo me hablas, muchacho.
+6827|Tengo lo que buscas.
+6828|Y, si mal no recuerdo, no pudiste quitármelo por la fuerza.
+6829|Si tanto la necesitas, no te molestará hacerme un último favor.
+6830|Déjame ver... Ya sé.
+6831|Los highlanders se ocultan a las afueras de Lyris. Quiero que los mates a todos.
+6832|Idiota. ¿Cree que soy el mismo niño de antes? Los niños crecen. Se vuelven listos.
+6833|Tengo la cuarta gema. Un benefactor más interesado me dijo dónde estaba.
+6834|A ver quién es el segundón ahora, viejo estúpido.
+6835|¡GRAAAAAAW!
+6836|Qué... qué...
+6837|¡E-espera! ¡Te daré la llave, muchacho!
+6838|¡Pero no me mates!
+6839|Es la última vez que me da órdenes.
+6840|La gente como usted cree que por ser mayor puede pisotear a los jóvenes.
+6841|¡Tienen hijos por diversión, solo para usarlos, o matarlos, o botarlos!
+6842|¿D-de qué estás hablando?
+6843|¡CÁLLESE!
+6844|¡No me va a dar la llave, porque se la voy a QUITAR... a su cadáver!
+6845|¡GRAAAAAAWWW!
+6846|¡Detente, Rei!
+6847|¡¿Qué?! ¡Ese... ese es Volgh!
+6848|¡Otra vez ustedes!
+6849|¡A-ahora es mi oportunidad!
+6850|¡Bah! Ese idiota se iba a llevar una buena quemadura...
+6851|¿Ves qué pasa cuando dos mentes malvadas se unen? Esta farsa vergonzosa.
+6852|Ríanse cuanto quieran.
+6853|Pronto la chusma de este mundo será aniquilada... y yo no moveré ni un dedo.
+6854|Tomen, les dejo a mi títere para que les haga compañía.
+6855|Si sobreviven... vengan por mí. Yo mismo los remataré.
+6856|Mueran aquí o en Triankha. ¡Ustedes eligen!
+6857|O sea que el líder rebelde y el Hechicero Negro eran cómplices... ¡Asombroso!
+6858|Rei dijo que iba a Triankha. ¡Tenemos que seguirlo!
+6859|De vuelta a donde murió el Jefe Kyte...
+6860|Esa llave... emanaba un poder maligno y/o extraordinario.
+6861|Un objeto así no pertenece a este mundo.
+6862|Pero ¿qué hacemos con el Padre Diamon?
+6863|Déjenselo a Kutz. Si Ropple tiene razón, Rei es una amenaza igual o peor.
+6864|Es hora de acabar con esto, @n0. ¡A Triankha!
+6865|¡E-eh! ¡Miren esto!
+6866|Son iguales a ese otro espejo...
+6867|Un momento... ¡@n0, ese eres tú!
+6868|¿Q-qué está haciendo?
+6869|¡Atacando!
+6870|¡La gema que Rei sacó del espejo!
+6871|Has hecho bien en vencer al mal que hay en tu corazón.
+6872|Gema de la Oscuridad
+6873|Yo porto la mayor parte del poder de la Diosa.
+6874|Y abro el último camino a los Viajeros que ella ha llamado.
+6875|Durante muchos, muchos años he cargado con el encierro de los demonios...
+6876|Pero ahora que vuelven a andar sueltos por Visión,
+6877|ha llegado la hora de prestarte mi poder, Viajero...
+6878|¡Alza en alto la espada que llevas!
+6879|Soy el espíritu que sella la oscuridad en nombre de la Diosa.
+6880|¡Te concedo el poder de desterrar el mal!
+6882|¡Tu [Espada del Viajero] se transforma en el [Azote Demoníaco]!
+6883|¡La gema te da el poder de usar el arte definitiva, [Yugo Demoníaco]!
+6884|¡Bravo, @n0! ¡Por fin encontraste la última gema!
+6885|Ya me parecía que no nos dejarían volver a casa así como así...
+6886|Je... ¡Hora de mostrarle al jefe de los demonios quién es el jefe!
+6887|Ya no hay vuelta atrás. ¿Listos todos?
+6888|¡Soy Avira, rey de los demonios y encarnación de la soledad, la maldad y la ruina!
+6889|Rey Demonio Avira
+6890|Descendientes de quienes me encerraron, habrán podido entrar en la Oscuridad.
+6891|¡Pero no permitiré que salgan!
+6892|¡Usaste a Rei!
+6893|¡Bua, ja, ja, ja! ¡Torcer el corazón humano es la vocación del mal!
+6894|Pero no fui el primero en jugar con ese tonto del que hablan...
+6895|¡Piensen! ¿Por qué él, con las cinco gemas, haría un pacto conmigo?
+6896|Tiene... tiene razón. Rei tenía todas las gemas.
+6897|Su deseo tendría que haberse cumplido. ¿Para qué iba a hacer un trato?
+6898|¡Ese [Azote Demoníaco] es el enemigo jurado de todo demonio!
+6899|¡No le entregaré a ELLA a quien lo empuña!
+6900|¡Buaaaaaargh!
+6901|Voz de Avira
+6902|Je, je... Necios... Si hubieran hallado aquí su fin...
+6903|No tendrían que probar la amarga desesperación que les espera...
+6904|¡Lo... lo logramos! ¡Vencimos al Rey Demonio, @n0!
+6905|¡Escúchenme! ¡Demonios de la Oscuridad!
+6906|¡Su rey y señor, Avira, ha caído a manos de @n0 y el Azote Demoníaco!
+6907|Grraaa... ¿Un Viajero mató al Rey Demonio? ¿Cayó nuestro rey? Grrraaa...
+6908|Voces de Demonios
+6909|Por más veces que ustedes, gusanos, intenten arrastrarse hasta Visión...
+6910|Mientras siga firme el lazo entre @n0 y sus Cinco Amigos Jurados...
+6911|¡Serán derribados igual que Avira!
+6912|Si alguno NO teme a @n0 y a los demás, ¡que salga y APRENDA a temer!
+6913|@n0... grraaa... Cinco Amigos Jurados, grraaa... Hay que temerlos... grraaa...
+6914|¡Me siento genial, @n0! ¡Hasta en un lugar tan espeluznante, no lo evito!
+6915|¡Los seis somos un gran equipo!
+6916|...Bueno, siempre lo fuimos.
+6917|Y siempre lo seremos, ¿no?
+6918|¡Por siempre jamás!
+6919|Ahora que hicimos papilla a su jefe y les dimos un buen susto, se portarán bien.
+6920|¡Volvamos a Visión!
+6921|¡Sí!
+6922|¿Quién osa profanar este suelo sagrado?
+6923|Soy el último guardián del santuario.
+6924|No son dignos de estar ante la Diosa.
+6925|¡Prepárense para ser juzgados, intrusos!
+6926|Así que esta es la Torre del Destino...
+6927|Abre las puertas, @n0.
+6928|¿Qué pasa, @n0? ¿No se abre?
+6929|Voz de @n1
+6930|@n0, rápido. Ve a ver a la Diosa para que me despierte...
+6931|¿Q-quién es esa niña?
+6932|¿Será @n1?
+6933|Pero ¿qué hace aquí?
+6934|Oh, no... ¡No me digas que la Diosa no quiere cumplir tu deseo!
+6935|Creo que no quiere.
+6936|A la Diosa no le importas tú NI yo...
+6937|¿Sabes qué, @n0? Deberíamos acabar con la Diosa.
+6938|¡Se encierra en esta torre y juega con nuestros destinos, como si fuera la dueña!
+6939|¿Quién necesita a una diosa tan mala?
+6940|Por favor, @n0... Préstame ese [Azote Demoníaco]...
+6941|Mataré a la Diosa... ¡y me salvaré a mí mismpphhh!
+6942|¡Algo... algo anda mal!
+6943|¿Para qué quieres una espada?
+6944|Y más importante, ¿cómo llegaste aquí?
+6945|¡No se la des, @n0!
+6946|¡Grr, moscas entrometidas! ¡Silencio!
+6947|¡Ahora sí que muestra lo que es!
+6948|Me llamo Onba.
+6949|Soy la manifestación de todo lo negativo, de todo lo no deseado,
+6950|de todo lo que la Diosa desechó por inútil al crear Visión.
+6951|¡Y oh, cómo la detesto!
+6952|La detesto por despreciarme, por desecharme, ¡por PERSEGUIRME...
+6953|cuando al principio éramos una misma cosa!
+6954|Así que llamé a gente de tu mundo para ocupar su lugar.
+6955|No puedo vencer sola a la Diosa. No sin las cinco gemas que ustedes reúnen.
+6956|O sea que usaste a Rei y a @n0 como peones.
+6957|¡Ese Rei me traicionó cuando creyó las falsas promesas de Avira!
+6958|Cuando supo que era un falso Viajero, querrás decir.
+6959|Y solo a un Viajero se le cumple el deseo, tenga o no las gemas.
+6960|¡Por eso pensaba pedirle al Rey Demonio que le borrara la memoria!
+6961|Llamaste a dos Viajeros por si acaso. ¡Monstruo malvado!
+6962|Culpable de todo.
+6963|Pero de cualquier modo, @n0, ¡no te queda más que hacer lo que pido!
+6964|A la Diosa no le importas nada. Para ella no existes.
+6965|Por eso no se te abrieron las puertas de la torre.
+6966|Pero yo puedo curar a @n1... ¡cuando sea la Diosa!
+6967|¿Y bien, @n0? Si quieres salvar a @n1, ¡debemos matarla!
+6968|¡No le creas ni una palabra, @n0!
+6969|¡A la Diosa sí le importas! ¡Te está viendo y le importas!
+6970|Además, esta bruja ha cometido un error fatal.
+6971|Podría haber usado ese mismo argumento con Rei.
+6972|Al fin y al cabo, él no tenía otro modo de cumplir su deseo.
+6973|Pero no lo hizo... así que debe de tener algún otro poder sobre ti.
+6974|...¿De quién creen que es la culpa de que @n1 se enfermara?
+6975|¡C-cállate! ¡No lo escuches, @n0!
+6976|Quizá podamos romper la maldición matando a quien la lanzó.
+6977|Y @n0 podría hacerlo. ¡Tiene el poder de vencerte!
+6978|Si alguien se va a quedar sin su deseo hoy... ¡eres tú, Onba!
+6979|Urrrrrrg...
+6980|Por qué... ¡¿POR QUÉ?! ¡¿Por qué nadie se pone nunca de mi lado?!
+6981|¡GRRRAAAAAAR!
+6982|¡Me las pagarás! ¡Me las pagarán TODOS!
+6983|Pero primero te quitaré ese [Azote Demoníaco]... ¡de tus manos sin vida!
+6984|¡Bravo, @n0! ¡Ahora seguro que @n1 se pondrá bien!
+6985|¡No necesitaste a la Diosa, porque cumpliste tu deseo sin ayuda!
+6986|Felicidades, @n0.
+6987|Bien por ti.
+6988|Claro que no hay pruebas de que se cumpliera... pero qué más da.
+6989|Permíteme ofrecerte, aun así, unas escépticas "felicidades".
+6990|@n0. La Diosa ha expresado su deseo de conocerte.
+6991|¡Ves! Te dije que te estaba viendo.
+6992|SIN EMBARGO. Cuando vayas, ya no podrás volver a Visión.
+6993|Debimos saber que esto iba a pasar...
+6994|Es tu última oportunidad de despedirte de tus amigos.
+6995|@n0. Me duele que tengamos que despedirnos aquí.
+6996|Quería observarte (¡científicamente, bribón!) un poquito más.
+6997|Recordaré nuestros viajes para siempre... y/o hasta que implosione el universo.
+6998|No me gusta que me vean llorar ni na' de eso, así que, este...
+6999|Snif... Tú... tú vete, mientras yo, eh... miro pa'l otro lado... Snif...
+7000|Ha sido todo un viaje, ¿verdad?
+7001|Eres un buen hombre, @n0. De los mejores con los que he tenido el honor de luchar.
+7002|Cuida bien de @n1 cuando vuelvas al mundo real.
+7003|Quizá no se me notó, pero siempre te he visto como a mi hermanito.
+7004|Pocas veces conocemos a gente a la que agradeceremos toda la vida haber conocido.
+7005|Pero estoy seguro de que tú eres una de ellas para mí.
+7006|¡Ay, vamos! ¡Basta de caras largas! ¡Quiero ver sonrisas!
+7007|Seguro que @n1 te echará un buen sermón cuando vuelvas.
+7008|"¡¿Dónde estabas cuando te necesitaba?! ¡Bla, bla, bla!"
+7009|Debe de ser duro tener mujeres rendidas a tus pies.
+7010|Je, je. ¡Anda, vete de una vez!
+7011|Te extrañaremos... ¡pequeño Valiente!
+7012|¡Cuídate, @n0!
+7013|¡Adiós! ¡Adióoos!
+7014|¡No olvides el juramento que hicimos en la Oscuridad!
+7015|"Por siempre jamás." ¡Recuérdalo!
+7016|¡Eh, mira al frente! ¿Te quieres tropezar?
+7017|Se fue.
+7018|Algún día harás muy feliz a algún hombre.

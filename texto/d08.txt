@@ -1,0 +1,307 @@
+2808|Esa entrometida... tengo que... los highlanders con él... debe haber un modo...
+2809|¡Oh, visitas! Perdonen los desvaríos de un viejo pastor.
+2810|El nombre oficial de esta catedral es Catedral Cistina Trabados.
+2811|Trabados es un antiguo nombre de [Lyris].
+2812|El Padre Diamon partió a las ruinas del [Hospital Triankha] por unos asuntos.
+2813|¡La artesanía de [Lyris] tiene una clase incomparable!
+2814|¡Qué belleza! ¡Qué diseño tan exquisito! ¡No hay nada igual en toda Visión!
+2815|Aquí vive un joven artesano llamado Toni Fanlon.
+2816|Su serie "Cielo" es para morirse. ¡Todo el mundo habla de ella!
+2817|No puedo creer que el Padre Diamon fuera esa clase de hombre. Nos engañó a todos.
+2818|Y que por él anden sueltos los demonios... eso duele aún más.
+2819|¡Argh, maldita sea!
+2820|¡¿De qué sirve tener un pergamino antiguo increíble si no se puede LEER?!
+2821|¿Se encuentra bien, señora?
+2822|Bueno, verán... Soy astrónoma y estudio las [ruinas del desierto].
+2823|Hasta encontré este pergamino.
+2824|¡Oh, me alegro por usted!
+2825|PERO... ¡está lleno de disparates y no tengo cómo descifrar el maldito!
+2826|¿Disparates?
+2827|Una sarta de letras.
+2828|Seguro que esconden otro mensaje, uno oculto,
+2829|pero sin ninguna pista, estoy en pleno monte y sin darbaba, si me entienden.
+2830|Mmm, las [ruinas del desierto]... ¿No es ahí donde vimos esa puerta rara?
+2831|¿Qué? ¿Fueron a las ruinas? ¿Vieron algo?
+2832|Este, defina "algo".
+2833|Ay, no sé. ¿Algo sobre nubes?
+2834|Es que este pergamino no hace más que hablar de nubes.
+2835|Nubes, nubes...
+2836|Ah, ahora que lo dice...
+2837|¿Encontraron algo?
+2838|Bueno, en esa puerta que le dije ponía: "Despeja todas las nubes".
+2839|"Despeja todas las nubes"...
+2840|Despejar cada nube...
+2841|Nube... despejar...
+2842|¡Ajá! ¡ESO ES!
+2843|¡Tiene todo el sentido! ¡Qué tonta he sido!
+2844|Epa, ¿qué le pasa?
+2845|Miren el pergamino. ¿Ven todas esas N, U, B y E?
+2846|Las metieron ahí con astucia para que parecieran palabras: las equivocadas.
+2847|¡Ohh! ¡O sea que solo hay que "despejar" las letras de "nube"!
+2848|Eso es. Lo que significa que tomamos esto...
+2849|Y lo cambiamos por esto...
+2850|Ahora, a ver si lo estoy descifrando bien...
+2851|¡Uf! ¡Ya lo tengo!
+2852|Si recito estas palabras ante la puerta, debería abrirse.
+2853|Claro que... las [ruinas del desierto] son tan peligrosas...
+2854|¡Ya sé! Ustedes ya han estado ahí. ¿Por qué no van en mi lugar?
+2855|Tomen, quédense con la clave.
+2856|¿De verdad? ¿No le molesta?
+2857|A una astrónoma lo único que le importa de verdad es descifrar.
+2858|Oh... ¡Pues gracias!
+2860|[Lyris] se divide en ciudad alta y ciudad baja.
+2861|Esta es la ciudad baja.
+2862|Cada astrónomo es libre de estudiar los temas que quiera.
+2863|El mío son las [ruinas del desierto].
+2864|Quizá te encuentres con otros astrónomos que estudian las ruinas,
+2865|por ejemplo en [Lanka] o en [Vahadina]...
+2866|Los highlanders no son los únicos que protegen el mundo;
+2867|también están los Caballeros de Stengel, que cuidan las Naciones del Sur (NUS).
+2868|A esta gran avenida le decimos la "Calle de los Albañiles".
+2869|Los albañiles que construyeron Lyris vivían aquí, en esta misma calle,
+2870|y supongo que el nombre se quedó.
+2871|Vi a los dragones ígneos luchar contra los demonios.
+2872|Odio estar encerrada en casa, pero seamos sinceros: aquí es más seguro.
+2873|Los dragones ígneos achicharrarán a esos demonios antes de que lleguen a mí.
+2874|Para las avipeleas tienes que atrapar tus propios pájaros.
+2875|Las ruinas del [Hospital Triankha] están al noroeste de [Lyris].
+2876|Ah, sobre la caza de pájaros:
+2877|en las mazmorras hay amantes de los golgueros a los que puedes retar.
+2878|¿Oíste? Alguien de los highlanders de Vahadina va a dar un anuncio.
+2879|Vecino
+2880|¿Sobre qué será?
+2881|Con ustedes, la Jefa [Meladee] de la delegación de Vahadina, con un anuncio urgente.
+2882|Highlander
+2883|¡Su atención, por favor!
+2884|¡Compatriotas! He viajado hasta Lyris por una sola razón:
+2885|reclutar a nuevos highlanders.
+2886|En los últimos años, cada vez más monstruos azotan Vahadina,
+2887|y nos falta gente para eliminarlos y para explorar las ruinas como se debe.
+2888|No se engañen: esto exige dejar su hogar y enfrentar muchos peligros.
+2889|Pero si alguno cree tener el temple, le pido que piense en presentarse.
+2890|La necesidad es urgente, así que no ponemos límites de edad ni de sexo.
+2891|Eso sí, solo aceptamos equipos duros de tres personas.
+2892|Las preguntas y los detalles del examen se los dejo al Jefe Kyte, de aquí.
+2893|Gracias por su tiempo.
+2894|Los detalles se publicarán junto a la delegación. Infórmense ahí.
+2895|Espero examinar pronto a muchos de ustedes. ¿Alguna pregunta?
+2896|Este, yo tengo una, señor. ¿Por qué hay que presentarse de a tres?
+2897|Los highlanders valoran más el trabajo en equipo que el valor personal.
+2898|¿De qué nos sirve un veterano de cien batallas que ignora la disciplina?
+2899|No, queremos a tres que luchen como uno, no a uno que luche como tres.
+2900|...¿No pensarás presentarte TÚ?
+2901|La Jefa Meladee habló de los peligros. No es lugar para niños.
+2902|Vuelve cuando crezcas otros treinta septers, panquecito.
+2903|¡¿"Panquecito"?! ¡Ya te voy a dar yo panquecito!
+2904|Grr... ¡No se va a salir con la suya, @n0!
+2905|Yo tengo una reputación que cuidar, aunque tú no.
+2906|Bah... Bueno, lo primero es lo primero. Necesitamos a un tercero.
+2907|Cuando seamos highlanders, podremos tomar trabajos en la delegación,
+2908|ganar mucho dinero y cruzar la frontera a gusto. Es un trabajo cómodo...
+2909|¡Pero sobre todo quiero borrarle esa sonrisita al Jefe Perdedor!
+2910|TENEMOS que encontrar a otro compañero, ¿me oyes?
+2911|Ya verás, idiota... ¡Este panquecito te va a hornear! Vamos, @n0.
+2912|¡Ay!
+2913|¡Oye, fíjate por dónde vas!
+2914|¡¿Qué te pasa?! ¿Por qué todo el mundo quiere atropellarme?
+2915|Uf, uf... Pe... perdón... pero tengo prisa...
+2916|¿Por qué tanta prisa? ¿Pasó algo?
+2917|¡Sí! ¡Algo grave! ¡Un niño de Sakawa ha desaparecido!
+2918|¡Tengo que encontrar highlanders que ayuden a buscarlo!
+2919|Epa, ¿un niño? ¿Qué niño?
+2920|¡Minos, el hijo de Sogreth!
+2921|¡Por favor, tengo que llegar a la delegación! Perdón por el choque.
+2922|¡Oye, es nuestra oportunidad de demostrar lo que valemos! ¡Rápido, a Sakawa!
+2923|¿M-Minos? ¿No es ese el niño con el que chocamos?
+2924|¡No podemos dejar que le pase nada, @n0! ¡Vamos, hay que volver a Sakawa!
+2925|¡Por ahí no se va a la Catedral de Cistina!
+2926|Así que esto es lo que viven los Viajeros...
+2927|...¿Te sorprende?
+2928|Yo... quizá me había hecho una idea equivocada...
+2929|Creía que todo lo que vería y viviría en el viaje me cambiaría de algún modo,
+2930|que sería la mejor época de mi vida. Eso creía.
+2931|Pero... no todo es diversión y juegos, ¿verdad?
+2932|...No.
+2933|¿Entonces lo vas a dejar? El viaje, digo.
+2934|Ni loca.
+2935|Pues entonces sonríe. Acuérdate de lo que dijo el Anciano. ¡Alegría!
+2936|...Tienes razón.
+2937|¡Nada de caras largas! O a @n0 también le va a dar la tristeza.
+2938|¡Vamos! ¡Compañía de Lanceros Yuno, en marcha! ¡Próxima parada: Vahadina!
+2939|¿No notan algo raro en la ciudad?
+2940|¿Dónde están los guardias highlanders? Algo anda mal...
+2941|¡@n0, Meladee! Síganme todos.
+2942|Figura Encapuchada
+2943|Kutz, ¿eres tú? ¿Por qué llevas ese disfraz tan absurdo?
+2944|¡Solo hagan lo que les digo!
+2945|El Padre Diamon, de la Catedral de Cistina, ha empezado una rebelión.
+2946|¡¿Una rebelión?!
+2947|¿Por qué haría algo tan drástico?
+2948|Si lo supiéramos, lo habríamos detenido.
+2949|En cualquier caso, no conviene que sepan que somos highlanders.
+2950|Pónganse esto.
+2951|Han venido highlanders de otras ciudades. Están ocultos fuera de las murallas.
+2952|Yo, en cambio, tenía la corazonada de que vendrían...
+2953|así que mientras tanto he estado vigilando la catedral.
+2954|¿Tienes un plan, Kutz?
+2955|Entraré a escondidas y averiguaré lo que pueda del plan de Diamon.
+2956|¿Sola? ¿Y llevarte toda la gloria? Je, no esperes que nos quedemos mirando.
+2957|No lo espero. La catedral es enorme. Habrá que dividirse para buscar.
+2958|De acuerdo.
+2959|Descubrí que una escalera tras la estatua de Cistina lleva al subsuelo.
+2960|¡Empezaremos por ahí!
+2961|Un caballero me dijo: "No hay buena defensa que no venza a un mejor ataque".
+2962|Este... o sea, que gana el buen ataque. Digo, la defensa. Sí.
+2963|Compra mucha armadura... ¡o la pérdida de la vida será irreemplazable!
+2965|Ahora tenemos poca mercancía. Va a llegar más, pero no sé cuándo.
+2966|Miren con confianza lo que hay.
+2967|¡Tenemos mercancía nueva! A ver si la armería de arriba supera esto, ja.
+2968|Me mudé a esta ciudad para estudiar pintura.
+2969|Pero no la llaman Ciudad de las Artes por nada. Esto me queda grande.
+2970|Ohh, ¿cómo va uno a dedicarse a la pintura en estos tiempos...?
+2971|¡Qué cuadro el mío!
+2972|Algunos materiales solo se consiguen echando una mano,
+2973|así que, si ves a alguien en apuros, ayúdalo y quizá te traiga cuenta.
+2974|Bienvenidos a mi tienda. ¿Les ayudo a buscar algo? Solo tenemos lo mejor.
+2975|¿Haces accesorios? Los que están bien hechos pueden ser muy útiles.
+2976|Me dicen que han viajado por toda Visión.
+2977|Me llamo Toni Fanlon. Soy artesano...
+2978|¡Oh! El diseñador de la famosa serie de accesorios "Cielo", ¿no?
+2979|Así que han oído hablar de mí. Qué honor.
+2980|Supongo que eso me ahorra explicaciones... Verán, necesito su ayuda.
+2981|¡Lo que sea por usted, señor Fanlon!
+2982|Solo díganos qué necesita.
+2983|Gracias. La cosa es que...
+2984|estoy harto de hacer accesorios comunes y corrientes.
+2985|Digamos que mis accesorios son populares. Se venden.
+2986|Y no lo tomen por vanidad, porque en realidad me avergüenza.
+2987|Hago lo mismo una y otra y otra vez, y eso me ha desgastado.
+2988|Me encanta hacer accesorios, de verdad...
+2989|así que imaginen qué susto es descubrir que tu trabajo ya no te hace feliz.
+2990|La fama debe de ser mucha presión, ¿no?
+2991|Bueno, quiero hacer algo distinto, para variar...
+2992|un accesorio que el mundo no haya visto jamás.
+2993|Sé que si creo algo nuevo, algo que inspire...
+2994|¡podré recuperar las ganas!
+2995|¿Y qué podemos hacer nosotros?
+2996|Solo tráiganme cualquier material raro que encuentren.
+2997|No podría decirles exactamente qué buscar,
+2998|pero si hallan algo fuera de lo común, avísenme, ¿sí?
+2999|¡Claro, señor Fanlon!
+3000|Me llamo Toni Fanlon. Soy artesano...
+3001|aunque últimamente no hago nada que valga la pena.
+3002|Mmm, parece que no tienen ningún material que me interese.
+3003|Si encuentran algo raro, avísenme.
+3004|¡Ah, hola! Gracias otra vez por el [Alma de Dragón Ígneo].
+3005|Qué bien sentó trabajar en algo que valiera la pena.
+3006|¿Encontraron más materiales raros?
+3007|¿Mmm? Déjenme ver eso... ¡Ese [Imán de la Suerte]!
+3008|Asombroso... ¡Simplemente increíble!
+3009|¡Con esto puedo hacer un accesorio que nadie haya visto jamás!
+3010|Por favor, ¿me dan ese [Imán de la Suerte]?
+3011|Les daré el accesorio que haga con él, igual que la otra vez.
+3012|Dárselo
+3013|El que lo halla se lo queda
+3014|¡Entonces es todo suyo!
+3015|Entregas [Imán de la Suerte].
+3016|No se muevan de ahí. Voy a convertirlo en un accesorio.
+3017|¡Por supuesto!
+3018|Listo. Estoy bastante orgulloso de este.
+3020|¡Ah, hola! ¿Encontraron algún material raro?
+3021|¡Esto... es esto! ¡Justo lo que necesito para un accesorio nuevo y emocionante!
+3022|¡Por favor, tienen que darme ese [Imán de la Suerte]!
+3023|Les daré el accesorio que haga con él. ¡Por favor!
+3024|¿Nos lo va a REGALAR?
+3025|Para mí vale más hacerlo que tenerlo.
+3026|¡Solo... dénmelo, por favor!
+3027|Bueno, claro.
+3028|¡Lo que sea por un accesorio de Toni Fanlon gratis!
+3029|¡Entonces es todo suyo, señor Fanlon!
+3030|Claro. ¡Esperaremos todo el día!
+3031|Así que así es un Fanlon exclusivo...
+3032|¡Es tan lindo!
+3033|Eres muy amable, jovencita.
+3034|¡Bien! Ya estoy encendido. ¡Vayan a buscarme más materiales raros!
+3035|¡Cuente con ello!
+3036|Ah... qué lástima.
+3037|¡Prométanme que volverán si cambian de idea!
+3038|¡@n0! ¿Nunca te enseñaron a compartir?
+3039|¡Yo quería un accesorio de Toni Fanlon!
+3040|¡Ah, hola!
+3041|¿Cambiaron de idea sobre ese [Imán de la Suerte]?
+3042|¡Ah, hola! Gracias otra vez por el imán de la suerte.
+3043|¿Mmm? Déjenme ver eso... ¡Esa [Alma de Dragón Ígneo]!
+3044|Por favor, ¿me dan esa [Alma de Dragón Ígneo]?
+3045|Entregas [Alma de Dragón Ígneo].
+3047|¡Por favor, tienen que darme esa [Alma de Dragón Ígneo]!
+3048|¿Cambiaron de idea sobre esa [Alma de Dragón Ígneo]?
+3049|Este también es muy lindo.
+3050|Vaya, gracias.
+3051|¿Saben? Me siento un hombre nuevo después de hacer estos accesorios.
+3052|Sé que dije que hacer accesorios comunes era monótono,
+3053|pero con tanta gente que quiere uno...
+3054|no tengo derecho a quejarme de que me aburro, ¿verdad?
+3055|¡Tengo que cumplirles!
+3056|¡Así se habla!
+3057|Tomen. No es gran cosa, pero quisiera que se lo quedaran.
+3058|Pero... señor Fanlon, si ya nos dio los accesorios...
+3059|Los accesorios fueron a cambio de los materiales raros.
+3060|Esto es para darles las gracias por ayudarme a cambiar mi vida.
+3061|Bueno... si insiste...
+3062|Insisto. Por favor.
+3064|¡Muchísimas gracias!
+3065|Eso lo digo yo. ¡Bien, es hora de hacer accesorios!
+3066|¡Esos materiales!
+3067|¿Eh? ¿Cuál?
+3068|Esa [Alma del Rey Demonio]... ¡Nunca había visto nada igual!
+3069|El [Imán de la Suerte] y el [Alma de Dragón Ígneo] ya eran espléndidos,
+3070|¡pero esto... esto...!
+3071|¿Eso significa que puede hacer un accesorio?
+3072|Oh, me encantaría... pero me temo que materiales así me superan.
+3073|¿Superan al gran Toni Fanlon?
+3074|¿Entonces quién rayos podría hacer algo con ella?
+3075|Hay un hombre.
+3076|¿Solo uno? ¿Quién es?
+3077|El maestro artesano que me enseñó.
+3078|¿Usted tiene un maestro? Guau...
+3079|Ahora vive retirado del mundo en la [Cabaña del Artesano]...
+3080|pero seguro que es tan hábil como antes.
+3081|Si tienen ocasión, muéstrenle esa [Alma del Rey Demonio].
+3082|¡Eso haremos! Gracias.
+3083|Hacer accesorios no parece importante con los demonios destrozando el mundo...
+3084|¿El maestro artesano? Está en la [Cabaña del Artesano].
+3085|Me trajo a Lyris mi amor por la artesanía... ¡pero qué duro es estudiar aquí!
+3086|¡Ah, si es Sogreth! ¡Soy yo, Ramnie! ¿Tu antiguo vecino?
+3087|Oí que tu hijo Minos se metió en un aprieto.
+3088|Todos la tenemos difícil, ¿eh? Yo vine a aprender... pero soy un torpe.
+3089|Hola, Sogreth. ¡Oí que vas a hacer el examen de highlander!
+3090|Lo vas a pasar, seguro.
+3091|Yo estoy en un dilema. No sé si dejar esto de ser artesano o qué.
+3092|¡Sogreth! ¡Así que ya eres highlander!
+3093|Sabía que podías.
+3094|¿Y yo? Uf. No me sale na' bien.
+3095|¡Tenemos demonios hasta en la sopa! De los que siempre hablaba el Anciano.
+3096|Si al menos tuviéramos un Viajero que nos sacara de este lío...
+3097|Ah, hola, Sogreth. No me digas que ese niño que va contigo es un Viajero.
+3098|¡Pues qué bien! ¡Menuda suerte!
+3099|Creo que seguiré de artesano. A ver si se me pega algo de tu suerte.
+3100|En la antigua lengua acuana, a la Diosa la llamamos "upa de shalba".
+3101|Quiere decir "la que es bella como la luz".
+3102|Reza conmigo a la Diosa. Ella nos salvará de algún modo, lo sé.
+3103|Esto es una oficina de highlanders, no un lugar para niños. ¡Andando!
+3104|¿Ya olvidaste los requisitos del examen? Necesitas tres [Bazos de Giraña].
+3105|Las girañas viven en la Cueva Costera.
+3106|¿Algún consejo de combate?
+3107|Sin el Jefe Kyte, me toca dirigir la delegación hasta que lleguen refuerzos.
+3108|Haré lo que pueda, supongo.
+3109|¿Recompensa? Solo puedo pagarles a los highlanders de pleno derecho.
+3110|Ustedes todavía son novatos. Lo lamento mucho.
+3111|Ser jefe interino no hace más fácil el trabajo.
+3112|En fin, ¿en qué puedo ayudarles? ¿Vienen por su recompensa?
+3113|¿Por qué empezaría una rebelión un hombre respetable como Diamon...?
+3114|Hemos pedido refuerzos a todas las delegaciones.
+3115|En fin, ¿vienen por su recompensa?
+3116|La delegación ha visto días mejores, pero puedo pagarte si quieres.
+3117|Otra malhechora se ha instalado en la Catedral de Cistina.
+3118|Me ahogo en quejas de mujeres que quieren de vuelta a sus maridos y novios.
+3119|Aparte de eso, ¿quieres cobrar tu recompensa?

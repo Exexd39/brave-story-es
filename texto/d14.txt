@@ -1,0 +1,306 @@
+4780|Los karulas se quitan los parásitos que viven bajo sus alas...
+4781|dándoselos de comer a unos animales llamados [mols]. ¡Qué cosquillas, me imagino!
+4782|Los karulas han llevado sin miedo los partes de guerra por toda Visión.
+4783|Gracias a su esfuerzo, ninguno de nosotros está solo.
+4784|Vaya, si son los highlanders más chiquitos que he visto.
+4785|Si vienen por su recompensa, Dan, ese de ahí, es su hombre.
+4786|¡Por favor, tienen que investigar la [Ciénaga del Pesar]!
+4787|Gracias por toda su ayuda. Ya podemos volver a hacer lágrimas y lamento líquido.
+4788|¡Yo no pedí ningún demonio! ¡Ojalá esas malditas cosas se largaran!
+4789|Parece que Kanon fue a la Ciénaga del Pesar. Por favor, tráiganla a casa.
+4790|¡Por favor, acaben con ese espantoso y horrible lagarraptor gigante!
+4791|De día ronda por la [Ciénaga del Pesar].
+4792|Al suroeste hay una ciudad llamada [Paulta],
+4793|y no logramos comunicarnos con su delegación. ¿Habrá pasado algo?
+4794|La [Ciénaga del Pesar] está al sur del pueblo.
+4795|Avisamos a las demás delegaciones de lo de la [Ciénaga del Pesar].
+4796|Seguro que cada delegación tomará las medidas oportunas.
+4797|Las delegaciones de toda Visión están hasta el cuello con los demonios.
+4798|No pueden mandar a nadie más a Villalágrima.
+4799|¿Qué vamos a hacer, Dan?
+4800|¿Qué VAMOS a hacer, Alcalde Mag?
+4801|Disculpen.
+4802|¡Oh! Meladee. Qué gusto verte otra vez.
+4803|Dan, Alcalde Mag, espero que estén bien de salud.
+4804|¡Y fatal de ánimo!
+4805|No podemos hacer ni una gota más de [Lágrimas] ni de [Lamento Líquido].
+4806|¿Cómo puede ser?
+4807|Verán, hacemos las [Lágrimas] y el [Lamento Líquido]...
+4808|filtrando la lluvia de esta región hasta que es el agua más pura.
+4809|Pero últimamente, por más que la filtremos, la lluvia no se purifica.
+4810|Las [Lágrimas] son el recurso más valioso de este pueblo...
+4811|y por eso Dan y yo exclamamos: "¿Qué vamos a hacer?".
+4812|¿Saben cuál es la causa?
+4813|Bueno... unos highlanders que patrullaban de noche la [Ciénaga del Pesar]...
+4814|hablan de una figura oscura y siniestra.
+4815|Salimos a buscar a esa figura, por si era la responsable...
+4816|pero en cuanto nos acercamos, desapareció en un oscuro ¡PUF!
+4817|¿Y dónde está esa ciénaga?
+4818|Al sur del pueblo.
+4819|¡Bueno, @n0, vamos a darle una tunda a ese bicho raro!
+4820|¡Cuidado! Antes vino otro caballero a pedir lamento líquido.
+4821|¡Asegúrense de no darle la tunda a quien no es!
+4822|¿Qué, QUÉ? ¿Dicen que la culpa era del magihumo?
+4823|Mmm... ¡sea como sea, volvemos al negocio!
+4824|Muchas, muchísimas gracias.
+4825|Deberíamos enviar una orden de captura de ese tal Rei a las delegaciones.
+4826|Por favor. Y advertirles. Su magia no es para tomársela a la ligera.
+4827|Y sobre ese [Lamento Líquido]...
+4828|¡Ah, es verdad! ¡Por favor, señor, lo necesitamos ya!
+4829|Bueno, frenen los darbabas. Lo hacemos ahora mismo mientras siga lloviendo.
+4830|¡Listo, hicimos baldes enteros!
+4831|Como ayudaron tanto, supongo que puedo bajarme un poquito.
+4832|¿Bajarse de dónde?
+4833|...Quiere decir que nos hará un descuento, Yuno.
+4834|¿Un descuento?
+4835|¿O sea que nos va a COBRAR?
+4836|¡Pero si tenemos que curar a todo un pueblo! Espero que nos alcance...
+4837|¿Alcanza con esto?
+4838|¡Claro que no! ¡Ni de lejos!
+4839|...Alcalde.
+4840|¿No tiene ningún olfato para los negocios?
+4841|¡Sus tácticas de venta me divierten y/o me sacan la leche por la nariz!
+4842|¿Q-qué dije?
+4843|Considere sus opciones:
+4844|A) Ayudar a la gente gratis/B) Quitarle su dinero
+4845|A = X)/Sus productos se hacen/famosos y mejora su imagen.
+4846|B = Y)/Gana una fama horrible/de estafador.
+4847|Y = Z)/Bajan las ventas./Dado que A = X > B,
+4848|regalar sus productos es claramente la propuesta más sensata,
+4849|pues aumenta su mercado de forma exponencial.
+4850|Pe... pe, pe...
+4851|Quizá el monopolio de un mercado pequeño le ha nublado la vista,
+4852|pero pregúntese esto: ¿durará para siempre ese monopolio?
+4853|¡Sus productos salen de la lluvia! ¿Y si se filtrara la fórmula?
+4854|¡Guerras de precios! ¡Empresas rivales despiadadas y viles!
+4855|¡No deje que las ganancias rápidas le tapen los peligros futuros!
+4856|Un empresario debe pensar a décadas de distancia, ¡y me atrevo a decir a SIGLOS!
+4857|Pe, pe, pe, pe, pe...
+4858|Empresario
+4859|Este... ¿Alcalde?
+4860|¡ESTÁ BIEN! ¡Tú ganas! ¡No cobraré!
+4862|¿De verdad? ¡Guau, gracias! Y a ti, Ropple, ¡aunque no entendí ni jota!
+4863|¡Gratis, @n0! ¡Qué genial!
+4864|Ja, ja, ja...
+4865|Je... ¿Y qué se siente que te lo agradezcan?
+4866|¿Se considera escandaloso ayudar solo para que te lo agradezcan?
+4867|¿Se ven escandalizados?
+4868|Ja, ja, ja, ya le irás tomando el gusto, Ropple.
+4869|Odio arruinar el momento,
+4870|pero debo irme de inmediato. Cuídense.
+4871|Leynart deja el grupo.
+4872|Qué brusco. ¡Creía que éramos amigos!
+4873|Creo que alquiló una casa en el pueblo. Siempre pueden visitarlo después.
+4874|¿De verdad, @n0? ¡Nada de después, vamos ahora mismo!
+4875|Santo cielo, denle un respiro al pobre hombre...
+4876|¡Pero quizá nos necesite! ¡Vamos, vamos!
+4877|¡Es terrible, ohh, simplemente terrible!
+4878|¿Qué es terrible, Alcalde Mag?
+4879|Oh, Meladee... ¡Y @n0!
+4880|¿No les hablé de la niña separada de su padre?
+4881|No. No nos habló.
+4882|Bueno, es una historia larguísima...
+4883|Quizá no valga la pena. No importa.
+4884|...Pues verán,
+4885|hay una niña ankha llamada Kanon que huyó del pueblo a buscar a su padre.
+4886|Resulta que su padre...
+4887|¡Ay, rayos, se me olvidó! ¡Había dicho que no les iba a contar!
+4888|Saltémonos los detalles. ¡La niña se fue a la Ciénaga del Pesar!
+4889|¡No puede ser!
+4890|¡Pues sí! Y con lo peligroso que es ese lugar. Estoy tan preocupado...
+4891|¿No habrá almas valientes que salven a una niña en apuros?
+4892|¿Ni un alma valiente?
+4893|...Dije que si no hay NI UN alma valiente.
+4894|Se refiere a nosotros. Ya entendimos.
+4895|No tiene que acosarnos.
+4896|¿De verdad? ¿Irán a rescatarla? ¡Oh, gracias!
+4897|Asami, la madre de Kanon, aún no lo sabe, así que no digan nada.
+4898|¡Traigan a la niña al pueblo antes de que se dé cuenta!
+4899|Ya pensaré en algún modo de pagarles.
+4900|Está bien... Iremos a buscar a la niña.
+4901|Kanon estaba agotada. Se durmió enseguida.
+4902|Qué bien. Se lo ganó.
+4903|¿Sabe por qué fue a un lugar tan peligroso?
+4904|P-pero seguro que igual quieren oírlo, así que iré al grano.
+4905|El padre de Kanon, Watam,
+4906|las abandonó a ella y a su madre, Asami, para irse de viaje.
+4907|Kanon espera junto a la puerta todos los días a que vuelva...
+4908|para ser la primera en saberlo si regresa.
+4909|¿Entonces qué hacía en la ciénaga?
+4910|Ah, sí.
+4911|Hasta hace poco se conformaba con esperar,
+4912|pero cuando aparecieron los demonios empezó a temer por su padre.
+4913|Y el resto ya lo saben.
+4914|Entonces estaba preocupada por su padre.
+4915|A Asami le dolió tanto la partida de Watam
+4916|que dejó de prestarle atención a Kanon.
+4917|Pobre niña.
+4918|Pero eso ya quedó atrás. Está de vuelta en el pueblo, sana y salva. Gracias.
+4919|Ah, antes de que se me olvide. La recompensa prometida. ¡Yo siempre cumplo!
+4921|Bueno, es hora de irnos.
+4922|Buena suerte. ¡Enséñenles a esos demonios quién manda!
+4923|¿Qué es terrible?
+4924|Anoche, verán, apareció un monstruo espantoso a las afueras del pueblo.
+4925|Ahora está oculto en la [Ciénaga del Pesar],
+4926|pero me temo (¡muy temerosamente!) que podría atacar en cualquier momento.
+4927|¡Tengo tanto miedo que no puedo ni despertarme por las mañanas!
+4928|¿O sea... que duerme como un tronco?
+4929|...¡Maldita sea!
+4930|¿Otra vez usé mal la expresión? En fin. Agua que no has de comer, déjala correr.
+4931|¡Sigamos!
+4932|¿No habrá almas valientes que destruyan esa amenaza?
+4933|¡Está bien! Iremos, iremos.
+4934|¿De verdad? ¡Oh, son una ayuda tan grande!
+4935|(La segunda vez no tuvo tanta gracia, ¿saben?)
+4936|El monstruo que buscan es una especie de lagarraptor gigante.
+4937|Prometo que pensaré en algún modo de pagarles.
+4938|Está bien... Vamos a matar a ese monstruo.
+4939|¿Cómo les fue con el lagarraptor gigante?
+4940|Bien muerto está, Alcalde.
+4941|¿De verdad? ¿En serio? ¡Maravilloso, sencillamente maravilloso!
+4942|Aquí está la recompensa que les prometí.
+4944|¡Y ya está! Otro final feliz...
+4945|o lo sería, si fuéramos ese tipo de pueblo.
+4946|Esperaré aquí a Leynart. No importa cuánto tarde.
+4947|¿Cómo te sientes?
+4948|Me siento... triste, desde que me trajo aquí.
+4949|Mujer Joven
+4950|Es natural. Es el Pueblo de las Penas. El mejor lugar para los dos ahora.
+4951|Entonces... ¿usted es infeliz? Lo siento...
+4952|Soy tan egoísta que ni siquiera recuerdo qué lo entristece.
+4953|Y usted ha sido tan bueno conmigo... ¿Por qué?
+4954|Por favor, no te aflijas, Sasha.
+4955|Soy un caballero. Sirvo a mi país.
+4956|Sigo el camino en el que creo y ayudo a la gente siempre que puedo.
+4957|Sasha... ¿Así me llamaba? No logro recordar...
+4958|No te esfuerces tanto... No es bueno para tu salud. Descansa.
+4959|Está bien...
+4960|...Zzz, zzz...
+4961|Si supieras cómo era tu marido, Sasha.
+4962|Soy un hombre terrible. Sé que esta medicina traerá los malos recuerdos,
+4963|y aun así quería que la tomaras para que recordaras que eres mi esposa.
+4964|Al conocer a @n0 y sus amigos, vi lo egoísta que he sido todo este tiempo.
+4965|...Tiraré esta medicina.
+4966|Si tu corazón sana, ojalá salgamos juntos de este pueblo. De la mano.
+4967|Aunque no recuerdes quién soy. Aunque vuelvas a olvidarlo todo...
+4968|te repetiré mis votos todas las veces que haga falta.
+4969|En este pueblo hay muchas más mujeres y niños que hombres. Es lo normal, supongo.
+4970|Si vas al sureste del pueblo, llegarás a la [Ciénaga del Pesar].
+4971|Los vecinos de Villalágrima tienen prohibido acercarse.
+4972|Las pocas veces que deben ir, tienen terminantemente prohibido sonreír.
+4973|Claro que nada de eso vale para visitantes como tú.
+4974|Ah, oí que un astrónomo vive en un lugar llamado la [Cabaña de Observación].
+4975|Los dragones ígneos vinieron al rescate.
+4976|Qué bueno saber que en el mundo hay algo más que tristeza.
+4977|Ay, ay, ay...
+4978|¿Qué pasa, señora?
+4979|¡Doblé la última aguja de mi telar!
+4980|Y el vendedor de agujas no volverá hasta la próxima primavera...
+4981|¡Ay, ay, ay, ay, AAAY!
+4982|Este... ¿No hay nada que pueda usar en su lugar?
+4983|Bueno, de joven usaba [Púas de Metal] de los [karacoles de metal].
+4984|[Púas de Metal], ¿eh? ¡Bien, le conseguiremos algunas!
+4985|Oh, ¿harían eso por mí? Necesito cinco... ¡pero tengan cuidado!
+4986|¡Por qué tuve que doblar la última aguja de mi telar!
+4987|¡Señora, le trajimos las púas de metal!
+4988|Entregas [Púas de Metal].
+4989|¡Ay, ay, ay, ay, ay, ay, ay, ay, ay, ay, ay, ay, ay, ay, ay, MADRE MÍA!
+4990|...Son demasiado buenos.
+4991|¡Con cuidado, señora, que estas no se le rompan también!
+4992|No sé cómo agradecérselo. Espero que no se hayan hecho daño.
+4993|Tomen esto por su bondad.
+4995|¡Uh, gracias, gracias, muchas muchas muchas muchas muchas gracias, gracias!
+4996|Vaya, pues de nada, de nada, de nada, de nada, de nada.
+4997|Aquí en Arikita prospera la industria. También tenemos muchas minas.
+4998|El letrero que lleva a este pueblo dice: "¿Feliz? No te acerques".
+4999|Si no sabes qué significa, seguramente este no sea tu lugar.
+5000|Las [Lágrimas] que dan fama al pueblo se hacen con la lluvia que cae aquí.
+5001|Con los demonios destrozando Visión, este pueblo pronto se quedará chico.
+5002|¡Lo último que le falta a Visión es MÁS gente infeliz!
+5003|Sé que les debo la vida, pero, oigan, tengo un negocio. ¿Van a comprar algo?
+5004|Debo de haber dormido un buen rato. Y, este, ¿les interesa algo?
+5005|No se puede estar triste pa' siempre. Bueno, ¿les interesa algo?
+5006|No sé qué está pasando, ¡pero no me gusta na'! Bueno, ¿les interesa algo?
+5007|¿Ya se acabó el alboroto? Más vale. Bueno, ¿les interesa algo?
+5008|¿Tú... "accesorizas"?
+5009|Las [Minas de Paulta] están al noroeste de la ciudad.
+5010|Solo espero que esto no anuncie algo mucho peor.
+5011|Los demonios... Existen de verdad...
+5012|Muchos de mis amigos astrónomos han empezado a investigarlos.
+5013|Nos enviaron aquí al saberse que en la ciudad faltaba gente.
+5014|Los lanceros de los Caballeros de Stengel, como yo...
+5015|viajamos por toda Visión para mantener la paz.
+5016|Si tienes alguna duda sobre el combate, solo dilo.
+5017|Los Caballeros de Stengel luchamos contra los demonios con todo...
+5018|pero no son enemigos fáciles de detener...
+5019|Gracias a nuestro esfuerzo, la guerra se ha puesto a nuestro favor.
+5020|¿Ves de qué somos capaces los Caballeros de Stengel, muchacho?
+5021|También pueden juntarse para lanzar [artes de unión].
+5022|Repasemos tus [atributos].
+5023|No teman. Entregué la orden de captura en cada delegación.
+5024|Mmm... El monstruo de la [Ciénaga del Pesar]. ¿Habrá sido un demonio?
+5025|¿Adónde se fue mi papá? Tienen que encontrarlo...
+5026|Mi papá... se murió...
+5027|Se nota que eres fuerte. ¡Algún día yo seré tan fuerte como tú!
+5028|Hace un rato, cuando sobrevolaba el noreste del continente,
+5029|sentí una fuerza siniestra en una isla más allá del mar. ¿Qué habrá sido?
+5030|¿Quizá la [Isla Prohibida], donde la Diosa encerró a los monstruos rebeldes?
+5031|En cualquier caso, mis alas de karula no tuvieron fuerza para acercarse.
+5032|Pero quizá un dragón ígneo sí pueda aterrizar allí.
+5035|Lo último que recuerdo es ver a un muchacho de túnica negra...
+5036|y después, nada.
+5037|Primero desaparecieron todos los hombres, y ahora nos atacan los demonios...
+5038|¡Qué será de Visión!
+5039|Sin los hombres por aquí, es muy peligroso salir.
+5040|Sin ningún hombre en la ciudad, es muy peligroso salir.
+5041|¿Demonios, así les dicen?
+5042|¡Es muy peligroso salir con bestias así volando por ahí!
+5043|¿No sigue siendo peligroso afuera? Entonces no se puede salir, ¿no?
+5044|¡Rayos y hobrablins! ¿Qué voy a hacer?
+5045|Bueno, verán, soy joyero...
+5046|y vine a esta ciudad pa' surtirme de minerales.
+5047|¡Sin ellos no puedo hacer el accesorio que me encargaron!
+5048|¡Pero, rayos y hobrablins, toda la bendita mina está cerrada!
+5049|¿Cómo voy a hacer ahora ese accesorio?
+5050|Nosotros también somos artesanos...
+5051|¡Rayos y hobrablins! ¿De veras?
+5052|¡Lástima que las Minas de Paulta, que tienen buen material, sean tan peligrosas!
+5053|Bueno, la verdad... somos highlanders. Y ya estuvimos en las minas.
+5054|¡Rayos y hobrablins! ¿De veras?
+5055|Ay... ¿no habrá nadie bueno por ahí que ayude a uno a hacer este accesorio?
+5056|¿Nadie?
+5057|YA LO OÍMOS.
+5058|¿Te parece bien, @n0?
+5059|¡Rayos y hobrablins! ¿Me ayudarán?
+5060|Ohh, son los mejores. ¡Se ofrecieron, y yo ni siquiera tuve que pedirlo!
+5061|Ustedes los mercaderes son tan insistentes...
+5062|¡Ay, qué amables!
+5063|No era un cumplido.
+5064|Aquí está el plano del accesorio que necesito que hagan.
+5066|No hay fecha límite, pero ¿podría ser más temprano que tarde?
+5067|Sí, señor...
+5068|¿Todavía no está el accesorio? Lo quisiera más temprano que tarde.
+5069|Ah, eso sí: no olviden quitarse el accesorio que me quieran dar.
+5070|¡No estaría bien que les quitara algo que están usando!
+5071|Aquí está su pedido.
+5072|¡Rayos y hobrablins! Déjenme ver eso...
+5073|Entregas [Collar de Defensor].
+5074|¡Ohh! ¡Precioso, es este! ¡Un montón de gracias!
+5075|Tomen esto como una pequeña muestra de mi gratitud.
+5077|Pequeña, sí, señor...
+5078|¡Bueno, voy a mandar esto por correo karula en un santiamén! Chaíto.
+5079|Qué personaje...
+5080|Me llegó otro encargo de un accesorio,
+5081|¡y otra vez me encuentro muy falto de materiales!
+5082|Espere, espere, déjeme adivinar...
+5083|"¿No habrá nadie bueno por ahí que ayude a uno a hacer este accesorio?"
+5084|¿Cómo supiste...? ¡Rayos y hobrablins!
+5085|¿Eres de esos que tienen percepción extrasensorial?
+5086|No exactamente.
+5087|¿Y qué necesita esta vez? Quiere que le hagamos algo, ¿no?
+5088|¡Rayos y hobrablins! ¡Eres la jovencita más amable del mundo!
+5090|Entregas [Emblema de Ingenio].
+5091|¡Ohh! ¡Precioso! ¡Un montón de gracias!
+5092|Esta vez les puse un poquito más.
+5093|La próxima vez que ponga un poquito más... que sea más.
+5094|Ya lo dije una vez y lo repito... Qué personaje.
